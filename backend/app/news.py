@@ -2,6 +2,7 @@
 
 import calendar
 import logging
+import re
 import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -9,9 +10,17 @@ from datetime import datetime, timezone
 
 import feedparser
 
+from .apis import SERVICES, fetch_service
+
 FEEDS = {
     "BBC": "https://feeds.bbci.co.uk/news/world/rss.xml",
     "Al Jazeera": "https://www.aljazeera.com/xml/rss/all.xml",
+    "The Guardian": "https://www.theguardian.com/world/rss",
+    "DW": "https://rss.dw.com/rdf/rss-en-all",
+    "France 24": "https://www.france24.com/en/rss",
+    "NPR": "https://feeds.npr.org/1004/rss.xml",
+    "UN News": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+    "The Hindu": "https://www.thehindu.com/news/international/feeder/default.rss",
 }
 CACHE_SECONDS = 300
 
@@ -26,11 +35,12 @@ def parse_feed(source: str, content: bytes) -> list[dict]:
         url = entry.get("link", "")
         if not title or not url.startswith(("https://", "http://")):
             continue
-        published = entry.get("published_parsed")
+        published = entry.get("published_parsed") or entry.get("updated_parsed")
         articles.append(
             {
                 "title": title,
-                "summary": entry.get("summary", ""),
+                # Tags are removed so that names are not matched inside HTML.
+                "summary": re.sub(r"<[^>]+>", " ", entry.get("summary", "")),
                 "url": url,
                 "source": source,
                 "published": datetime.fromtimestamp(
@@ -61,11 +71,14 @@ def get_articles() -> list[dict] | None:
 
     with ThreadPoolExecutor() as pool:
         results = list(pool.map(_fetch, FEEDS.keys(), FEEDS.values()))
+        extra = list(pool.map(fetch_service, SERVICES))
 
-    if all(result is None for result in results):
+    if all(result is None for result in results) and not any(extra):
         return _cache[1] if _cache else None
 
-    articles = [article for result in results if result for article in result]
+    articles = [article for result in results + extra if result for article in result]
+    # The same link can appear twice; keep one.
+    articles = list({article["url"]: article for article in articles}.values())
     articles.sort(key=lambda article: article["published"] or "", reverse=True)
     _cache = (time.monotonic(), articles)
     return articles

@@ -1,6 +1,7 @@
 from fastapi.testclient import TestClient
 
 from app import main
+from app.apis import fetch_service, parse_items
 from app.countries import mentions
 from app.news import parse_feed
 
@@ -49,3 +50,17 @@ def test_parse_feed_skips_unsafe_links():
 def test_activity_counts_mentions(monkeypatch):
     monkeypatch.setattr(main, "get_articles", lambda: [ARTICLE])
     assert client.get("/api/activity").json() == {"counts": {"Russia": 1}}
+
+
+def test_api_replies_are_normalised():
+    [article] = parse_items(
+        "Currents",
+        [{"title": "T", "url": "https://example.com", "published": "2026-01-02 03:04:05 +0000"}],
+    )
+    assert article["source"] == "Currents"
+    assert article["published"] == "2026-01-02T03:04:05+00:00"
+
+
+def test_service_without_key_is_skipped(monkeypatch):
+    monkeypatch.delenv("GNEWS_API_KEY", raising=False)
+    assert fetch_service("GNews") == []

@@ -22,12 +22,14 @@ A full-stack AI-powered news intelligence platform that visualizes real-time glo
 
 | Layer | Technology |
 |-------|-----------|
-| Frontend | React 18 + TypeScript, Zustand, React-Leaflet, Recharts |
-| Backend | FastAPI (Python 3.11), APScheduler |
-| Database | PostgreSQL 15, Redis 7 |
-| AI / ML | PyTorch, DistilBERT (classifier), BART-large-CNN (summarizer) |
-| News Sources | NewsAPI.org, GDELT Project API, RSS Feeds (BBC / Al Jazeera / Reuters) |
-| Testing | pytest + Hypothesis (backend), Vitest + fast-check (frontend) |
+| Frontend (Current) | React 19, TypeScript, Vite 8, Leaflet / React-Leaflet (`countries-ind.json` India POV boundaries) |
+| Frontend (Planned) | Zustand, Recharts, multi-layer controls & `EventDrawer` |
+| Backend (Current) | FastAPI (Python 3.11+), `feedparser`, `httpx`, `pytest` |
+| Backend (Target) | PostgreSQL 16 + `pgvector`, Redis 7, background ingestion worker |
+| AI / Intelligence (Target) | `pgvector` semantic event clustering + fast structured LLM extraction (cached per cluster, rule-based fallback) |
+| News & OSINT Sources (Commercial-Safe) | GDELT 2.0, NewsCatcher API, GDACS, USGS, NASA EONET/FIRMS, ReliefWeb, U.S. Federal Register, India PIB/RBI/DGFT, RSS metadata fallback |
+
+> See [docs/PRD.md](./docs/PRD.md) for the commercial positioning, legal compliance rules, and pricing model, and [docs/tasks/README.md](./docs/tasks/README.md) for the numbered task roadmap (`TASK-007`–`TASK-018`).
 
 ---
 
@@ -105,6 +107,8 @@ Graceful Degradation: NewsAPI → GDELT → RSS → mock seed data
 
 ## Setup
 
+Optional: copy `.env.example` to `.env` and add your news API keys.
+
 Start the backend (needs Docker):
 
 ```bash
@@ -120,7 +124,8 @@ npm run dev
 ```
 
 The interactive map currently uses Natural Earth country boundaries (India point of view) and
-current headline counts. Headlines come from the BBC and Al Jazeera RSS feeds.
+current headline counts. Headlines come from RSS feeds: BBC, Al Jazeera, The Guardian, DW,
+France 24, NPR, UN News and The Hindu.
 The database, cache and AI services are not yet connected.
 
 **Prerequisites (planned):**
@@ -133,18 +138,20 @@ The database, cache and AI services are not yet connected.
 
 ## Roadmap
 
-- [x] Frontend project scaffolding
-- [x] World map with GeoJSON country boundaries
-- [ ] FastAPI backend with PostgreSQL + Redis
-- [ ] News ingestion pipeline (NewsAPI + GDELT + RSS)
-- [ ] DistilBERT classification pipeline
-- [ ] Country side panel + news cards
-- [ ] BART summarization service
-- [ ] Analytics dashboard
-- [ ] Search functionality
-- [ ] User preferences persistence
-- [ ] Docker Compose deployment setup
-- [ ] Full test suite (unit + property-based)
+- [x] `TASK-001`–`TASK-005` — Repo setup, React/Leaflet world map (`countries-ind.json`), live RSS feed & map colouring
+- [ ] `TASK-006` — Additional RSS sources *(active branch: `task-006-more-sources`)*
+- [x] `TASK-007` — PRD, legal sourcing rules, and commercial roadmap (`docs/PRD.md`, `docs/tasks/`)
+- [ ] `TASK-008` — Docker Compose with PostgreSQL 16 (`pgvector`), Redis 7, worker, and typed config
+- [ ] `TASK-009` — SQLAlchemy models, Alembic migrations, and `blocked_domains` kill-switch
+- [ ] `TASK-010` — `NewsProvider` protocol + GDACS, USGS, NASA EONET, U.S. Federal Register
+- [ ] `TASK-011` — GDELT 2.0 (≥5s paced), NewsCatcher API, ReliefWeb
+- [ ] `TASK-012` — India official regulatory feeds (PIB, RBI, DGFT)
+- [ ] `TASK-013` — Background ingestion worker, URL dedup & `pgvector` event clustering
+- [ ] `TASK-014` — Structured LLM extraction, inline `[S1]` citations & cost gate
+- [ ] `TASK-015` — Redis-cached `/api/map/activity`, `/api/events`, `/api/regulatory`
+- [ ] `TASK-016` — Frontend multi-layer map, filters & `EventDrawer`
+- [ ] `TASK-017` — Watchlists & idempotent Email / Telegram / Slack / Webhook alerts
+- [ ] `TASK-018` — Auth, Razorpay/Paddle billing, `/v1/*` API keys & MCP server
 
 ---
 

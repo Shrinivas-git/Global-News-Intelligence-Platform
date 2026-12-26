@@ -49,7 +49,7 @@ function CountryNews({ country }: { country: string }) {
   if (state.articles.length === 0) {
     return (
       <p className="panel-copy">
-        No recent headlines from BBC or Al Jazeera mention this country.
+        No recent headlines mention this country.
       </p>
     )
   }
