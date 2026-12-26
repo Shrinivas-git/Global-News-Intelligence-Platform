@@ -44,3 +44,8 @@ def test_parse_feed_skips_unsafe_links():
     <item><title>Bad</title><link>javascript:alert(1)</link></item>
     </channel></rss>"""
     assert [a["title"] for a in parse_feed("BBC", rss)] == ["Good"]
+
+
+def test_activity_counts_mentions(monkeypatch):
+    monkeypatch.setattr(main, "get_articles", lambda: [ARTICLE])
+    assert client.get("/api/activity").json() == {"counts": {"Russia": 1}}

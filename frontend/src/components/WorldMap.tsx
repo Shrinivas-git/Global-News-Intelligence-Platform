@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef } from 'react'
+import { useCallback, useEffect, useMemo, useRef } from 'react'
 import type { Map as LeafletMap, Path, PathOptions } from 'leaflet'
 import {
   CircleMarker,
@@ -12,57 +12,48 @@ import type { CountryFeature } from '../mapData'
 
 interface WorldMapProps {
   selectedCountry: SelectedCountry | null
+  /** Headlines per country name. */
+  counts: Record<string, number>
   onCountrySelect: (country: SelectedCountry) => void
 }
 
-interface EventMarker {
-  name: string
-  position: [number, number]
-  count: number
-}
-
-// Sample values until the backend provides real counts.
-const activityByCountry: Record<string, number> = {
-  'United States of America': 94,
-  Ukraine: 88,
-  Israel: 81,
-  China: 76,
-  Russia: 72,
-  India: 68,
-  'United Kingdom': 62,
-  France: 58,
-  Germany: 54,
-  Iran: 49,
-  Brazil: 43,
-  Japan: 39,
-  Australia: 31,
-  Canada: 28,
-  'South Africa': 24,
-}
-
-const eventMarkers: EventMarker[] = [
-  { name: 'Washington', position: [38.9, -77.04], count: 94 },
-  { name: 'Kyiv', position: [50.45, 30.52], count: 88 },
-  { name: 'Jerusalem', position: [31.77, 35.21], count: 81 },
-  { name: 'Beijing', position: [39.9, 116.4], count: 76 },
-  { name: 'Moscow', position: [55.75, 37.62], count: 72 },
-  { name: 'New Delhi', position: [28.61, 77.2], count: 68 },
-]
-
-function getActivity(name: string) {
-  return activityByCountry[name] ?? 0
-}
-
-function getCountryStyle(name: string, selected: boolean): PathOptions {
+function getCountryStyle(activity: number, selected: boolean): PathOptions {
   return {
     color: selected ? '#ffffff' : '#8fb3d1',
     weight: selected ? 2.2 : 0.9,
-    fillColor: activityColor(getActivity(name)),
+    fillColor: activityColor(activity),
     fillOpacity: 1,
   }
 }
 
-function WorldMap({ selectedCountry, onCountrySelect }: WorldMapProps) {
+function WorldMap({ selectedCountry, counts, onCountrySelect }: WorldMapProps) {
+  // Colours are relative to the busiest country, from 0 to 100.
+  const busiest = Math.max(1, ...Object.values(counts))
+  const activityOf = (name: string) => ((counts[name] ?? 0) / busiest) * 100
+  const activityRef = useRef(activityOf)
+  activityRef.current = activityOf
+
+  // A dot on each of the five countries with the most headlines.
+  const topCountries = useMemo(
+    () =>
+      Object.entries(counts)
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 5)
+        .flatMap(([name, count]) => {
+          const country = countries.features.find(
+            (item) => item.properties.name === name,
+          )
+          if (!country) return []
+          const [[south, west], [north, east]] = mainlandBounds(country)
+          const position: [number, number] = [
+            (south + north) / 2,
+            (west + east) / 2,
+          ]
+          return [{ name, count, position }]
+        }),
+    [counts],
+  )
+
   const mapRef = useRef<LeafletMap>(null)
   // Leaflet event handlers are bound once, so they read the selection here.
   const selectedName = useRef<string | undefined>(undefined)
@@ -71,9 +62,12 @@ function WorldMap({ selectedCountry, onCountrySelect }: WorldMapProps) {
   const style = useCallback(
     (country?: { properties: { name?: string } | null }) => {
       const name = country?.properties?.name ?? ''
-      return getCountryStyle(name, selectedCountry?.name === name)
+      return getCountryStyle(
+        activityRef.current(name),
+        selectedCountry?.name === name,
+      )
     },
-    [selectedCountry],
+    [selectedCountry, counts],
   )
 
   useEffect(() => {
@@ -109,7 +103,7 @@ function WorldMap({ selectedCountry, onCountrySelect }: WorldMapProps) {
           path.bindTooltip(name, { sticky: true, direction: 'top' })
           path.on({
             click: () => {
-              onCountrySelect({ name, activity: getActivity(name) })
+              onCountrySelect({ name })
               mapRef.current?.flyToBounds(mainlandBounds(country), {
                 maxZoom: 5,
                 padding: [30, 30],
@@ -120,17 +114,22 @@ function WorldMap({ selectedCountry, onCountrySelect }: WorldMapProps) {
               path.setStyle({ color: '#dce7f4', weight: 1.6, fillOpacity: 1 })
             },
             mouseout: () => {
-              path.setStyle(getCountryStyle(name, selectedName.current === name))
+              path.setStyle(
+                getCountryStyle(
+                  activityRef.current(name),
+                  selectedName.current === name,
+                ),
+              )
             },
           })
         }}
       />
 
-      {eventMarkers.map((marker) => (
+      {topCountries.map((marker) => (
         <CircleMarker
           key={marker.name}
           center={marker.position}
-          radius={3 + marker.count / 25}
+          radius={4 + (marker.count / busiest) * 4}
           pathOptions={{
             className: 'event-marker',
             color: '#ffffff',
@@ -142,7 +141,7 @@ function WorldMap({ selectedCountry, onCountrySelect }: WorldMapProps) {
           <Tooltip>
             <strong>{marker.name}</strong>
             <br />
-            {marker.count} sample events
+            {marker.count} headlines
           </Tooltip>
         </CircleMarker>
       ))}

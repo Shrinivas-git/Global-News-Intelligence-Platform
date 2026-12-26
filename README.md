@@ -120,7 +120,7 @@ npm run dev
 ```
 
 The interactive map currently uses Natural Earth country boundaries (India point of view) and
-sample event activity. Headlines come from the BBC and Al Jazeera RSS feeds.
+current headline counts. Headlines come from the BBC and Al Jazeera RSS feeds.
 The database, cache and AI services are not yet connected.
 
 **Prerequisites (planned):**
