@@ -34,7 +34,7 @@ SERVICES = {
     "Currents": (
         "CURRENTS_API_KEY",
         "Authorization",
-        "https://api.currentsapi.services/v1/latest-news?language=en",
+        "https://api.currentsapi.services/v1/latest-news?language=en&category=world",
         "news",
     ),
 }

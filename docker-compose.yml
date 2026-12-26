@@ -4,5 +4,13 @@ services:
     env_file:
       - path: .env
         required: false
+    environment:
+      DB_PATH: /data/subscribers.db
+    volumes:
+      - subscribers:/data
+    restart: unless-stopped
     ports:
       - "127.0.0.1:8000:8000"
+
+volumes:
+  subscribers:

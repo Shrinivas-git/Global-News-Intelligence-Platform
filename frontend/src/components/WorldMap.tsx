@@ -70,8 +70,20 @@ function WorldMap({ selectedCountry, counts, onCountrySelect }: WorldMapProps) {
     [selectedCountry, counts],
   )
 
+  // Zoom here, so that choosing a country from search moves the map too.
   useEffect(() => {
-    if (!selectedCountry) mapRef.current?.flyTo([20, 0], 2, { duration: 0.6 })
+    const country = countries.features.find(
+      (item) => item.properties.name === selectedCountry?.name,
+    )
+    if (country) {
+      mapRef.current?.flyToBounds(mainlandBounds(country), {
+        maxZoom: 5,
+        padding: [30, 30],
+        duration: 0.8,
+      })
+    } else {
+      mapRef.current?.flyTo([20, 0], 2, { duration: 0.6 })
+    }
   }, [selectedCountry])
 
   return (
@@ -102,14 +114,7 @@ function WorldMap({ selectedCountry, counts, onCountrySelect }: WorldMapProps) {
 
           path.bindTooltip(name, { sticky: true, direction: 'top' })
           path.on({
-            click: () => {
-              onCountrySelect({ name })
-              mapRef.current?.flyToBounds(mainlandBounds(country), {
-                maxZoom: 5,
-                padding: [30, 30],
-                duration: 0.6,
-              })
-            },
+            click: () => onCountrySelect({ name }),
             mouseover: () => {
               path.setStyle({ color: '#dce7f4', weight: 1.6, fillOpacity: 1 })
             },

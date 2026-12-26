@@ -105,6 +105,12 @@ Graceful Degradation: NewsAPI → GDELT → RSS → mock seed data
 
 ---
 
+## Features
+
+Search, category, time and source filters, sorting, a live headline bar, an
+animated opening, and a free daily email by topic. For email, fill in the
+`SMTP_` settings in `.env`.
+
 ## Setup
 
 Optional: copy `.env.example` to `.env` and add your news API keys.

@@ -1,16 +1,60 @@
-import json
-from pathlib import Path
+import asyncio
+import logging
+import re
+import time
+from collections import Counter, defaultdict
+from contextlib import asynccontextmanager
+from html import escape
 
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import FastAPI, HTTPException, Query, Request
+from fastapi.responses import HTMLResponse
+from pydantic import BaseModel, Field
 
-from .countries import mentions
+from . import mailer, subscribers
+from .categories import CATEGORIES
 from .news import get_articles
-
-app = FastAPI(title="Global News Tracker")
-
-COUNTRY_NAMES: list[str] = json.loads(
-    (Path(__file__).parent / "country_names.json").read_text(encoding="utf-8")
+from .search import (
+    COUNTRY_NAMES,
+    category_of,
+    countries_of,
+    filter_articles,
+    sort_articles,
 )
+
+logger = logging.getLogger(__name__)
+
+
+def _send_digests() -> None:
+    articles = get_articles()
+    if articles:
+        subscribers.send_due_digests(articles)
+
+
+async def _digest_loop() -> None:
+    while True:
+        if mailer.is_configured():
+            try:
+                await asyncio.to_thread(_send_digests)
+            except Exception:  # try again next time
+                logger.exception("Could not send the email updates")
+        await asyncio.sleep(900)
+
+
+@asynccontextmanager
+async def lifespan(_: FastAPI):
+    task = asyncio.create_task(_digest_loop())
+    yield
+    task.cancel()
+
+
+app = FastAPI(title="Global News Tracker", lifespan=lifespan)
+
+
+def _articles() -> list[dict]:
+    articles = get_articles()
+    if articles is None:
+        raise HTTPException(502, "Could not reach the news feeds")
+    return articles
 
 
 @app.get("/health")
@@ -19,28 +63,118 @@ def health() -> dict:
 
 
 @app.get("/api/news")
-def news(country: str = Query(min_length=2, max_length=60)) -> dict:
-    articles = get_articles()
-    if articles is None:
-        raise HTTPException(502, "Could not reach the news feeds")
-
-    matches = [
-        {key: article[key] for key in ("title", "url", "source", "published")}
-        for article in articles
-        if mentions(f"{article['title']} {article['summary']}", country)
-    ]
-    return {"country": country, "articles": matches[:20]}
+def news(
+    country: str = Query("", max_length=60),
+    category: str = Query("", max_length=40),
+    q: str = Query("", max_length=100),
+    hours: int = Query(0, ge=0, le=720),
+    source: str = Query("", max_length=80),
+    sort: str = Query("newest", pattern="^(newest|oldest|source)$"),
+    limit: int = Query(30, ge=1, le=100),
+) -> dict:
+    everything = _articles()
+    chosen = [category] if category else None
+    matches = sort_articles(
+        filter_articles(everything, country, chosen, q, hours, source), sort
+    )
+    # Category counts ignore the category filter, so every button shows its total.
+    totals = Counter(
+        category_of(a)
+        for a in filter_articles(everything, country, None, q, hours, source)
+    )
+    fields = ("title", "url", "source", "published")
+    return {
+        "total": len(matches),
+        "articles": [
+            {**{k: a[k] for k in fields}, "category": category_of(a)}
+            for a in matches[:limit]
+        ],
+        "categories": {name: totals[name] for name in CATEGORIES},
+        "sources": sorted({a["source"] for a in everything}, key=str.lower),
+    }
 
 
 @app.get("/api/activity")
-def activity() -> dict:
+def activity(
+    category: str = Query("", max_length=40),
+    q: str = Query("", max_length=100),
+    hours: int = Query(0, ge=0, le=720),
+    source: str = Query("", max_length=80),
+) -> dict:
     """How many current headlines mention each country."""
-    articles = get_articles()
-    if articles is None:
-        raise HTTPException(502, "Could not reach the news feeds")
+    matches = filter_articles(
+        _articles(), "", [category] if category else None, q, hours, source
+    )
+    return {"counts": Counter(name for a in matches for name in countries_of(a))}
 
-    texts = [f"{article['title']} {article['summary']}" for article in articles]
-    counts = {
-        name: sum(mentions(text, name) for text in texts) for name in COUNTRY_NAMES
-    }
-    return {"counts": {name: count for name, count in counts.items() if count}}
+
+class Subscription(BaseModel):
+    email: str = Field(max_length=254)
+    topics: list[str] = Field(min_length=1, max_length=len(CATEGORIES))
+    country: str = Field("", max_length=60)
+
+
+_requests: dict[str, list[float]] = defaultdict(list)
+
+
+@app.post("/api/subscribe")
+def subscribe(body: Subscription, request: Request) -> dict:
+    email = body.email.strip().lower()
+    if not re.fullmatch(r"[^@\s,;<>]+@[^@\s,;<>]+\.[a-z]{2,}", email):
+        raise HTTPException(422, "Enter a valid email address")
+    if set(body.topics) - set(CATEGORIES) or (
+        body.country and body.country not in COUNTRY_NAMES
+    ):
+        raise HTTPException(422, "Unknown topic or country")
+    if not mailer.is_configured():
+        raise HTTPException(503, "Email is not set up on this server yet")
+
+    ip = request.client.host if request.client else ""
+    recent = [t for t in _requests[ip] if time.time() - t < 3600]
+    if len(recent) >= 10:
+        raise HTTPException(429, "Too many requests. Try again later")
+    _requests[ip] = [*recent, time.time()]
+
+    try:
+        subscribers.request_subscription(email, body.topics, body.country)
+    except Exception as error:
+        logger.exception("Could not send the confirmation email")
+        raise HTTPException(502, "Could not send the email") from error
+    return {"message": "Check your inbox and click the link to confirm."}
+
+
+def _page(message: str, action: str = "", token: str = "") -> HTMLResponse:
+    # A button, so that email scanners opening the link change nothing.
+    form = (
+        f'<form method="post" action="/api/{action}?token={escape(token)}">'
+        f"<button>{action.title()}</button></form>"
+        if action
+        else '<a href="/">Back to the news map</a>'
+    )
+    return HTMLResponse(
+        "<!doctype html><meta charset=utf-8><title>News updates</title>"
+        "<body style='font-family:system-ui;background:#07111f;color:#dce7f4;"
+        f"text-align:center;padding:20vh 20px'><h2>{escape(message)}</h2>{form}"
+    )
+
+
+@app.get("/api/confirm")
+def confirm_page(token: str = Query(max_length=100)) -> HTMLResponse:
+    return _page("Confirm your daily news updates", "confirm", token)
+
+
+@app.post("/api/confirm")
+def confirm(token: str = Query(max_length=100)) -> HTMLResponse:
+    done = subscribers.confirm(token)
+    return _page("You are subscribed." if done else "This link is no longer valid.")
+
+
+@app.get("/api/unsubscribe")
+def unsubscribe_page(token: str = Query(max_length=100)) -> HTMLResponse:
+    return _page("Stop the news updates?", "unsubscribe", token)
+
+
+@app.post("/api/unsubscribe")
+def unsubscribe(token: str = Query(max_length=100)) -> HTMLResponse:
+    done = subscribers.unsubscribe(token)
+    return _page("Your email was removed." if done else "Already removed.")

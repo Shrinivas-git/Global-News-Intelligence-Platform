@@ -1,0 +1,42 @@
+function Footer({ sources, onReplay }: { sources: string[]; onReplay: () => void }) {
+  return (
+    <footer className="footer">
+      <div>
+        <h3>Global News Tracker</h3>
+        <p>Live headlines from around the world, on one map.</p>
+        <button type="button" onClick={onReplay}>
+          Replay opening animation
+        </button>
+      </div>
+      <div>
+        <h3>Sources</h3>
+        <p>
+          {sources.length === 0
+            ? 'Loading…'
+            : `${sources.length} publishers, including ${['BBC', 'Al Jazeera', 'The Guardian', 'DW', 'France 24', 'NPR', 'UN News', 'The Hindu']
+                .filter((name) => sources.includes(name))
+                .join(', ')}.`}
+        </p>
+      </div>
+      <div>
+        <h3>Good to know</h3>
+        <p>
+          Headlines and articles belong to their publishers. We link to the
+          original. Countries and categories are picked automatically and can be
+          wrong. Map data: Natural Earth.
+        </p>
+      </div>
+      <div>
+        <h3>Privacy</h3>
+        <p>
+          If you subscribe, we store your email and topics only to send your
+          updates. Unsubscribing deletes them. Your filters are saved in this
+          browser.
+        </p>
+      </div>
+      <p className="footer-line">© {new Date().getFullYear()} Global News Tracker</p>
+    </footer>
+  )
+}
+
+export default Footer
