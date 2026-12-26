@@ -1,0 +1,235 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: #dce7f4;
+  background: #07111f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 75% 10%, rgba(32, 190, 180, 0.12), transparent 28%),
+    #07111f;
+}
+
+button {
+  font: inherit;
+}
+
+.app-shell {
+  width: min(1440px, 100%);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 28px;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 22px;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  color: #55d6c9;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+h1,
+h2 {
+  margin: 0;
+  color: #f6fafc;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  letter-spacing: -0.04em;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 2vw, 2.1rem);
+}
+
+.status-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 13px;
+  border: 1px solid #20394c;
+  border-radius: 999px;
+  color: #afbecd;
+  background: rgba(11, 25, 39, 0.8);
+  font-size: 0.82rem;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #47d7a8;
+  box-shadow: 0 0 12px #47d7a8;
+}
+
+.map-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 18px;
+  min-height: calc(100vh - 150px);
+}
+
+.map-card,
+.country-panel {
+  border: 1px solid #1d3347;
+  border-radius: 16px;
+  background: rgba(10, 24, 38, 0.88);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.26);
+  overflow: hidden;
+}
+
+.map-card {
+  min-height: 620px;
+}
+
+.world-map {
+  width: 100%;
+  height: 100%;
+  min-height: 620px;
+  background: #050d17;
+}
+
+.country-panel {
+  padding: 26px;
+}
+
+.panel-copy {
+  margin: 18px 0 24px;
+  color: #91a5b7;
+  line-height: 1.65;
+}
+
+.activity-score {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-top: 26px;
+  padding: 18px;
+  border: 1px solid #20394c;
+  border-radius: 12px;
+  background: #0c1b2b;
+}
+
+.activity-score strong {
+  color: #55d6c9;
+  font-size: 2.4rem;
+}
+
+.activity-score span {
+  color: #91a5b7;
+  font-size: 0.85rem;
+}
+
+.secondary-button {
+  width: 100%;
+  padding: 11px 16px;
+  border: 1px solid #33516a;
+  border-radius: 9px;
+  color: #dce7f4;
+  background: transparent;
+  cursor: pointer;
+}
+
+.secondary-button:hover {
+  border-color: #55d6c9;
+  color: #55d6c9;
+}
+
+.legend {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+  margin-top: 28px;
+  color: #758b9d;
+  font-size: 0.72rem;
+}
+
+.legend-gradient {
+  height: 5px;
+  border-radius: 999px;
+}
+
+.event-marker {
+  animation: event-pulse 2s ease-in-out infinite;
+}
+
+@keyframes event-pulse {
+  50% {
+    stroke-width: 3;
+  }
+}
+
+.leaflet-tooltip {
+  border: 1px solid #35516a;
+  border-radius: 7px;
+  color: #e6eef6;
+  background: #0b1b2b;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.leaflet-tooltip-top::before {
+  border-top-color: #35516a;
+}
+
+.leaflet-control-attribution {
+  color: #7f93a5;
+  background: rgba(6, 16, 27, 0.78) !important;
+}
+
+.leaflet-control-attribution a {
+  color: #55d6c9;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    padding: 18px;
+  }
+
+  .map-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .map-card,
+  .world-map {
+    min-height: 520px;
+  }
+
+  .country-panel {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 520px) {
+  .app-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .map-card,
+  .world-map {
+    min-height: 430px;
+  }
+}

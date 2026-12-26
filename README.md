@@ -103,9 +103,16 @@ Graceful Degradation: NewsAPI → GDELT → RSS → mock seed data
 
 ---
 
-## Setup (Coming Soon)
+## Frontend Setup
 
-> Full setup instructions will be added as the project progresses.
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+The interactive map currently uses Natural Earth country boundaries (India point of view) and
+seed event activity. Backend and AI services are not yet connected.
 
 **Prerequisites (planned):**
 - Node.js 18+, Python 3.11+
@@ -117,8 +124,8 @@ Graceful Degradation: NewsAPI → GDELT → RSS → mock seed data
 
 ## Roadmap
 
-- [ ] Project scaffolding (frontend + backend structure)
-- [ ] World map with GeoJSON country boundaries
+- [x] Frontend project scaffolding
+- [x] World map with GeoJSON country boundaries
 - [ ] FastAPI backend with PostgreSQL + Redis
 - [ ] News ingestion pipeline (NewsAPI + GDELT + RSS)
 - [ ] DistilBERT classification pipeline
