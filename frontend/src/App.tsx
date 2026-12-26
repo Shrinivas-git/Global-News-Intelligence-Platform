@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import CountryNews from './components/CountryNews'
 import WorldMap from './components/WorldMap'
 import { legendGradient } from './mapData'
 
@@ -38,14 +39,10 @@ function App() {
             <>
               <p className="eyebrow">Selected country</p>
               <h2>{selectedCountry.name}</h2>
-              <div className="activity-score">
-                <strong>{selectedCountry.activity}</strong>
-                <span>sample events</span>
-              </div>
-              <p className="panel-copy">
-                Country-level news and AI intelligence will appear here when the
-                backend ingestion pipeline is connected.
-              </p>
+              <CountryNews
+                key={selectedCountry.name}
+                country={selectedCountry.name}
+              />
               <button
                 className="secondary-button"
                 type="button"
@@ -59,8 +56,8 @@ function App() {
               <p className="eyebrow">Explore the world</p>
               <h2>Select a country</h2>
               <p className="panel-copy">
-                Click any country to inspect its activity level. Warmer colours
-                mean more events. These numbers are sample data.
+                Click any country to read recent headlines. The map colours are
+                still sample data.
               </p>
               <div className="legend">
                 <span>Low activity</span>

@@ -103,7 +103,15 @@ Graceful Degradation: NewsAPI → GDELT → RSS → mock seed data
 
 ---
 
-## Frontend Setup
+## Setup
+
+Start the backend (needs Docker):
+
+```bash
+docker compose up -d --build
+```
+
+Then start the frontend:
 
 ```bash
 cd frontend
@@ -112,7 +120,8 @@ npm run dev
 ```
 
 The interactive map currently uses Natural Earth country boundaries (India point of view) and
-seed event activity. Backend and AI services are not yet connected.
+sample event activity. Headlines come from the BBC and Al Jazeera RSS feeds.
+The database, cache and AI services are not yet connected.
 
 **Prerequisites (planned):**
 - Node.js 18+, Python 3.11+
