@@ -26,6 +26,9 @@ function getCountryStyle(activity: number, selected: boolean): PathOptions {
   }
 }
 
+// Zoomed out further on phones, so that the whole world fits.
+const worldZoom = window.innerWidth < 600 ? 0.5 : 2
+
 function WorldMap({ selectedCountry, counts, onCountrySelect }: WorldMapProps) {
   // Colours are relative to the busiest country, from 0 to 100.
   const busiest = Math.max(1, ...Object.values(counts))
@@ -82,7 +85,7 @@ function WorldMap({ selectedCountry, counts, onCountrySelect }: WorldMapProps) {
         duration: 0.8,
       })
     } else {
-      mapRef.current?.flyTo([20, 0], 2, { duration: 0.6 })
+      mapRef.current?.flyTo([20, 0], worldZoom, { duration: 0.6 })
     }
   }, [selectedCountry])
 
@@ -90,8 +93,8 @@ function WorldMap({ selectedCountry, counts, onCountrySelect }: WorldMapProps) {
     <MapContainer
       ref={mapRef}
       center={[20, 0]}
-      zoom={2}
-      minZoom={2}
+      zoom={worldZoom}
+      minZoom={worldZoom}
       maxZoom={7}
       zoomSnap={0.5}
       maxBounds={[

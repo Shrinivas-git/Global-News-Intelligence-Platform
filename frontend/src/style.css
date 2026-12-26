@@ -354,3 +354,18 @@ button.status-chip:hover, button.status-chip[aria-pressed='true'] { border-color
   .insights { grid-template-columns: 1fr; }
   .map-card, .world-map { min-height: 380px; height: 380px; }
 }
+
+@media (max-width: 600px) {
+  .header-actions { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+  .header-actions .status-chip { justify-content: center; }
+  .toolbar-row { display: grid; grid-template-columns: 1fr 1fr; }
+  .search { grid-column: 1 / -1; }
+  .toolbar-row select:last-child { grid-column: 1 / -1; }
+  .toolbar input, .toolbar select, .subscribe input[type='email'] { width: 100%; font-size: 16px; }
+  .subscribe-row { flex-direction: column; }
+  .subscribe input[type='email'] { flex: none; }
+  .intro-title { font-size: 5vw; letter-spacing: 0.12em; white-space: nowrap; }
+  .map-legend { width: auto; right: 10px; bottom: 28px; left: 10px; }
+  .story-actions { gap: 22px; }
+  .story-actions button, .story-actions a { padding: 6px 0; }
+}
