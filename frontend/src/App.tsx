@@ -1,12 +1,15 @@
 import { useCallback, useEffect, useState } from 'react'
+import Brief from './components/Brief'
 import Footer from './components/Footer'
+import Insights from './components/Insights'
 import Intro from './components/Intro'
 import NewsList from './components/NewsList'
 import Subscribe from './components/Subscribe'
 import Toolbar from './components/Toolbar'
 import WorldMap from './components/WorldMap'
 import { legendGradient } from './mapData'
-import type { Filters, NewsResponse } from './types'
+import { useStored } from './storage'
+import type { Article, Filters, NewsResponse } from './types'
 
 export interface SelectedCountry {
   name: string
@@ -37,6 +40,43 @@ function App() {
   const [headlines, setHeadlines] = useState<NewsResponse>()
   const [limit, setLimit] = useState(30)
   const [tick, setTick] = useState(0)
+  const [saved, setSaved] = useStored<Article[]>('saved', [])
+  const [watched, setWatched] = useStored<string[]>('watched', [])
+  const [theme, setTheme] = useStored<'dark' | 'light'>('theme', 'dark')
+  const [showSaved, setShowSaved] = useState(false)
+  const [alert, setAlert] = useState<Article>()
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme
+  }, [theme])
+
+  const toggleSave = (article: Article) =>
+    setSaved((list) =>
+      list.some((item) => item.url === article.url)
+        ? list.filter((item) => item.url !== article.url)
+        : [article, ...list].slice(0, 100),
+    )
+  const toggleWatch = (name: string) =>
+    setWatched((list) =>
+      list.includes(name) ? list.filter((item) => item !== name) : [...list, name],
+    )
+
+  // Alert for a recent story that three or more publishers report, once each.
+  useEffect(() => {
+    const controller = new AbortController()
+    getJson<NewsResponse>('/api/news?hours=6&limit=100', controller.signal)
+      .then(({ articles }) => {
+        const big = articles
+          .filter((article) => article.also.length >= 2)
+          .sort((a, b) => b.also.length - a.also.length)[0]
+        if (big && localStorage.getItem('lastAlert') !== big.url) {
+          localStorage.setItem('lastAlert', big.url)
+          setAlert(big)
+        }
+      })
+      .catch(() => {})
+    return () => controller.abort()
+  }, [tick])
 
   const finishIntro = useCallback(() => setIntro(false), [])
 
@@ -111,6 +151,21 @@ function App() {
             <h1>World Event Monitor</h1>
           </div>
           <div className="header-actions">
+            <button
+              type="button"
+              className="status-chip"
+              onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
+            >
+              {theme === 'dark' ? '☀ Light' : '🌙 Dark'}
+            </button>
+            <button
+              type="button"
+              className="status-chip"
+              aria-pressed={showSaved}
+              onClick={() => setShowSaved(!showSaved)}
+            >
+              ★ Saved ({saved.length})
+            </button>
             <a className="status-chip" href="#subscribe">
               Get email updates
             </a>
@@ -144,6 +199,21 @@ function App() {
           onCountry={(name) => select({ name })}
         />
 
+        {watched.length > 0 && (
+          <div className="watchlist">
+            <strong>Following</strong>
+            {watched.map((name) => (
+              <button key={name} type="button" className="chip" onClick={() => {
+                setShowSaved(false)
+                select({ name })
+              }}>
+                {name}
+                <small>{counts[name] ?? 0}</small>
+              </button>
+            ))}
+          </div>
+        )}
+
         <section className="map-layout">
           <div className="map-card">
             <WorldMap
@@ -159,45 +229,93 @@ function App() {
           </div>
 
           <aside className="country-panel">
-            <p className="eyebrow">{selectedCountry ? 'Selected country' : 'Around the world'}</p>
-            <h2>{selectedCountry?.name ?? 'Top headlines'}</h2>
-            {data && (
-              <p className="result-count">
-                {data.total} {data.total === 1 ? 'story' : 'stories'}
-              </p>
-            )}
-            {!data ? (
-              <p className="panel-copy">
-                {loading
-                  ? 'Loading news…'
-                  : 'Could not load the news. Check that the backend is running.'}
-              </p>
-            ) : data.total === 0 ? (
-              <p className="panel-copy">Nothing matches. Try removing a filter.</p>
+            {showSaved ? (
+              <>
+                <p className="eyebrow">Kept in this browser</p>
+                <h2>Saved stories</h2>
+                <div className="news-scroll">
+                  {saved.length === 0 ? (
+                    <p className="panel-copy">Press “☆ Save” on a story to keep it here.</p>
+                  ) : (
+                    <NewsList articles={saved} saved={saved} onToggleSave={toggleSave} />
+                  )}
+                </div>
+                <button type="button" className="secondary-button" onClick={() => setShowSaved(false)}>
+                  Back to the news
+                </button>
+              </>
             ) : (
-              <div className={loading ? 'news-scroll is-loading' : 'news-scroll'}>
-                <NewsList articles={data.articles} />
-                {data.total > data.articles.length && limit < 100 && (
+              <>
+                <p className="eyebrow">{selectedCountry ? 'Selected country' : 'Around the world'}</p>
+                <h2>{selectedCountry?.name ?? 'Top headlines'}</h2>
+                {selectedCountry && (
                   <button
                     type="button"
-                    className="secondary-button"
-                    onClick={() => setLimit(100)}
+                    className="follow"
+                    aria-pressed={watched.includes(selectedCountry.name)}
+                    onClick={() => toggleWatch(selectedCountry.name)}
                   >
-                    Show more
+                    {watched.includes(selectedCountry.name) ? '✓ Following' : '+ Follow'}
                   </button>
                 )}
-              </div>
-            )}
-            {selectedCountry && (
-              <button type="button" className="secondary-button" onClick={() => select(null)}>
-                Back to the whole world
-              </button>
+                {data && (
+                  <p className="result-count">
+                    {data.total} {data.total === 1 ? 'story' : 'stories'}
+                  </p>
+                )}
+                {!data ? (
+                  <p className="panel-copy">
+                    {loading
+                      ? 'Loading news…'
+                      : 'Could not load the news. Check that the backend is running.'}
+                  </p>
+                ) : (
+                  <div className={loading ? 'news-scroll is-loading' : 'news-scroll'}>
+                    {selectedCountry && (
+                      <Brief key={selectedCountry.name} country={selectedCountry.name} />
+                    )}
+                    {data.total === 0 && (
+                      <p className="panel-copy">Nothing matches. Try removing a filter.</p>
+                    )}
+                    <NewsList articles={data.articles} saved={saved} onToggleSave={toggleSave} />
+                    {data.total > data.articles.length && limit < 100 && (
+                      <button type="button" className="secondary-button" onClick={() => setLimit(100)}>
+                        Show more
+                      </button>
+                    )}
+                  </div>
+                )}
+                {selectedCountry && (
+                  <button type="button" className="secondary-button" onClick={() => select(null)}>
+                    Back to the whole world
+                  </button>
+                )}
+              </>
             )}
           </aside>
         </section>
 
+        <Insights
+          tick={tick}
+          onCountry={(name) => {
+            setShowSaved(false)
+            select({ name })
+            window.scrollTo({ top: 0 })
+          }}
+        />
         <Subscribe country={selectedCountry?.name ?? ''} />
         <Footer sources={headlines?.sources ?? []} onReplay={() => setIntro(true)} />
+        {alert && !intro && (
+          <div className="toast" role="status">
+            <strong>Big story · {alert.also.length + 1} publishers</strong>
+            <a href={alert.url} target="_blank" rel="noreferrer">
+              {alert.title}
+            </a>
+            <button type="button" aria-label="Close alert" onClick={() => setAlert(undefined)}>
+              ×
+            </button>
+          </div>
+        )}
       </main>
     </>
   )

@@ -4,14 +4,16 @@ import re
 import time
 from collections import Counter, defaultdict
 from contextlib import asynccontextmanager
+from datetime import datetime, timedelta, timezone
 from html import escape
 
 from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel, Field
 
-from . import mailer, subscribers
+from . import mailer, store, subscribers
 from .categories import CATEGORIES
+from .dedupe import group
 from .news import get_articles
 from .search import (
     COUNTRY_NAMES,
@@ -27,7 +29,7 @@ logger = logging.getLogger(__name__)
 def _send_digests() -> None:
     articles = get_articles()
     if articles:
-        subscribers.send_due_digests(articles)
+        subscribers.send_due_digests(group(articles))
 
 
 async def _digest_loop() -> None:
@@ -50,11 +52,24 @@ async def lifespan(_: FastAPI):
 app = FastAPI(title="Global News Tracker", lifespan=lifespan)
 
 
+_history: tuple[list[dict], list[dict]] | None = None
+
+
 def _articles() -> list[dict]:
-    articles = get_articles()
-    if articles is None:
+    """Live articles plus the stored week, newest first."""
+    global _history
+    live = get_articles()
+    if live is None:
         raise HTTPException(502, "Could not reach the news feeds")
-    return articles
+    # Rebuild only when the feeds were fetched again.
+    if _history is None or _history[0] is not live:
+        try:
+            merged = store.with_history(live)
+        except Exception:  # the site still works without history
+            logger.exception("Could not use the news database")
+            merged = live
+        _history = (live, sort_articles(merged, "newest"))
+    return _history[1]
 
 
 @app.get("/health")
@@ -75,18 +90,18 @@ def news(
     everything = _articles()
     chosen = [category] if category else None
     matches = sort_articles(
-        filter_articles(everything, country, chosen, q, hours, source), sort
+        group(filter_articles(everything, country, chosen, q, hours, source)), sort
     )
     # Category counts ignore the category filter, so every button shows its total.
     totals = Counter(
         category_of(a)
-        for a in filter_articles(everything, country, None, q, hours, source)
+        for a in group(filter_articles(everything, country, None, q, hours, source))
     )
     fields = ("title", "url", "source", "published")
     return {
         "total": len(matches),
         "articles": [
-            {**{k: a[k] for k in fields}, "category": category_of(a)}
+            {**{k: a[k] for k in fields}, "category": category_of(a), "also": a["also"]}
             for a in matches[:limit]
         ],
         "categories": {name: totals[name] for name in CATEGORIES},
@@ -105,7 +120,7 @@ def activity(
     matches = filter_articles(
         _articles(), "", [category] if category else None, q, hours, source
     )
-    return {"counts": Counter(name for a in matches for name in countries_of(a))}
+    return {"counts": Counter(n for a in group(matches) for n in countries_of(a))}
 
 
 class Subscription(BaseModel):
@@ -178,3 +193,32 @@ def unsubscribe_page(token: str = Query(max_length=100)) -> HTMLResponse:
 def unsubscribe(token: str = Query(max_length=100)) -> HTMLResponse:
     done = subscribers.unsubscribe(token)
     return _page("Your email was removed." if done else "Already removed.")
+
+
+@app.get("/api/brief")
+def brief(country: str = Query(max_length=60)) -> dict:
+    """An automatic summary made by counting, not written by AI."""
+    stories = group(filter_articles(_articles(), country, hours=24))
+    topics = Counter(category_of(a) for a in stories if category_of(a) != "General")
+    widest = sorted(stories, key=lambda a: len(a["also"]), reverse=True)[:3]
+    return {
+        "total": len(stories),
+        "topics": [name for name, _ in topics.most_common(2)],
+        "top": [{"title": a["title"], "url": a["url"]} for a in widest],
+    }
+
+
+@app.get("/api/stats")
+def stats() -> dict:
+    """Numbers for the charts, over the stored week."""
+    stories = group(_articles())
+    today = datetime.now(timezone.utc).date()
+    days = [(today - timedelta(days=n)).isoformat() for n in range(6, -1, -1)]
+    per_day = Counter((a["published"] or "")[:10] for a in stories)
+    countries = Counter(n for a in stories for n in countries_of(a))
+    topics = Counter(category_of(a) for a in stories)
+    return {
+        "days": [{"name": d[5:], "count": per_day[d]} for d in days],
+        "countries": [{"name": n, "count": c} for n, c in countries.most_common(8)],
+        "categories": [{"name": n, "count": c} for n, c in topics.most_common()],
+    }

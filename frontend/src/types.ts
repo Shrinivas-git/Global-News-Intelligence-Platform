@@ -4,6 +4,7 @@ export interface Article {
   source: string
   category: string
   published: string | null
+  also: { source: string; url: string }[]
 }
 
 export interface NewsResponse {

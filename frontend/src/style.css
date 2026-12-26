@@ -224,8 +224,8 @@ html { scroll-behavior: smooth; }
 .news-list { margin: 0 0 12px; padding: 0 6px 0 0; list-style: none; }
 .news-list li { padding: 13px 0; border-bottom: 1px solid #1d3347; animation: rise 0.45s both; }
 .news-list em { font-size: 0.66rem; font-style: normal; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
-.news-list a { display: block; margin-top: 3px; color: #e6eef6; line-height: 1.45; text-decoration: none; transition: color 0.2s, transform 0.2s; }
-.news-list a:hover { color: #55d6c9; transform: translateX(4px); }
+.news-list a.headline { display: block; margin-top: 3px; color: #e6eef6; line-height: 1.45; text-decoration: none; transition: color 0.2s, transform 0.2s; }
+.news-list a.headline:hover { color: #55d6c9; transform: translateX(4px); }
 .news-list span { display: block; margin-top: 5px; color: #758b9d; font-size: 0.75rem; }
 .map-legend { position: absolute; z-index: 500; bottom: 14px; left: 14px; width: 260px; margin: 0; padding: 10px 12px; border-radius: 10px; background: rgba(6, 16, 27, 0.85); }
 .header-actions { display: flex; flex-wrap: wrap; gap: 10px; }
@@ -300,3 +300,57 @@ input:focus-visible, select:focus-visible, button:focus-visible { outline: 2px s
 }
 
 body:has(.intro) { overflow: hidden; }
+
+/* Saved stories, following, brief, charts and alerts */
+button.status-chip { cursor: pointer; font-family: inherit; }
+button.status-chip:hover, button.status-chip[aria-pressed='true'] { border-color: #55d6c9; color: #55d6c9; }
+.news-list .also a { margin-right: 8px; color: #55d6c9; }
+.story-actions { display: flex; gap: 14px; margin-top: 7px; }
+.story-actions button, .story-actions a { padding: 0; border: 0; color: #758b9d; background: none; font-size: 0.75rem; text-decoration: none; cursor: pointer; }
+.story-actions button:hover, .story-actions a:hover, .story-actions button[aria-pressed='true'] { color: #f7be50; }
+.follow { align-self: flex-start; margin-top: 10px; padding: 5px 14px; border: 1px solid #33516a; border-radius: 999px; color: #55d6c9; background: transparent; cursor: pointer; }
+.watchlist { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 14px; }
+.watchlist strong { color: #758b9d; font-size: 0.75rem; text-transform: uppercase; }
+.watchlist .chip { --chip: #55d6c9; }
+.brief { padding: 14px; margin-bottom: 6px; border: 1px solid #20394c; border-radius: 12px; background: rgba(36, 214, 186, 0.07); font-size: 0.85rem; }
+.brief p { margin: 6px 0; }
+.brief ul { margin: 0 0 8px; padding-left: 18px; }
+.brief a { color: inherit; }
+.brief small { color: #758b9d; }
+.insights { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin-top: 20px; }
+.chart { padding: 20px; border: 1px solid #1d3347; border-radius: 16px; background: rgba(10, 24, 38, 0.88); }
+.chart h3 { margin: 0 0 12px; font-size: 1rem; }
+.chart button { display: grid; grid-template-columns: 130px 1fr 40px; align-items: center; gap: 10px; width: 100%; padding: 5px 0; border: 0; color: inherit; background: none; font-size: 0.78rem; text-align: left; }
+.chart button:enabled { cursor: pointer; }
+.chart button:enabled:hover span { color: #55d6c9; }
+.chart span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chart i { height: 8px; border-radius: 999px; background: rgba(127, 147, 165, 0.18); }
+.chart b { display: block; height: 100%; border-radius: inherit; transition: width 0.8s; }
+.chart small { color: #758b9d; text-align: right; }
+.toast { position: fixed; z-index: 2000; right: 20px; bottom: 20px; width: min(360px, calc(100vw - 40px)); padding: 16px 40px 16px 16px; border: 1px solid #f04d67; border-radius: 12px; background: #0b1b2b; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45); animation: rise 0.5s both; }
+.toast strong { display: block; margin-bottom: 5px; color: #f04d67; font-size: 0.72rem; text-transform: uppercase; }
+.toast a { color: #e6eef6; line-height: 1.4; text-decoration: none; }
+.toast button { position: absolute; top: 8px; right: 10px; border: 0; color: #91a5b7; background: none; font-size: 1.3rem; cursor: pointer; }
+
+/* Light mode */
+:root[data-theme='light'] { color: #1f2d3d; background: #f3f6fa; }
+[data-theme='light'] body { background: #f3f6fa; }
+[data-theme='light'] :is(h1, h2, h3, .news-list a.headline, .footer h3, .toast a) { color: #0f1b2a; }
+[data-theme='light'] :is(.country-panel, .map-card, .chart, .ticker, .subscribe, .status-chip, .toast) { border-color: #d5dee8; background: #fff; box-shadow: 0 10px 30px rgba(15, 27, 42, 0.06); }
+[data-theme='light'] :is(input, select, .suggestions, .suggestions button) { border-color: #c5d2e0; color: #1f2d3d; background: #fff; }
+[data-theme='light'] :is(.chip, .secondary-button, .ticker a, .status-chip) { color: #35495e; }
+[data-theme='light'] :is(.chip-on) { color: #0f1b2a; }
+[data-theme='light'] .world-map { background: #dceaf5; }
+[data-theme='light'] :is(.eyebrow, .brief small) { color: #0e8f82; }
+[data-theme='light'] .map-legend { background: rgba(255, 255, 255, 0.9); }
+
+/* Phones */
+@media (max-width: 600px) {
+  .app-shell { padding: 12px; }
+  .toolbar .chips, .watchlist { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; }
+  .chip { white-space: nowrap; }
+  .toolbar select { flex: 1; min-width: 0; }
+  .country-panel, .subscribe { padding: 18px; }
+  .insights { grid-template-columns: 1fr; }
+  .map-card, .world-map { min-height: 380px; height: 380px; }
+}

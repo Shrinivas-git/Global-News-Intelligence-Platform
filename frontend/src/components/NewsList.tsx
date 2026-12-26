@@ -8,21 +8,49 @@ function ago(published: string) {
   return `${Math.round(minutes / 1440)} d ago`
 }
 
-function NewsList({ articles }: { articles: Article[] }) {
+interface NewsListProps {
+  articles: Article[]
+  saved: Article[]
+  onToggleSave: (article: Article) => void
+}
+
+function NewsList({ articles, saved, onToggleSave }: NewsListProps) {
   return (
     <ul className="news-list">
-      {articles.map((article, index) => (
-        <li key={article.url} style={{ animationDelay: `${Math.min(index, 12) * 45}ms` }}>
-          <em style={{ color: categoryColors[article.category] }}>{article.category}</em>
-          <a href={article.url} target="_blank" rel="noreferrer">
-            {article.title}
-          </a>
-          <span>
-            {article.source}
-            {article.published && ` · ${ago(article.published)}`}
-          </span>
-        </li>
-      ))}
+      {articles.map((article, index) => {
+        const isSaved = saved.some((item) => item.url === article.url)
+        const share = `https://wa.me/?text=${encodeURIComponent(`${article.title} ${article.url}`)}`
+        return (
+          <li key={article.url} style={{ animationDelay: `${Math.min(index, 12) * 45}ms` }}>
+            <em style={{ color: categoryColors[article.category] }}>{article.category}</em>
+            <a className="headline" href={article.url} target="_blank" rel="noreferrer">
+              {article.title}
+            </a>
+            <span>
+              {article.source}
+              {article.published && ` · ${ago(article.published)}`}
+            </span>
+            {article.also?.length > 0 && (
+              <span className="also">
+                Also:{' '}
+                {article.also.map((other) => (
+                  <a key={other.url} href={other.url} target="_blank" rel="noreferrer">
+                    {other.source}
+                  </a>
+                ))}
+              </span>
+            )}
+            <div className="story-actions">
+              <button type="button" aria-pressed={isSaved} onClick={() => onToggleSave(article)}>
+                {isSaved ? '★ Saved' : '☆ Save'}
+              </button>
+              <a href={share} target="_blank" rel="noreferrer">
+                Share on WhatsApp
+              </a>
+            </div>
+          </li>
+        )
+      })}
     </ul>
   )
 }
