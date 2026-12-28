@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import type { Disaster } from '../disasters'
 import { eventsIn } from '../inCountry'
 import Brief from './Brief'
+import CountUp from './CountUp'
 
 interface Facts {
   description: string
@@ -29,9 +30,18 @@ const compact = new Intl.NumberFormat('en', { notation: 'compact', maximumFracti
 function rows(facts: Facts) {
   const sameLeader = facts.state === facts.government
   return [
-    ['Population', facts.population && compact.format(facts.population), facts.population_year],
+    [
+      'Population',
+      facts.population && (
+        <CountUp value={facts.population} format={(n) => compact.format(n)} />
+      ),
+      facts.population_year,
+    ],
     [facts.capital.length > 1 ? 'Capitals' : 'Capital', facts.capital.join(', ')],
-    ['Area', facts.area && `${facts.area.toLocaleString('en')} km²`],
+    [
+      'Area',
+      facts.area && <CountUp value={facts.area} format={(n) => `${n.toLocaleString('en')} km²`} />,
+    ],
     [facts.state_title, facts.state],
     [facts.government_title, sameLeader ? '' : facts.government],
     ['Official languages', facts.languages.join(', ')],
@@ -87,7 +97,7 @@ function CountryProfile({ name, onEmail }: { name: string; onEmail: () => void }
             [events && events.length - (quakes ?? 0), 'storms, floods, volcanoes'],
           ].map(([value, label]) => (
             <div key={label}>
-              <strong>{value ?? '–'}</strong>
+              <strong>{value === undefined ? '–' : <CountUp value={value as number} />}</strong>
               <span>{label}</span>
             </div>
           ))}
@@ -97,7 +107,7 @@ function CountryProfile({ name, onEmail }: { name: string; onEmail: () => void }
       {facts && (
         <dl className="profile-facts">
           {rows(facts).map(([label, value, note]) => (
-            <div key={label}>
+            <div key={label as string}>
               <dt>{label}</dt>
               <dd>
                 {value}
