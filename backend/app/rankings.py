@@ -16,7 +16,7 @@ import urllib.parse
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import arsenal, colleges
+from . import arsenal, cities, colleges, hdi
 from .facts import _find_countries, _get, _query, save
 
 logger = logging.getLogger(__name__)
@@ -40,9 +40,26 @@ FIGURES = [
     ("growth", "Economy", "Fastest growing economies", "NY.GDP.MKTP.KD.ZG", "percent", False),
     ("inflation", "Economy", "Highest inflation", "FP.CPI.TOTL.ZG", "percent", False),
     ("jobs", "Economy", "Lowest unemployment", "SL.UEM.TOTL.ZS", "percent", True),
+    ("income-ppp", "Economy", "Highest income per person (by buying power)", "NY.GDP.PCAP.PP.CD", "money", False),
+    ("exports", "Economy", "Biggest exporters", "NE.EXP.GNFS.CD", "money", False),
+    ("imports", "Economy", "Biggest importers", "NE.IMP.GNFS.CD", "money", False),
+    ("reserves", "Economy", "Biggest reserves (with gold)", "FI.RES.TOTL.CD", "money", False),
+    ("fdi", "Economy", "Most foreign investment received", "BX.KLT.DINV.CD.WD", "money", False),
+    ("remittances", "Economy", "Most money sent home from abroad", "BX.TRF.PWKR.CD.DT", "money", False),
+    ("manufacturing", "Economy", "Biggest manufacturing", "NV.IND.MANF.CD", "money", False),
+    ("stocks", "Economy", "Biggest stock markets", "CM.MKT.LCAP.CD", "money", False),
+    ("debt", "Economy", "Most external debt", "DT.DOD.DECT.CD", "money", False),
+    ("poverty", "Economy", "Least extreme poverty", "SI.POV.DDAY", "percent", True),
+    ("inequality", "Economy", "Lowest inequality (Gini)", "SI.POV.GINI", "number", True),
     ("population", "Population", "Most people", "SP.POP.TOTL", "number", False),
     ("population-growth", "Population", "Fastest growing population", "SP.POP.GROW", "percent", False),
     ("life", "Population", "Longest life expectancy", "SP.DYN.LE00.IN", "years", False),
+    ("density", "Population", "Most crowded (people per km²)", "EN.POP.DNST", "number", False),
+    ("urban", "Population", "Most people in cities (share)", "SP.URB.TOTL.IN.ZS", "percent", False),
+    ("young", "Population", "Youngest (share under 15)", "SP.POP.0014.TO.ZS", "percent", False),
+    ("old", "Population", "Oldest (share 65 and over)", "SP.POP.65UP.TO.ZS", "percent", False),
+    ("births", "Population", "Highest birth rate (per 1,000 people)", "SP.DYN.CBRT.IN", "number", False),
+    ("migrants", "Population", "Most migrants living there", "SM.POP.TOTL", "number", False),
     ("soldiers", "Defence", "Most soldiers", "MS.MIL.TOTL.P1", "number", False),
     ("farmland", "Agriculture & food", "Most farm land", "AG.LND.AGRI.K2", "km2", False),
     ("cereal", "Agriculture & food", "Biggest grain harvest", "AG.PRD.CREL.MT", "tonnes", False),
@@ -68,6 +85,12 @@ TOTALS = [
 ]
 # College enrolment can pass 100% because older and foreign students are counted.
 NOTES = {
+    "stocks": "Value of listed companies. Countries without a figure are left out.",
+    "debt": "Mostly developing countries report this, so many rich countries are missing.",
+    "poverty": "Share living on less than $3 a day (2021 prices). Countries measure this "
+               "differently and in different years.",
+    "inequality": "0 means everyone is equal. Some countries measure income and others "
+                  "spending, in different years, so compare with care.",
     "college": "Students of any age as a share of the college-age group, so it can pass 100%.",
 }
 
@@ -247,6 +270,8 @@ def build() -> dict:
     )
     rankings += arsenal.build()
     rankings += colleges.build()
+    rankings += cities.build()
+    rankings.append(hdi.build(names))
     return {"updated": datetime.now(timezone.utc).date().isoformat(), "rankings": rankings}
 
 
