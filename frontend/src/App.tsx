@@ -9,6 +9,7 @@ import KeywordAlerts from './components/KeywordAlerts'
 import type { Alert } from './components/KeywordAlerts'
 import Intro from './components/Intro'
 import NewsList from './components/NewsList'
+import Rankings from './components/Rankings'
 import Subscribe from './components/Subscribe'
 import Toolbar from './components/Toolbar'
 import WorldMap from './components/WorldMap'
@@ -208,6 +209,9 @@ function App() {
             >
               ★ Saved ({saved.length})
             </button>
+            <a className="status-chip" href="#rankings">
+              🏆 Rankings
+            </a>
             <a className="status-chip" href="#subscribe">
               Get email updates
             </a>
@@ -427,6 +431,12 @@ function App() {
             }}
           />
         )}
+        <Rankings
+          onCountry={(name) => {
+            openCountry(name)
+            window.scrollTo({ top: 0 })
+          }}
+        />
         <Subscribe key={`email-${emailCountry}`} country={emailCountry} />
         <Advertise />
         <Footer sources={headlines?.sources ?? []} onReplay={() => setIntro(true)} />
