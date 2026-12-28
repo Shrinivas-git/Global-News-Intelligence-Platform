@@ -72,3 +72,15 @@ def test_every_sport_has_lists_that_open():
     assert len(ids) == len(set(ids))
     for item in listed:
         assert client.get(f"/api/rankings/{item['id']}").json()["rows"]
+
+
+def test_icc_rankings_are_credited_and_dated():
+    rows = _row("Rank", "Name", "Rating", tag="th")
+    rows += "".join(_row(n, f"P{n}", 900 - n) for n in (1, 2, 3))
+    rows += '<tr><td colspan="3">Reference: ICC Rankings, 22 December 2026</td></tr>'
+    html = _page("Top 10 Test batsmen", rows)
+    data = sports.build(lambda title: read_tables(html))
+    entry = next(r for r in data["lists"] if r["id"] == "cricket-test-icc-ranking-batters")
+    assert entry["source"] == "ICC"
+    assert entry["as_of"] == "22 December 2026"
+    assert [r["name"] for r in entry["rows"]] == ["P1", "P2", "P3"]
