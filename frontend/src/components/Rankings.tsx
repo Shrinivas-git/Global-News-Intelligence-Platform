@@ -6,13 +6,16 @@ interface Summary {
   category: string
   title: string
   ours: boolean
+  sport?: string
+  group?: string
 }
 
 interface Ranking extends Summary {
   unit: string
   source: string
   method: string
-  rows: { name: string; value: number | string; year?: string; detail?: string }[]
+  url?: string
+  rows: { name: string; value: number | string; year?: string; detail?: string; place?: number }[]
 }
 
 const onMap = new Set(countries.features.map((country) => country.properties.name))
@@ -56,8 +59,8 @@ function Table({ id, onCountry }: { id: string; onCountry: (name: string) => voi
 
   // India is always shown, with its true place.
   const rows = ranking.rows
-    .map((row, index) => ({ ...row, place: index + 1 }))
-    .filter((row) => all || row.place <= 10 || row.name === 'India')
+    .map((row, index) => ({ ...row, place: row.place ?? index + 1 }))
+    .filter((row, index) => all || index < 10 || row.name === 'India')
 
   return (
     <>
@@ -69,7 +72,12 @@ function Table({ id, onCountry }: { id: string; onCountry: (name: string) => voi
       )}
       <ol className="rank-list">
         {rows.map((row) => (
-          <li key={row.name} className={row.name === 'India' ? 'rank-india' : undefined}>
+          <li
+            key={`${row.place}-${row.name}`}
+            className={
+              row.name === 'India' || /\bIndia\b/.test(row.detail ?? '') ? 'rank-india' : undefined
+            }
+          >
             <b>{row.place}</b>
             {onMap.has(row.name) ? (
               <button type="button" onClick={() => onCountry(row.name)}>
@@ -93,7 +101,15 @@ function Table({ id, onCountry }: { id: string; onCountry: (name: string) => voi
       )}
       {ranking.source && (
         <p className="profile-source">
-          Data: {ranking.source} ({ranking.source === 'World Bank' ? 'CC BY 4.0' : 'CC BY-SA'}).
+          Data:{' '}
+          {ranking.url ? (
+            <a href={ranking.url} target="_blank" rel="noreferrer">
+              {ranking.source}
+            </a>
+          ) : (
+            ranking.source
+          )}{' '}
+          ({ranking.source === 'World Bank' ? 'CC BY 4.0' : 'CC BY-SA'}).
         </p>
       )}
     </>
@@ -104,6 +120,8 @@ function Rankings({ onCountry }: { onCountry: (name: string) => void }) {
   const [list, setList] = useState<Summary[]>([])
   const [category, setCategory] = useState('Economy')
   const [chosen, setChosen] = useState('gdp')
+  const [sport, setSport] = useState('Cricket')
+  const [group, setGroup] = useState('Test')
 
   useEffect(() => {
     const controller = new AbortController()
@@ -116,6 +134,20 @@ function Rankings({ onCountry }: { onCountry: (name: string) => void }) {
   if (!list.length) return null
   const categories = [...new Set(list.map((item) => item.category))]
   const inCategory = list.filter((item) => item.category === category)
+  const unique = (values: (string | undefined)[]) => [...new Set(values.filter(Boolean))] as string[]
+  const sports = unique(inCategory.map((item) => item.sport))
+  const groups = unique(inCategory.filter((item) => item.sport === sport).map((item) => item.group))
+  const shown = sports.length
+    ? inCategory.filter((item) => item.sport === sport && item.group === group)
+    : inCategory
+
+  const openSport = (name: string, wanted?: string) => {
+    const lists = list.filter((item) => item.sport === name)
+    const first = lists.find((item) => item.group === wanted) ?? lists[0]
+    setSport(name)
+    setGroup(first.group!)
+    setChosen(first.id)
+  }
 
   return (
     <section className="rankings" id="rankings">
@@ -130,15 +162,47 @@ function Rankings({ onCountry }: { onCountry: (name: string) => void }) {
             aria-pressed={name === category}
             onClick={() => {
               setCategory(name)
-              setChosen(list.find((item) => item.category === name)!.id)
+              if (name === 'Sports') openSport('Cricket', 'Test')
+              else setChosen(list.find((item) => item.category === name)!.id)
             }}
           >
             {name}
           </button>
         ))}
       </div>
+      {sports.length > 0 && (
+        <>
+          <div className="chips rank-sports" role="group" aria-label="Sport">
+            {sports.map((name) => (
+              <button
+                key={name}
+                type="button"
+                className={name === sport ? 'chip chip-on' : 'chip'}
+                aria-pressed={name === sport}
+                onClick={() => openSport(name)}
+              >
+                {name}
+              </button>
+            ))}
+          </div>
+          {groups.length > 1 && (
+            <div className="rank-choices" role="group" aria-label="Format or group">
+              {groups.map((name) => (
+                <button
+                  key={name}
+                  type="button"
+                  aria-pressed={name === group}
+                  onClick={() => openSport(sport, name)}
+                >
+                  {name}
+                </button>
+              ))}
+            </div>
+          )}
+        </>
+      )}
       <div className="rank-choices" role="group" aria-label="Ranking">
-        {inCategory.map((item) => (
+        {shown.map((item) => (
           <button
             key={item.id}
             type="button"

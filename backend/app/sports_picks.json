@@ -1,0 +1,14 @@
+{
+  "method": "Men's all-time picks by our editors, judged on record, quality of opponents and match-winning performances. Opinion, not measurement, and not current form.",
+  "lists": [
+    ["Cricket", "Test", "batters", ["Don Bradman", "Sachin Tendulkar", "Brian Lara", "Viv Richards", "Garfield Sobers", "Jacques Kallis", "Ricky Ponting", "Steve Smith", "Rahul Dravid", "Joe Root"]],
+    ["Cricket", "Test", "bowlers", ["Muttiah Muralitharan", "Shane Warne", "Malcolm Marshall", "Glenn McGrath", "Wasim Akram", "James Anderson", "Richard Hadlee", "Curtly Ambrose", "Dale Steyn", "Jasprit Bumrah"]],
+    ["Cricket", "Test", "all-rounders", ["Garfield Sobers", "Jacques Kallis", "Imran Khan", "Ian Botham", "Kapil Dev", "Richard Hadlee", "Keith Miller", "Ravindra Jadeja", "Ben Stokes", "Ravichandran Ashwin"]],
+    ["Cricket", "ODI", "batters", ["Virat Kohli", "Sachin Tendulkar", "Viv Richards", "Rohit Sharma", "AB de Villiers", "Ricky Ponting", "Kumar Sangakkara", "MS Dhoni", "Sanath Jayasuriya", "Hashim Amla"]],
+    ["Cricket", "ODI", "bowlers", ["Wasim Akram", "Muttiah Muralitharan", "Glenn McGrath", "Joel Garner", "Mitchell Starc", "Waqar Younis", "Shane Warne", "Jasprit Bumrah", "Brett Lee", "Curtly Ambrose"]],
+    ["Cricket", "ODI", "all-rounders", ["Kapil Dev", "Jacques Kallis", "Imran Khan", "Shakib Al Hasan", "Sanath Jayasuriya", "Andrew Flintoff", "Lance Klusener", "Shahid Afridi", "Ben Stokes", "Yuvraj Singh"]],
+    ["Cricket", "T20I", "batters", ["Virat Kohli", "Rohit Sharma", "Suryakumar Yadav", "Babar Azam", "Jos Buttler", "Chris Gayle", "Mohammad Rizwan", "David Warner", "AB de Villiers", "Travis Head"]],
+    ["Cricket", "T20I", "bowlers", ["Jasprit Bumrah", "Rashid Khan", "Lasith Malinga", "Sunil Narine", "Shaheen Afridi", "Trent Boult", "Wanindu Hasaranga", "Adil Rashid", "Arshdeep Singh", "Saeed Ajmal"]],
+    ["Cricket", "T20I", "all-rounders", ["Shakib Al Hasan", "Hardik Pandya", "Shahid Afridi", "Andre Russell", "Shane Watson", "Glenn Maxwell", "Mohammad Nabi", "Wanindu Hasaranga", "Sikandar Raza", "Marcus Stoinis"]]
+  ]
+}

@@ -1,0 +1,7713 @@
+{
+ "updated": "2026-12-28",
+ "lists": [
+  {
+   "id": "cricket-test-most-runs",
+   "sport": "Cricket",
+   "group": "Test",
+   "title": "Most runs",
+   "rows": [
+    {
+     "name": "Sachin Tendulkar",
+     "value": "15,921",
+     "detail": "India · 1989-2013",
+     "place": 1
+    },
+    {
+     "name": "Joe Root",
+     "value": "14,445",
+     "detail": "England · 2012–Present",
+     "place": 2
+    },
+    {
+     "name": "Ricky Ponting",
+     "value": "13,378",
+     "detail": "Australia · 1995-2012",
+     "place": 3
+    },
+    {
+     "name": "Jacques Kallis",
+     "value": "13,289",
+     "detail": "South Africa · 1995-2013",
+     "place": 4
+    },
+    {
+     "name": "Rahul Dravid",
+     "value": "13,288",
+     "detail": "India · 1996-2012",
+     "place": 5
+    },
+    {
+     "name": "Alastair Cook",
+     "value": "12,472",
+     "detail": "England · 2006-2018",
+     "place": 6
+    },
+    {
+     "name": "Kumar Sangakkara",
+     "value": "12,400",
+     "detail": "Sri Lanka · 2000-2015",
+     "place": 7
+    },
+    {
+     "name": "Brian Lara",
+     "value": "11,953",
+     "detail": "West Indies · 1990-2006",
+     "place": 8
+    },
+    {
+     "name": "Shivnarine Chanderpaul",
+     "value": "11,867",
+     "detail": "West Indies · 1994-2015",
+     "place": 9
+    },
+    {
+     "name": "Mahela Jayawardene",
+     "value": "11,814",
+     "detail": "Sri Lanka · 1997-2014",
+     "place": 10
+    },
+    {
+     "name": "Steve Smith",
+     "value": "11,178",
+     "detail": "Australia · 2010-Present",
+     "place": 11
+    },
+    {
+     "name": "Allan Border",
+     "value": "11,174",
+     "detail": "Australia · 1978-1994",
+     "place": 12
+    },
+    {
+     "name": "Steve Waugh",
+     "value": "10,927",
+     "detail": "Australia · 1985-2004",
+     "place": 13
+    },
+    {
+     "name": "Sunil Gavaskar",
+     "value": "10,122",
+     "detail": "India · 1971-1987",
+     "place": 14
+    },
+    {
+     "name": "Younis Khan",
+     "value": "10,099",
+     "detail": "Pakistan · 2000-2017",
+     "place": 15
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_players_who_have_scored_10%2C000_or_more_runs_in_Test_cricket"
+  },
+  {
+   "id": "cricket-test-most-wickets",
+   "sport": "Cricket",
+   "group": "Test",
+   "title": "Most wickets",
+   "rows": [
+    {
+     "name": "Muttiah Muralitharan",
+     "value": "800",
+     "detail": "Sri Lanka",
+     "place": 1
+    },
+    {
+     "name": "Shane Warne",
+     "value": "708",
+     "detail": "Australia",
+     "place": 2
+    },
+    {
+     "name": "James Anderson",
+     "value": "704",
+     "detail": "England",
+     "place": 3
+    },
+    {
+     "name": "Anil Kumble",
+     "value": "619",
+     "detail": "India",
+     "place": 4
+    },
+    {
+     "name": "Stuart Broad",
+     "value": "604",
+     "detail": "England",
+     "place": 5
+    },
+    {
+     "name": "Nathan Lyon",
+     "value": "577",
+     "detail": "Australia",
+     "place": 6
+    },
+    {
+     "name": "Glenn McGrath",
+     "value": "563",
+     "detail": "Australia",
+     "place": 7
+    },
+    {
+     "name": "Ravichandran Ashwin",
+     "value": "537",
+     "detail": "India",
+     "place": 8
+    },
+    {
+     "name": "Courtney Walsh",
+     "value": "519",
+     "detail": "West Indies",
+     "place": 9
+    },
+    {
+     "name": "Mitchell Starc",
+     "value": "465",
+     "detail": "Australia",
+     "place": 10
+    },
+    {
+     "name": "Dale Steyn",
+     "value": "439",
+     "detail": "South Africa",
+     "place": 11
+    },
+    {
+     "name": "Kapil Dev",
+     "value": "434",
+     "detail": "India",
+     "place": 12
+    },
+    {
+     "name": "Rangana Herath",
+     "value": "433",
+     "detail": "Sri Lanka",
+     "place": 13
+    },
+    {
+     "name": "Richard Hadlee",
+     "value": "431",
+     "detail": "New Zealand",
+     "place": 14
+    },
+    {
+     "name": "Shaun Pollock",
+     "value": "421",
+     "detail": "South Africa",
+     "place": 15
+    },
+    {
+     "name": "Harbhajan Singh",
+     "value": "417",
+     "detail": "India",
+     "place": 16
+    },
+    {
+     "name": "Wasim Akram",
+     "value": "414",
+     "detail": "Pakistan",
+     "place": 17
+    },
+    {
+     "name": "Curtly Ambrose",
+     "value": "405",
+     "detail": "West Indies",
+     "place": 18
+    },
+    {
+     "name": "Tim Southee",
+     "value": "391",
+     "detail": "New Zealand",
+     "place": 19
+    },
+    {
+     "name": "Makhaya Ntini",
+     "value": "390",
+     "detail": "South Africa",
+     "place": 20
+    },
+    {
+     "name": "Ian Botham",
+     "value": "383",
+     "detail": "England",
+     "place": 21
+    },
+    {
+     "name": "Malcolm Marshall",
+     "value": "376",
+     "detail": "West Indies",
+     "place": 22
+    },
+    {
+     "name": "Waqar Younis",
+     "value": "373",
+     "detail": "Pakistan",
+     "place": 23
+    },
+    {
+     "name": "Kagiso Rabada",
+     "value": "363",
+     "detail": "South Africa",
+     "place": 24
+    },
+    {
+     "name": "Imran Khan",
+     "value": "362",
+     "detail": "Pakistan",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_bowlers_who_have_taken_300_or_more_wickets_in_Test_cricket"
+  },
+  {
+   "id": "cricket-test-best-batting-average",
+   "sport": "Cricket",
+   "group": "Test",
+   "title": "Best batting average",
+   "rows": [
+    {
+     "name": "Don Bradman",
+     "value": "99.94",
+     "place": 1
+    },
+    {
+     "name": "Kamindu Mendis",
+     "value": "62.66",
+     "place": 2
+    },
+    {
+     "name": "Adam Voges",
+     "value": "61.88",
+     "place": 3
+    },
+    {
+     "name": "Graeme Pollock",
+     "value": "60.97",
+     "place": 4
+    },
+    {
+     "name": "George Headley",
+     "value": "60.83",
+     "place": 5
+    },
+    {
+     "name": "Herbert Sutcliffe",
+     "value": "60.73",
+     "place": 6
+    },
+    {
+     "name": "Eddie Paynter",
+     "value": "59.23",
+     "place": 7
+    },
+    {
+     "name": "Ken Barrington",
+     "value": "58.67",
+     "place": 8
+    },
+    {
+     "name": "Everton Weekes",
+     "value": "58.61",
+     "place": 9
+    },
+    {
+     "name": "Wally Hammond",
+     "value": "58.45",
+     "place": 10
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/Batting_average_%28cricket%29"
+  },
+  {
+   "id": "cricket-test-best-bowling-average",
+   "sport": "Cricket",
+   "group": "Test",
+   "title": "Best bowling average",
+   "rows": [
+    {
+     "name": "Charles Marriott (ENG)",
+     "value": "8.72",
+     "place": 1
+    },
+    {
+     "name": "Frederick Martin (ENG)",
+     "value": "10.07",
+     "place": 2
+    },
+    {
+     "name": "George Lohmann (ENG)",
+     "value": "10.75",
+     "place": 3
+    },
+    {
+     "name": "Laurie Nash (AUS)",
+     "value": "12.60",
+     "place": 4
+    },
+    {
+     "name": "John Ferris (AUS/ENG)",
+     "value": "12.70",
+     "place": 5
+    },
+    {
+     "name": "Tom Horan (AUS)",
+     "value": "13.00",
+     "place": 6
+    },
+    {
+     "name": "Harry Dean (ENG)",
+     "value": "13.90",
+     "place": 7
+    },
+    {
+     "name": "Albert Trott (AUS/ENG)",
+     "value": "15.00",
+     "place": 8
+    },
+    {
+     "name": "Mike Procter (SA)",
+     "value": "15.02",
+     "place": 9
+    },
+    {
+     "name": "Jack Iverson (AUS)",
+     "value": "15.23",
+     "place": 10
+    },
+    {
+     "name": "Tom Kendall (AUS)",
+     "value": "15.35",
+     "place": 11
+    },
+    {
+     "name": "Alec Hurwood (AUS)",
+     "value": "15.45",
+     "place": 12
+    },
+    {
+     "name": "Billy Barnes (ENG)",
+     "value": "15.54",
+     "place": 13
+    },
+    {
+     "name": "John Trim (WI)",
+     "value": "16.16",
+     "place": 14
+    },
+    {
+     "name": "Billy Bates (ENG)",
+     "value": "16.42",
+     "place": 15
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/Bowling_average"
+  },
+  {
+   "id": "cricket-women-s-test-best-batting-average",
+   "sport": "Cricket",
+   "group": "Women’s Test",
+   "title": "Best batting average",
+   "rows": [
+    {
+     "name": "Denise Annetts",
+     "value": "81.90",
+     "place": 1
+    },
+    {
+     "name": "Shafali Verma",
+     "value": "63.00",
+     "place": 2
+    },
+    {
+     "name": "Lorraine Hill",
+     "value": "62.37",
+     "place": 3
+    },
+    {
+     "name": "Enid Bakewell",
+     "value": "59.88",
+     "place": 4
+    },
+    {
+     "name": "Belinda Haggett",
+     "value": "58.61",
+     "place": 5
+    },
+    {
+     "name": "Ellyse Perry",
+     "value": "58.12",
+     "place": 6
+    },
+    {
+     "name": "Betty Wilson",
+     "value": "57.46",
+     "place": 7
+    },
+    {
+     "name": "Smriti Mandhana",
+     "value": "57.18",
+     "place": 8
+    },
+    {
+     "name": "Karen Rolton",
+     "value": "55.66",
+     "place": 9
+    },
+    {
+     "name": "Debbie Hockley",
+     "value": "52.04",
+     "place": 10
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/Batting_average_%28cricket%29"
+  },
+  {
+   "id": "cricket-test-most-centuries",
+   "sport": "Cricket",
+   "group": "Test",
+   "title": "Most centuries",
+   "rows": [
+    {
+     "name": "Sachin Tendulkar",
+     "value": "51",
+     "detail": "India",
+     "place": 1
+    },
+    {
+     "name": "Jacques Kallis",
+     "value": "45",
+     "detail": "South Africa",
+     "place": 2
+    },
+    {
+     "name": "Joe Root",
+     "value": "42",
+     "detail": "England",
+     "place": 3
+    },
+    {
+     "name": "Ricky Ponting",
+     "value": "41",
+     "detail": "Australia / World XI",
+     "place": 4
+    },
+    {
+     "name": "Kumar Sangakkara",
+     "value": "38",
+     "detail": "Sri Lanka",
+     "place": 5
+    },
+    {
+     "name": "Steve Smith",
+     "value": "37",
+     "detail": "Australia",
+     "place": 6
+    },
+    {
+     "name": "Rahul Dravid",
+     "value": "36",
+     "detail": "India",
+     "place": 7
+    },
+    {
+     "name": "Mahela Jayawardene",
+     "value": "34",
+     "detail": "Sri Lanka / Asia XI",
+     "place": 8
+    },
+    {
+     "name": "Brian Lara",
+     "value": "34",
+     "detail": "West Indies",
+     "place": 8
+    },
+    {
+     "name": "Younis Khan",
+     "value": "34",
+     "detail": "Pakistan",
+     "place": 8
+    },
+    {
+     "name": "Sunil Gavaskar",
+     "value": "34",
+     "detail": "India",
+     "place": 8
+    },
+    {
+     "name": "Kane Williamson",
+     "value": "33",
+     "detail": "New Zealand",
+     "place": 12
+    },
+    {
+     "name": "Alastair Cook",
+     "value": "33",
+     "detail": "England",
+     "place": 12
+    },
+    {
+     "name": "Steve Waugh",
+     "value": "32",
+     "detail": "Australia",
+     "place": 14
+    },
+    {
+     "name": "Virat Kohli",
+     "value": "30",
+     "detail": "India",
+     "place": 15
+    },
+    {
+     "name": "Shivnarine Chanderpaul",
+     "value": "30",
+     "detail": "West Indies",
+     "place": 15
+    },
+    {
+     "name": "Matthew Hayden",
+     "value": "30",
+     "detail": "Australia",
+     "place": 15
+    },
+    {
+     "name": "Don Bradman",
+     "value": "29",
+     "detail": "Australia",
+     "place": 18
+    },
+    {
+     "name": "Hashim Amla",
+     "value": "28",
+     "detail": "South Africa",
+     "place": 19
+    },
+    {
+     "name": "Michael Clarke",
+     "value": "28",
+     "detail": "Australia",
+     "place": 19
+    },
+    {
+     "name": "Graeme Smith",
+     "value": "27",
+     "detail": "South Africa",
+     "place": 21
+    },
+    {
+     "name": "Allan Border",
+     "value": "27",
+     "detail": "Australia",
+     "place": 21
+    },
+    {
+     "name": "David Warner",
+     "value": "26",
+     "detail": "Australia",
+     "place": 23
+    },
+    {
+     "name": "Garfield Sobers",
+     "value": "26",
+     "detail": "West Indies",
+     "place": 23
+    },
+    {
+     "name": "Inzamam-ul-Haq",
+     "value": "25",
+     "detail": "Pakistan",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_cricketers_by_number_of_international_centuries_scored"
+  },
+  {
+   "id": "cricket-odi-most-centuries",
+   "sport": "Cricket",
+   "group": "ODI",
+   "title": "Most centuries",
+   "rows": [
+    {
+     "name": "Virat Kohli",
+     "value": "57",
+     "detail": "India",
+     "place": 1
+    },
+    {
+     "name": "Sachin Tendulkar",
+     "value": "49",
+     "detail": "India",
+     "place": 2
+    },
+    {
+     "name": "Rohit Sharma",
+     "value": "37",
+     "detail": "India",
+     "place": 3
+    },
+    {
+     "name": "Ricky Ponting",
+     "value": "30",
+     "detail": "Australia / World XI",
+     "place": 4
+    },
+    {
+     "name": "Sanath Jayasuriya",
+     "value": "28",
+     "detail": "Sri Lanka",
+     "place": 5
+    },
+    {
+     "name": "Hashim Amla",
+     "value": "27",
+     "detail": "South Africa",
+     "place": 6
+    },
+    {
+     "name": "Kumar Sangakkara",
+     "value": "25",
+     "detail": "Sri Lanka",
+     "place": 7
+    },
+    {
+     "name": "AB de Villiers",
+     "value": "25",
+     "detail": "South Africa",
+     "place": 7
+    },
+    {
+     "name": "Chris Gayle",
+     "value": "25",
+     "detail": "West Indies",
+     "place": 7
+    },
+    {
+     "name": "Quinton de Kock",
+     "value": "23",
+     "detail": "South Africa",
+     "place": 10
+    },
+    {
+     "name": "David Warner",
+     "value": "22",
+     "detail": "Australia",
+     "place": 11
+    },
+    {
+     "name": "Tillakaratne Dilshan",
+     "value": "22",
+     "detail": "Sri Lanka",
+     "place": 11
+    },
+    {
+     "name": "Sourav Ganguly",
+     "value": "22",
+     "detail": "India",
+     "place": 11
+    },
+    {
+     "name": "Ross Taylor",
+     "value": "21",
+     "detail": "New Zealand",
+     "place": 14
+    },
+    {
+     "name": "Herschelle Gibbs",
+     "value": "21",
+     "detail": "South Africa",
+     "place": 14
+    },
+    {
+     "name": "Shai Hope",
+     "value": "21",
+     "detail": "West Indies",
+     "place": 14
+    },
+    {
+     "name": "Joe Root",
+     "value": "20",
+     "detail": "England",
+     "place": 17
+    },
+    {
+     "name": "Babar Azam",
+     "value": "20",
+     "detail": "Pakistan",
+     "place": 17
+    },
+    {
+     "name": "Saeed Anwar",
+     "value": "20",
+     "detail": "Pakistan",
+     "place": 17
+    },
+    {
+     "name": "Mahela Jayawardene",
+     "value": "19",
+     "detail": "Sri Lanka / Asia XI",
+     "place": 20
+    },
+    {
+     "name": "Brian Lara",
+     "value": "19",
+     "detail": "West Indies",
+     "place": 20
+    },
+    {
+     "name": "Mark Waugh",
+     "value": "18",
+     "detail": "Australia",
+     "place": 22
+    },
+    {
+     "name": "Martin Guptill",
+     "value": "18",
+     "detail": "New Zealand",
+     "place": 22
+    },
+    {
+     "name": "Jacques Kallis",
+     "value": "17",
+     "detail": "South Africa",
+     "place": 24
+    },
+    {
+     "name": "Desmond Haynes",
+     "value": "17",
+     "detail": "West Indies",
+     "place": 24
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_cricketers_by_number_of_international_centuries_scored"
+  },
+  {
+   "id": "cricket-t20i-most-centuries",
+   "sport": "Cricket",
+   "group": "T20I",
+   "title": "Most centuries",
+   "rows": [
+    {
+     "name": "Rohit Sharma",
+     "value": "5",
+     "detail": "India",
+     "place": 1
+    },
+    {
+     "name": "Babar Azam",
+     "value": "3",
+     "detail": "Pakistan",
+     "place": 2
+    },
+    {
+     "name": "Shai Hope",
+     "value": "3",
+     "detail": "West Indies",
+     "place": 2
+    },
+    {
+     "name": "Chris Gayle",
+     "value": "2",
+     "detail": "West Indies",
+     "place": 4
+    },
+    {
+     "name": "Quinton de Kock",
+     "value": "2",
+     "detail": "South Africa",
+     "place": 4
+    },
+    {
+     "name": "KL Rahul",
+     "value": "2",
+     "detail": "India",
+     "place": 4
+    },
+    {
+     "name": "Martin Guptill",
+     "value": "2",
+     "detail": "New Zealand",
+     "place": 4
+    },
+    {
+     "name": "Aaron Finch",
+     "value": "2",
+     "detail": "Australia",
+     "place": 4
+    },
+    {
+     "name": "Brendon McCullum",
+     "value": "2",
+     "detail": "New Zealand",
+     "place": 4
+    },
+    {
+     "name": "Harry Brook",
+     "value": "2",
+     "detail": "England",
+     "place": 4
+    },
+    {
+     "name": "Jos Buttler",
+     "value": "2",
+     "detail": "England",
+     "place": 4
+    },
+    {
+     "name": "Virat Kohli",
+     "value": "1",
+     "detail": "India",
+     "place": 12
+    },
+    {
+     "name": "Mahela Jayawardene",
+     "value": "1",
+     "detail": "Sri Lanka / Asia XI",
+     "place": 12
+    },
+    {
+     "name": "David Warner",
+     "value": "1",
+     "detail": "Australia",
+     "place": 12
+    },
+    {
+     "name": "Tillakaratne Dilshan",
+     "value": "1",
+     "detail": "Sri Lanka",
+     "place": 12
+    },
+    {
+     "name": "Tamim Iqbal",
+     "value": "1",
+     "detail": "Bangladesh",
+     "place": 12
+    },
+    {
+     "name": "Shubman Gill",
+     "value": "1",
+     "detail": "India",
+     "place": 12
+    },
+    {
+     "name": "Faf du Plessis",
+     "value": "1",
+     "detail": "South Africa",
+     "place": 12
+    },
+    {
+     "name": "Brendan Taylor",
+     "value": "1",
+     "detail": "Zimbabwe",
+     "place": 12
+    },
+    {
+     "name": "Paul Stirling",
+     "value": "1",
+     "detail": "Ireland",
+     "place": 12
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_cricketers_by_number_of_international_centuries_scored"
+  },
+  {
+   "id": "cricket-women-s-test-most-centuries",
+   "sport": "Cricket",
+   "group": "Women’s Test",
+   "title": "Most centuries",
+   "rows": [
+    {
+     "name": "Janette Brittin",
+     "value": "5",
+     "detail": "England",
+     "place": 1
+    },
+    {
+     "name": "Charlotte Edwards",
+     "value": "4",
+     "detail": "England",
+     "place": 2
+    },
+    {
+     "name": "Claire Taylor",
+     "value": "4",
+     "detail": "England",
+     "place": 2
+    },
+    {
+     "name": "Debbie Hockley",
+     "value": "4",
+     "detail": "New Zealand",
+     "place": 2
+    },
+    {
+     "name": "Annabel Sutherland",
+     "value": "4",
+     "detail": "Australia",
+     "place": 2
+    },
+    {
+     "name": "Enid Bakewell",
+     "value": "4",
+     "detail": "England",
+     "place": 2
+    },
+    {
+     "name": "Jill Kennare",
+     "value": "3",
+     "detail": "Australia",
+     "place": 7
+    },
+    {
+     "name": "Smriti Mandhana",
+     "value": "2",
+     "detail": "India",
+     "place": 8
+    },
+    {
+     "name": "Nat Sciver-Brunt",
+     "value": "2",
+     "detail": "England",
+     "place": 8
+    },
+    {
+     "name": "Karen Rolton",
+     "value": "2",
+     "detail": "Australia",
+     "place": 8
+    },
+    {
+     "name": "Belinda Clark",
+     "value": "2",
+     "detail": "Australia",
+     "place": 8
+    },
+    {
+     "name": "Heather Knight",
+     "value": "2",
+     "detail": "England",
+     "place": 8
+    },
+    {
+     "name": "Ellyse Perry",
+     "value": "2",
+     "detail": "Australia",
+     "place": 8
+    },
+    {
+     "name": "Laura Wolvaardt",
+     "value": "1",
+     "detail": "South Africa",
+     "place": 14
+    },
+    {
+     "name": "Tammy Beaumont",
+     "value": "1",
+     "detail": "England",
+     "place": 14
+    },
+    {
+     "name": "Harmanpreet Kaur",
+     "value": "1",
+     "detail": "India",
+     "place": 14
+    },
+    {
+     "name": "Beth Mooney",
+     "value": "1",
+     "detail": "Australia",
+     "place": 14
+    },
+    {
+     "name": "Mithali Raj",
+     "value": "1",
+     "detail": "India",
+     "place": 14
+    },
+    {
+     "name": "Marizanne Kapp",
+     "value": "1",
+     "detail": "South Africa",
+     "place": 14
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_cricketers_by_number_of_international_centuries_scored"
+  },
+  {
+   "id": "cricket-women-s-odi-most-centuries",
+   "sport": "Cricket",
+   "group": "Women’s ODI",
+   "title": "Most centuries",
+   "rows": [
+    {
+     "name": "Smriti Mandhana",
+     "value": "15",
+     "detail": "India",
+     "place": 1
+    },
+    {
+     "name": "Meg Lanning",
+     "value": "15",
+     "detail": "Australia",
+     "place": 1
+    },
+    {
+     "name": "Hayley Matthews",
+     "value": "14",
+     "detail": "West Indies",
+     "place": 3
+    },
+    {
+     "name": "Laura Wolvaardt",
+     "value": "13",
+     "detail": "South Africa",
+     "place": 4
+    },
+    {
+     "name": "Suzie Bates",
+     "value": "13",
+     "detail": "New Zealand",
+     "place": 4
+    },
+    {
+     "name": "Tammy Beaumont",
+     "value": "12",
+     "detail": "England",
+     "place": 6
+    },
+    {
+     "name": "Nat Sciver-Brunt",
+     "value": "10",
+     "detail": "England",
+     "place": 7
+    },
+    {
+     "name": "Stafanie Taylor",
+     "value": "10",
+     "detail": "West Indies",
+     "place": 7
+    },
+    {
+     "name": "Chamari Athapaththu",
+     "value": "9",
+     "detail": "Sri Lanka",
+     "place": 9
+    },
+    {
+     "name": "Charlotte Edwards",
+     "value": "9",
+     "detail": "England",
+     "place": 9
+    },
+    {
+     "name": "Harmanpreet Kaur",
+     "value": "9",
+     "detail": "India",
+     "place": 9
+    },
+    {
+     "name": "Sophie Devine",
+     "value": "9",
+     "detail": "New Zealand",
+     "place": 9
+    },
+    {
+     "name": "Claire Taylor",
+     "value": "8",
+     "detail": "England",
+     "place": 13
+    },
+    {
+     "name": "Karen Rolton",
+     "value": "8",
+     "detail": "Australia",
+     "place": 13
+    },
+    {
+     "name": "Alyssa Healy",
+     "value": "8",
+     "detail": "Australia",
+     "place": 13
+    },
+    {
+     "name": "Tazmin Brits",
+     "value": "7",
+     "detail": "South Africa",
+     "place": 16
+    },
+    {
+     "name": "Mithali Raj",
+     "value": "7",
+     "detail": "India",
+     "place": 16
+    },
+    {
+     "name": "Sidra Ameen",
+     "value": "7",
+     "detail": "Pakistan",
+     "place": 16
+    },
+    {
+     "name": "Amy Satterthwaite",
+     "value": "7",
+     "detail": "New Zealand",
+     "place": 16
+    },
+    {
+     "name": "Sarah Taylor",
+     "value": "7",
+     "detail": "England",
+     "place": 16
+    },
+    {
+     "name": "Beth Mooney",
+     "value": "6",
+     "detail": "Australia",
+     "place": 21
+    },
+    {
+     "name": "Janette Brittin",
+     "value": "5",
+     "detail": "England",
+     "place": 22
+    },
+    {
+     "name": "Belinda Clark",
+     "value": "5",
+     "detail": "Australia",
+     "place": 22
+    },
+    {
+     "name": "Amelia Kerr",
+     "value": "5",
+     "detail": "New Zealand",
+     "place": 22
+    },
+    {
+     "name": "Debbie Hockley",
+     "value": "4",
+     "detail": "New Zealand",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_cricketers_by_number_of_international_centuries_scored"
+  },
+  {
+   "id": "cricket-women-s-t20i-most-centuries",
+   "sport": "Cricket",
+   "group": "Women’s T20I",
+   "title": "Most centuries",
+   "rows": [
+    {
+     "name": "Esha Oza",
+     "value": "5",
+     "detail": "United Arab Emirates",
+     "place": 1
+    },
+    {
+     "name": "Laura Wolvaardt",
+     "value": "4",
+     "detail": "South Africa",
+     "place": 2
+    },
+    {
+     "name": "Chamari Athapaththu",
+     "value": "4",
+     "detail": "Sri Lanka",
+     "place": 2
+    },
+    {
+     "name": "Hayley Matthews",
+     "value": "3",
+     "detail": "West Indies",
+     "place": 4
+    },
+    {
+     "name": "Danni Wyatt-Hodge",
+     "value": "3",
+     "detail": "England",
+     "place": 4
+    },
+    {
+     "name": "Smriti Mandhana",
+     "value": "2",
+     "detail": "India",
+     "place": 6
+    },
+    {
+     "name": "Meg Lanning",
+     "value": "2",
+     "detail": "Australia",
+     "place": 6
+    },
+    {
+     "name": "Beth Mooney",
+     "value": "2",
+     "detail": "Australia",
+     "place": 6
+    },
+    {
+     "name": "Amelia Kerr",
+     "value": "2",
+     "detail": "New Zealand",
+     "place": 6
+    },
+    {
+     "name": "Deandra Dottin",
+     "value": "2",
+     "detail": "West Indies",
+     "place": 6
+    },
+    {
+     "name": "Tammy Beaumont",
+     "value": "1",
+     "detail": "England",
+     "place": 11
+    },
+    {
+     "name": "Suzie Bates",
+     "value": "1",
+     "detail": "New Zealand",
+     "place": 11
+    },
+    {
+     "name": "Harmanpreet Kaur",
+     "value": "1",
+     "detail": "India",
+     "place": 11
+    },
+    {
+     "name": "Sophie Devine",
+     "value": "1",
+     "detail": "New Zealand",
+     "place": 11
+    },
+    {
+     "name": "Alyssa Healy",
+     "value": "1",
+     "detail": "Australia",
+     "place": 11
+    },
+    {
+     "name": "Tazmin Brits",
+     "value": "1",
+     "detail": "South Africa",
+     "place": 11
+    },
+    {
+     "name": "Heather Knight",
+     "value": "1",
+     "detail": "England",
+     "place": 11
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_cricketers_by_number_of_international_centuries_scored"
+  },
+  {
+   "id": "cricket-odi-most-runs",
+   "sport": "Cricket",
+   "group": "ODI",
+   "title": "Most runs",
+   "rows": [
+    {
+     "name": "Sachin Tendulkar",
+     "value": "18,426",
+     "detail": "India · 1989–2012",
+     "place": 1
+    },
+    {
+     "name": "Virat Kohli",
+     "value": "15,449",
+     "detail": "India · 2008–Present",
+     "place": 2
+    },
+    {
+     "name": "Kumar Sangakkara",
+     "value": "14,234",
+     "detail": "Sri Lanka · 2000–2015",
+     "place": 3
+    },
+    {
+     "name": "Ricky Ponting",
+     "value": "13,704",
+     "detail": "Australia · 1995–2012",
+     "place": 4
+    },
+    {
+     "name": "Sanath Jayasuriya",
+     "value": "13,430",
+     "detail": "Sri Lanka · 1989–2011",
+     "place": 5
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_One_Day_International_cricket_records"
+  },
+  {
+   "id": "cricket-odi-best-batting-average",
+   "sport": "Cricket",
+   "group": "ODI",
+   "title": "Best batting average",
+   "rows": [
+    {
+     "name": "Ryan ten Doeschate",
+     "value": "67.00",
+     "detail": "Netherlands · 2006–2011",
+     "place": 1
+    },
+    {
+     "name": "Shubman Gill",
+     "value": "64.12",
+     "detail": "India · 2019–Present",
+     "place": 2
+    },
+    {
+     "name": "Milind Kumar",
+     "value": "62.72",
+     "detail": "United States · 2024–Present",
+     "place": 3
+    },
+    {
+     "name": "Virat Kohli",
+     "value": "58.74",
+     "detail": "India · 2008–Present",
+     "place": 4
+    },
+    {
+     "name": "Daryl Mitchell",
+     "value": "56.74",
+     "detail": "New Zealand · 2021–Present",
+     "place": 5
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_One_Day_International_cricket_records"
+  },
+  {
+   "id": "cricket-odi-most-wickets",
+   "sport": "Cricket",
+   "group": "ODI",
+   "title": "Most wickets",
+   "rows": [
+    {
+     "name": "Muttiah Muralitharan",
+     "value": "534",
+     "detail": "Sri Lanka · 1993–2011",
+     "place": 1
+    },
+    {
+     "name": "Wasim Akram",
+     "value": "502",
+     "detail": "Pakistan · 1984–2003",
+     "place": 2
+    },
+    {
+     "name": "Waqar Younis",
+     "value": "416",
+     "detail": "Pakistan · 1989–2003",
+     "place": 3
+    },
+    {
+     "name": "Chaminda Vaas",
+     "value": "400",
+     "detail": "Sri Lanka · 1994–2008",
+     "place": 4
+    },
+    {
+     "name": "Shahid Afridi",
+     "value": "395",
+     "detail": "Pakistan · 1996–2015",
+     "place": 5
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_One_Day_International_cricket_records"
+  },
+  {
+   "id": "cricket-odi-best-bowling-average",
+   "sport": "Cricket",
+   "group": "ODI",
+   "title": "Best bowling average",
+   "rows": [
+    {
+     "name": "Shakeel Ahmed",
+     "value": "16.41",
+     "detail": "Oman · 2024–2026",
+     "place": 1
+    },
+    {
+     "name": "Joel Garner",
+     "value": "18.84",
+     "detail": "West Indies · 1977–1987",
+     "place": 2
+    },
+    {
+     "name": "Rashid Khan",
+     "value": "18.90",
+     "detail": "Afghanistan · 2015–2026",
+     "place": 3
+    },
+    {
+     "name": "Ryan Harris",
+     "value": "18.90",
+     "detail": "Australia · 2009–2012",
+     "place": 3
+    },
+    {
+     "name": "Tony Gray",
+     "value": "18.97",
+     "detail": "West Indies · 1985–1991",
+     "place": 5
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_One_Day_International_cricket_records"
+  },
+  {
+   "id": "cricket-odi-best-economy-rate",
+   "sport": "Cricket",
+   "group": "ODI",
+   "title": "Best economy rate",
+   "rows": [
+    {
+     "name": "Joel Garner",
+     "value": "3.09",
+     "detail": "West Indies · 1977–1987",
+     "place": 1
+    },
+    {
+     "name": "Max Walker",
+     "value": "3.25",
+     "detail": "Australia · 1977–1981",
+     "place": 2
+    },
+    {
+     "name": "Mike Hendrick",
+     "value": "3.27",
+     "detail": "England · 1973–1981",
+     "place": 3
+    },
+    {
+     "name": "Bob Willis",
+     "value": "3.28",
+     "detail": "England · 1973–1984",
+     "place": 4
+    },
+    {
+     "name": "Richard Hadlee",
+     "value": "3.30",
+     "detail": "New Zealand · 1973–1990",
+     "place": 5
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_One_Day_International_cricket_records"
+  },
+  {
+   "id": "cricket-t20i-most-runs",
+   "sport": "Cricket",
+   "group": "T20I",
+   "title": "Most runs",
+   "rows": [
+    {
+     "name": "Babar Azam",
+     "value": "4,596",
+     "detail": "Pakistan · 2016–present",
+     "place": 1
+    },
+    {
+     "name": "Jos Buttler",
+     "value": "4,384",
+     "detail": "England · 2011–present",
+     "place": 2
+    },
+    {
+     "name": "Rohit Sharma",
+     "value": "4,231",
+     "detail": "India · 2007–2024",
+     "place": 3
+    },
+    {
+     "name": "Virat Kohli",
+     "value": "4,188",
+     "detail": "India · 2010–2024",
+     "place": 4
+    },
+    {
+     "name": "Paul Stirling",
+     "value": "3,895",
+     "detail": "Ireland · 2009–present",
+     "place": 5
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_Twenty20_International_records"
+  },
+  {
+   "id": "cricket-t20i-best-batting-average",
+   "sport": "Cricket",
+   "group": "T20I",
+   "title": "Best batting average",
+   "rows": [
+    {
+     "name": "Virat Kohli",
+     "value": "48.69",
+     "detail": "India · 2010–2024",
+     "place": 1
+    },
+    {
+     "name": "Mohammad Rizwan",
+     "value": "47.41",
+     "detail": "Pakistan · 2015–2024",
+     "place": 2
+    },
+    {
+     "name": "Karanbir Singh",
+     "value": "45.89",
+     "detail": "Austria · 2024–2026",
+     "place": 3
+    },
+    {
+     "name": "Sami Sohail",
+     "value": "42.98",
+     "detail": "Malawi · 2021–2026",
+     "place": 4
+    },
+    {
+     "name": "Tilak Varma",
+     "value": "42.60",
+     "detail": "India · 2022–2026",
+     "place": 5
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_Twenty20_International_records"
+  },
+  {
+   "id": "cricket-t20i-most-wickets",
+   "sport": "Cricket",
+   "group": "T20I",
+   "title": "Most wickets",
+   "rows": [
+    {
+     "name": "Rashid Khan",
+     "value": "200",
+     "detail": "Afghanistan · 2015–2026",
+     "place": 1
+    },
+    {
+     "name": "Adil Rashid",
+     "value": "175",
+     "detail": "England · 2009–2026",
+     "place": 2
+    },
+    {
+     "name": "Ehsan Khan",
+     "value": "165",
+     "detail": "Hong Kong · 2016–2026",
+     "place": 3
+    },
+    {
+     "name": "Mustafizur Rahman",
+     "value": "165",
+     "detail": "Bangladesh · 2015–2026",
+     "place": 3
+    },
+    {
+     "name": "Ish Sodhi",
+     "value": "165",
+     "detail": "New Zealand · 2014–2026",
+     "place": 3
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_Twenty20_International_records"
+  },
+  {
+   "id": "cricket-t20i-best-bowling-average",
+   "sport": "Cricket",
+   "group": "T20I",
+   "title": "Best bowling average",
+   "rows": [
+    {
+     "name": "Alpesh Ramjani",
+     "value": "10.50",
+     "detail": "Uganda · 2022–2026",
+     "place": 1
+    },
+    {
+     "name": "Dhruv Maisuria",
+     "value": "11.51",
+     "detail": "Botswana · 2019–2026",
+     "place": 2
+    },
+    {
+     "name": "Yalinde Nkanya",
+     "value": "12.73",
+     "detail": "Tanzania · 2022–2026",
+     "place": 3
+    },
+    {
+     "name": "Sandeep Lamichhane",
+     "value": "12.88",
+     "detail": "Nepal · 2018–2026",
+     "place": 4
+    },
+    {
+     "name": "Juma Miyagi",
+     "value": "13.17",
+     "detail": "Uganda · 2022–2026",
+     "place": 5
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_Twenty20_International_records"
+  },
+  {
+   "id": "cricket-t20i-best-economy-rate",
+   "sport": "Cricket",
+   "group": "T20I",
+   "title": "Best economy rate",
+   "rows": [
+    {
+     "name": "Frank Nsubuga",
+     "value": "4.71",
+     "detail": "Uganda · 2019–2025",
+     "place": 1
+    },
+    {
+     "name": "Alpesh Ramjani",
+     "value": "4.82",
+     "detail": "Uganda · 2022–2026",
+     "place": 2
+    },
+    {
+     "name": "Muhammad Nadir",
+     "value": "4.89",
+     "detail": "Rwanda · 2023–2026",
+     "place": 3
+    },
+    {
+     "name": "Yalinde Nkanya",
+     "value": "5.10",
+     "detail": "Tanzania · 2022–2026",
+     "place": 4
+    },
+    {
+     "name": "Obed Harvey",
+     "value": "5.19",
+     "detail": "Ghana · 2021–2026",
+     "place": 5
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_Twenty20_International_records"
+  },
+  {
+   "id": "cricket-women-s-odi-most-runs",
+   "sport": "Cricket",
+   "group": "Women’s ODI",
+   "title": "Most runs",
+   "rows": [
+    {
+     "name": "Mithali Raj",
+     "value": "7,805",
+     "detail": "1999–2022",
+     "place": 1
+    },
+    {
+     "name": "Stafanie Taylor",
+     "value": "6,461",
+     "detail": "2008–2026",
+     "place": 2
+    },
+    {
+     "name": "Charlotte Edwards",
+     "value": "5,992",
+     "detail": "1997–2016",
+     "place": 3
+    },
+    {
+     "name": "Suzie Bates",
+     "value": "5,982",
+     "detail": "2006–2026",
+     "place": 4
+    },
+    {
+     "name": "Laura Wolvaardt",
+     "value": "5,711",
+     "detail": "2016–2026",
+     "place": 5
+    },
+    {
+     "name": "Smriti Mandhana",
+     "value": "5,686",
+     "detail": "2013–2026",
+     "place": 6
+    },
+    {
+     "name": "Harmanpreet Kaur",
+     "value": "4,874",
+     "detail": "2009–2026",
+     "place": 7
+    },
+    {
+     "name": "Ellyse Perry",
+     "value": "4,852",
+     "detail": "2007–2026",
+     "place": 8
+    },
+    {
+     "name": "Belinda Clark",
+     "value": "4,844",
+     "detail": "1991–2005",
+     "place": 9
+    },
+    {
+     "name": "Karen Rolton",
+     "value": "4,814",
+     "detail": "1995–2009",
+     "place": 10
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_women%27s_One_Day_International_cricket_records"
+  },
+  {
+   "id": "cricket-women-s-odi-best-batting-average",
+   "sport": "Cricket",
+   "group": "Women’s ODI",
+   "title": "Best batting average",
+   "rows": [
+    {
+     "name": "Rachael Heyhoe Flint",
+     "value": "58.45",
+     "detail": "1973–1982",
+     "place": 1
+    },
+    {
+     "name": "Lindsay Reeler",
+     "value": "57.44",
+     "detail": "1984–1988",
+     "place": 2
+    },
+    {
+     "name": "Meg Lanning",
+     "value": "53.51",
+     "detail": "2011–2023",
+     "place": 3
+    },
+    {
+     "name": "Bronwyn Calver",
+     "value": "53.40",
+     "detail": "1991–1998",
+     "place": 4
+    },
+    {
+     "name": "Ellyse Perry",
+     "value": "51.07",
+     "detail": "2007–2026",
+     "place": 5
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_women%27s_One_Day_International_cricket_records"
+  },
+  {
+   "id": "cricket-women-s-odi-most-wickets",
+   "sport": "Cricket",
+   "group": "Women’s ODI",
+   "title": "Most wickets",
+   "rows": [
+    {
+     "name": "Jhulan Goswami",
+     "value": "255",
+     "detail": "2002–2022",
+     "place": 1
+    },
+    {
+     "name": "Shabnim Ismail",
+     "value": "191",
+     "detail": "2007–2022",
+     "place": 2
+    },
+    {
+     "name": "Marizanne Kapp",
+     "value": "187",
+     "detail": "2009–2026",
+     "place": 3
+    },
+    {
+     "name": "Cathryn Fitzpatrick",
+     "value": "180",
+     "detail": "1993–2007",
+     "place": 4
+    },
+    {
+     "name": "Anisa Mohammed",
+     "value": "180",
+     "detail": "2003–2022",
+     "place": 4
+    },
+    {
+     "name": "Deepti Sharma",
+     "value": "173",
+     "detail": "2014–2026",
+     "place": 6
+    },
+    {
+     "name": "Katherine Sciver-Brunt",
+     "value": "170",
+     "detail": "2005–2022",
+     "place": 7
+    },
+    {
+     "name": "Ellyse Perry",
+     "value": "167",
+     "detail": "2007–2026",
+     "place": 8
+    },
+    {
+     "name": "Stafanie Taylor",
+     "value": "160",
+     "detail": "2008–2026",
+     "place": 9
+    },
+    {
+     "name": "Megan Schutt",
+     "value": "158",
+     "detail": "2012–2026",
+     "place": 10
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_women%27s_One_Day_International_cricket_records"
+  },
+  {
+   "id": "cricket-women-s-odi-best-bowling-average",
+   "sport": "Cricket",
+   "group": "Women’s ODI",
+   "title": "Best bowling average",
+   "rows": [
+    {
+     "name": "Gillian Smith",
+     "value": "12.53",
+     "detail": "1986–1993",
+     "place": 1
+    },
+    {
+     "name": "Lyn Fullston",
+     "value": "13.26",
+     "detail": "1982–1988",
+     "place": 2
+    },
+    {
+     "name": "Charmaine Mason",
+     "value": "13.85",
+     "detail": "1997–2001",
+     "place": 3
+    },
+    {
+     "name": "Denise Martin",
+     "value": "13.92",
+     "detail": "1982–1987",
+     "place": 4
+    },
+    {
+     "name": "Rose Fernando",
+     "value": "14.41",
+     "detail": "1997–2009",
+     "place": 5
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_women%27s_One_Day_International_cricket_records"
+  },
+  {
+   "id": "cricket-women-s-odi-best-economy-rate",
+   "sport": "Cricket",
+   "group": "Women’s ODI",
+   "title": "Best economy rate",
+   "rows": [
+    {
+     "name": "Sue Brown",
+     "value": "1.81",
+     "detail": "1982–1986",
+     "place": 1
+    },
+    {
+     "name": "Sharon Tredrea",
+     "value": "1.86",
+     "detail": "1973–1988",
+     "place": 2
+    },
+    {
+     "name": "Raelee Thompson",
+     "value": "1.96",
+     "detail": "1973–1988",
+     "place": 3
+    },
+    {
+     "name": "Brigit Legg",
+     "value": "1.97",
+     "detail": "1987–1990",
+     "place": 4
+    },
+    {
+     "name": "Gill Smith",
+     "value": "2.02",
+     "detail": "1986–1993",
+     "place": 5
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_women%27s_One_Day_International_cricket_records"
+  },
+  {
+   "id": "cricket-women-s-t20i-most-runs",
+   "sport": "Cricket",
+   "group": "Women’s T20I",
+   "title": "Most runs",
+   "rows": [
+    {
+     "name": "Smriti Mandhana",
+     "value": "4,931",
+     "place": 1
+    },
+    {
+     "name": "Suzie Bates",
+     "value": "4,758",
+     "place": 2
+    },
+    {
+     "name": "Harmanpreet Kaur",
+     "value": "4,472",
+     "place": 3
+    },
+    {
+     "name": "Chamari Athapaththu",
+     "value": "4,311",
+     "place": 4
+    },
+    {
+     "name": "Beth Mooney",
+     "value": "3,860",
+     "place": 5
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_women%27s_Twenty20_International_records"
+  },
+  {
+   "id": "cricket-women-s-t20i-best-batting-average",
+   "sport": "Cricket",
+   "group": "Women’s T20I",
+   "title": "Best batting average",
+   "rows": [
+    {
+     "name": "Rebecca Blake",
+     "value": "153.00",
+     "detail": "2022–2026",
+     "place": 1
+    },
+    {
+     "name": "Meghna Rajan",
+     "value": "58.00",
+     "detail": "2021–2026",
+     "place": 2
+    },
+    {
+     "name": "Lucy Barnett",
+     "value": "56.88",
+     "detail": "2022–2026",
+     "place": 3
+    },
+    {
+     "name": "Iresha Chathurani",
+     "value": "47.46",
+     "detail": "2024–2026",
+     "place": 4
+    },
+    {
+     "name": "Jayadhanyha Gunasekar",
+     "value": "43.90",
+     "detail": "2025–2026",
+     "place": 5
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_women%27s_Twenty20_International_records"
+  },
+  {
+   "id": "cricket-women-s-t20i-most-wickets",
+   "sport": "Cricket",
+   "group": "Women’s T20I",
+   "title": "Most wickets",
+   "rows": [
+    {
+     "name": "Deepti Sharma",
+     "value": "191",
+     "detail": "2016–2026",
+     "place": 1
+    },
+    {
+     "name": "Thipatcha Putthawong",
+     "value": "175",
+     "detail": "2019–2026",
+     "place": 2
+    },
+    {
+     "name": "Henriette Ishimwe",
+     "value": "167",
+     "detail": "2019–2026",
+     "place": 3
+    },
+    {
+     "name": "Onnicha Kamchomphu",
+     "value": "159",
+     "detail": "2018–2026",
+     "place": 4
+    },
+    {
+     "name": "Kary Chan",
+     "value": "155",
+     "detail": "2019–2026",
+     "place": 5
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_women%27s_Twenty20_International_records"
+  },
+  {
+   "id": "cricket-women-s-t20i-best-bowling-average",
+   "sport": "Cricket",
+   "group": "Women’s T20I",
+   "title": "Best bowling average",
+   "rows": [
+    {
+     "name": "Mengting Liu",
+     "value": "7.81",
+     "detail": "2023–2025",
+     "place": 1
+    },
+    {
+     "name": "Ni Wayan Sariani",
+     "value": "7.90",
+     "detail": "2019–2025",
+     "place": 2
+    },
+    {
+     "name": "Lagi Telea",
+     "value": "9.52",
+     "detail": "2019–2024",
+     "place": 3
+    },
+    {
+     "name": "Thipatcha Putthawong",
+     "value": "9.73",
+     "detail": "2019–2026",
+     "place": 4
+    },
+    {
+     "name": "Chloe Greechan",
+     "value": "10.07",
+     "detail": "2019–2026",
+     "place": 5
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_women%27s_Twenty20_International_records"
+  },
+  {
+   "id": "cricket-women-s-t20i-best-economy-rate",
+   "sport": "Cricket",
+   "group": "Women’s T20I",
+   "title": "Best economy rate",
+   "rows": [
+    {
+     "name": "Renata de Sousa",
+     "value": "3.26",
+     "detail": "2018–2023",
+     "place": 1
+    },
+    {
+     "name": "Chloe Greechan",
+     "value": "3.49",
+     "detail": "2019–2026",
+     "place": 2
+    },
+    {
+     "name": "Ni Wayan Sariani",
+     "value": "3.49",
+     "detail": "2019–2025",
+     "place": 2
+    },
+    {
+     "name": "Rosette Shimwamana",
+     "value": "3.55",
+     "detail": "2024–2026",
+     "place": 4
+    },
+    {
+     "name": "Ni Made Putri Suwandewi",
+     "value": "3.62",
+     "detail": "2019–2026",
+     "place": 5
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_women%27s_Twenty20_International_records"
+  },
+  {
+   "id": "cricket-women-s-test-most-runs",
+   "sport": "Cricket",
+   "group": "Women’s Test",
+   "title": "Most runs",
+   "rows": [
+    {
+     "name": "Jan Brittin",
+     "value": "1,935",
+     "detail": "1979-1998",
+     "place": 1
+    },
+    {
+     "name": "Charlotte Edwards",
+     "value": "1,676",
+     "detail": "1996-2015",
+     "place": 2
+    },
+    {
+     "name": "Rachael Heyhoe Flint",
+     "value": "1,594",
+     "detail": "1960-1979",
+     "place": 3
+    },
+    {
+     "name": "Debbie Hockley",
+     "value": "1,301",
+     "detail": "1979-1996",
+     "place": 4
+    },
+    {
+     "name": "Carole Hodges",
+     "value": "1,164",
+     "detail": "1984-1992",
+     "place": 5
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_women%27s_Test_cricket_records"
+  },
+  {
+   "id": "cricket-women-s-test-most-wickets",
+   "sport": "Cricket",
+   "group": "Women’s Test",
+   "title": "Most wickets",
+   "rows": [
+    {
+     "name": "Mary Duggan",
+     "value": "77",
+     "place": 1
+    },
+    {
+     "name": "Betty Wilson",
+     "value": "68",
+     "place": 2
+    },
+    {
+     "name": "Diana Edulji",
+     "value": "63",
+     "place": 3
+    },
+    {
+     "name": "Myrtle Maclagan",
+     "value": "60",
+     "place": 4
+    },
+    {
+     "name": "Cathryn Fitzpatrick",
+     "value": "60",
+     "place": 4
+    },
+    {
+     "name": "Shubhangi Kulkarni",
+     "value": "60",
+     "place": 4
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_women%27s_Test_cricket_records"
+  },
+  {
+   "id": "cricket-women-s-test-best-bowling-average",
+   "sport": "Cricket",
+   "group": "Women’s Test",
+   "title": "Best bowling average",
+   "rows": [
+    {
+     "name": "Betty Wilson",
+     "value": "11.80",
+     "place": 1
+    },
+    {
+     "name": "Sally Moffat",
+     "value": "12.73",
+     "place": 2
+    },
+    {
+     "name": "Mary Duggan",
+     "value": "13.49",
+     "place": 3
+    },
+    {
+     "name": "Molly Hide",
+     "value": "15.25",
+     "place": 4
+    },
+    {
+     "name": "Myrtle Maclagan",
+     "value": "15.58",
+     "place": 5
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_women%27s_Test_cricket_records"
+  },
+  {
+   "id": "football-men-most-international-goals",
+   "sport": "Football",
+   "group": "Men",
+   "title": "Most international goals",
+   "rows": [
+    {
+     "name": "Cristiano Ronaldo",
+     "value": "146",
+     "detail": "Portugal · 234",
+     "place": 1
+    },
+    {
+     "name": "Lionel Messi",
+     "value": "126",
+     "detail": "Argentina · 208",
+     "place": 2
+    },
+    {
+     "name": "Ali Daei",
+     "value": "108",
+     "detail": "Iran · 148",
+     "place": 3
+    },
+    {
+     "name": "Sunil Chhetri",
+     "value": "95",
+     "detail": "India · 157",
+     "place": 4
+    },
+    {
+     "name": "Romelu Lukaku",
+     "value": "94",
+     "detail": "Belgium · 135",
+     "place": 5
+    },
+    {
+     "name": "Harry Kane",
+     "value": "93",
+     "detail": "England · 127",
+     "place": 6
+    },
+    {
+     "name": "Robert Lewandowski",
+     "value": "92",
+     "detail": "Poland · 172",
+     "place": 7
+    },
+    {
+     "name": "Mokhtar Dahari",
+     "value": "89",
+     "detail": "Malaysia · 142",
+     "place": 8
+    },
+    {
+     "name": "Ali Mabkhout",
+     "value": "85",
+     "detail": "United Arab Emirates · 115",
+     "place": 9
+    },
+    {
+     "name": "Ferenc Puskás",
+     "value": "84",
+     "detail": "Hungary Spain · 89",
+     "place": 10
+    },
+    {
+     "name": "Neymar",
+     "value": "80",
+     "detail": "Brazil · 130",
+     "place": 11
+    },
+    {
+     "name": "Godfrey Chitalu",
+     "value": "79",
+     "detail": "Zambia · 111",
+     "place": 12
+    },
+    {
+     "name": "Hussein Saeed",
+     "value": "78",
+     "detail": "Iraq · 137",
+     "place": 13
+    },
+    {
+     "name": "Pelé",
+     "value": "77",
+     "detail": "Brazil · 92",
+     "place": 14
+    },
+    {
+     "name": "Sándor Kocsis",
+     "value": "75",
+     "detail": "Hungary · 68",
+     "place": 15
+    },
+    {
+     "name": "Kunishige Kamamoto",
+     "value": "75",
+     "detail": "Japan · 76",
+     "place": 15
+    },
+    {
+     "name": "Bashar Abdullah",
+     "value": "75",
+     "detail": "Kuwait · 134",
+     "place": 15
+    },
+    {
+     "name": "Edin Džeko",
+     "value": "73",
+     "detail": "Bosnia and Herzegovina · 152",
+     "place": 18
+    },
+    {
+     "name": "Majed Abdullah",
+     "value": "72",
+     "detail": "Saudi Arabia · 117",
+     "place": 19
+    },
+    {
+     "name": "Kinnah Phiri",
+     "value": "71",
+     "detail": "Malawi · 117",
+     "place": 20
+    },
+    {
+     "name": "Kiatisuk Senamuang",
+     "value": "71",
+     "detail": "Thailand · 134",
+     "place": 20
+    },
+    {
+     "name": "Miroslav Klose",
+     "value": "71",
+     "detail": "Germany · 137",
+     "place": 20
+    },
+    {
+     "name": "Piyapong Pue-on",
+     "value": "70",
+     "detail": "Thailand · 100",
+     "place": 23
+    },
+    {
+     "name": "Abdul Kadir",
+     "value": "70",
+     "detail": "Indonesia · 111",
+     "place": 23
+    },
+    {
+     "name": "Stern John",
+     "value": "70",
+     "detail": "Trinidad and Tobago · 115",
+     "place": 23
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_men%27s_footballers_with_50_or_more_international_goals"
+  },
+  {
+   "id": "football-women-most-international-goals",
+   "sport": "Football",
+   "group": "Women",
+   "title": "Most international goals",
+   "rows": [
+    {
+     "name": "Christine Sinclair",
+     "value": "190",
+     "detail": "Canada · 331",
+     "place": 1
+    },
+    {
+     "name": "Abby Wambach",
+     "value": "184",
+     "detail": "United States · 255",
+     "place": 2
+    },
+    {
+     "name": "Mia Hamm",
+     "value": "158",
+     "detail": "United States · 276",
+     "place": 3
+    },
+    {
+     "name": "Maysa Jbarah",
+     "value": "134",
+     "detail": "Jordan · 140",
+     "place": 4
+    },
+    {
+     "name": "Carli Lloyd",
+     "value": "134",
+     "detail": "United States · 316",
+     "place": 4
+    },
+    {
+     "name": "Kristine Lilly",
+     "value": "130",
+     "detail": "United States · 354",
+     "place": 6
+    },
+    {
+     "name": "Birgit Prinz",
+     "value": "128",
+     "detail": "Germany · 214",
+     "place": 7
+    },
+    {
+     "name": "Alex Morgan",
+     "value": "123",
+     "detail": "United States · 224",
+     "place": 8
+    },
+    {
+     "name": "Marta",
+     "value": "121",
+     "detail": "Brazil · 200",
+     "place": 9
+    },
+    {
+     "name": "Julie Fleeting",
+     "value": "116",
+     "detail": "Scotland · 118",
+     "place": 10
+    },
+    {
+     "name": "Patrizia Panico",
+     "value": "110",
+     "detail": "Italy · 204",
+     "place": 11
+    },
+    {
+     "name": "Elisabetta Vignotto",
+     "value": "107",
+     "detail": "Italy · 109",
+     "place": 12
+    },
+    {
+     "name": "Michelle Akers",
+     "value": "107",
+     "detail": "United States · 155",
+     "place": 12
+    },
+    {
+     "name": "Carolina Morace",
+     "value": "105",
+     "detail": "Italy · 153",
+     "place": 14
+    },
+    {
+     "name": "Vivianne Miedema",
+     "value": "104",
+     "detail": "Netherlands · 132",
+     "place": 15
+    },
+    {
+     "name": "Portia Modise",
+     "value": "101",
+     "detail": "South Africa · 124",
+     "place": 16
+    },
+    {
+     "name": "Tessa Wullaert",
+     "value": "101",
+     "detail": "Belgium · 154",
+     "place": 16
+    },
+    {
+     "name": "Tiffeny Milbrett",
+     "value": "100",
+     "detail": "United States · 206",
+     "place": 18
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_women%27s_footballers_with_100_or_more_international_goals"
+  },
+  {
+   "id": "football-men-most-career-goals",
+   "sport": "Football",
+   "group": "Men",
+   "title": "Most career goals",
+   "rows": [
+    {
+     "name": "Cristiano Ronaldo",
+     "value": "992",
+     "place": 1
+    },
+    {
+     "name": "Lionel Messi",
+     "value": "937",
+     "place": 2
+    },
+    {
+     "name": "Pelé",
+     "value": "762",
+     "place": 3
+    },
+    {
+     "name": "Romário",
+     "value": "756",
+     "place": 4
+    },
+    {
+     "name": "Ferenc Puskás",
+     "value": "725",
+     "place": 5
+    },
+    {
+     "name": "Josef Bican",
+     "value": "722",
+     "place": 6
+    },
+    {
+     "name": "Robert Lewandowski",
+     "value": "711",
+     "place": 7
+    },
+    {
+     "name": "Jimmy Jones",
+     "value": "639",
+     "place": 8
+    },
+    {
+     "name": "Gerd Müller",
+     "value": "634",
+     "place": 9
+    },
+    {
+     "name": "Joe Bambrick",
+     "value": "626",
+     "place": 10
+    },
+    {
+     "name": "Abe Lenstra",
+     "value": "624",
+     "place": 11
+    },
+    {
+     "name": "Luis Suárez",
+     "value": "617",
+     "place": 12
+    },
+    {
+     "name": "Eusébio",
+     "value": "578",
+     "place": 13
+    },
+    {
+     "name": "Glenn Ferguson",
+     "value": "563",
+     "place": 14
+    },
+    {
+     "name": "Zlatan Ibrahimović",
+     "value": "561",
+     "place": 15
+    },
+    {
+     "name": "Imre Schlosser",
+     "value": "553",
+     "place": 16
+    },
+    {
+     "name": "Fernando Peyroteo",
+     "value": "553",
+     "place": 16
+    },
+    {
+     "name": "Uwe Seeler",
+     "value": "552",
+     "place": 18
+    },
+    {
+     "name": "Jimmy McGrory",
+     "value": "550",
+     "place": 19
+    },
+    {
+     "name": "Alfredo Di Stéfano",
+     "value": "537",
+     "place": 20
+    },
+    {
+     "name": "György Sárosi",
+     "value": "530",
+     "place": 21
+    },
+    {
+     "name": "Harry Kane",
+     "value": "529",
+     "place": 22
+    },
+    {
+     "name": "Karim Benzema",
+     "value": "524",
+     "place": 23
+    },
+    {
+     "name": "Roberto Dinamite",
+     "value": "513",
+     "place": 24
+    },
+    {
+     "name": "Hugo Sánchez",
+     "value": "506",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_footballers_with_500_or_more_goals"
+  },
+  {
+   "id": "football-men-most-matches-played",
+   "sport": "Football",
+   "group": "Men",
+   "title": "Most matches played",
+   "rows": [
+    {
+     "name": "Fábio",
+     "value": "1,461",
+     "detail": "1997–",
+     "place": 1
+    },
+    {
+     "name": "Peter Shilton",
+     "value": "1,387",
+     "detail": "1966–1997",
+     "place": 2
+    },
+    {
+     "name": "Cristiano Ronaldo",
+     "value": "1,354",
+     "detail": "2002–",
+     "place": 3
+    },
+    {
+     "name": "Rogério Ceni",
+     "value": "1,226",
+     "detail": "1990–2015",
+     "place": 4
+    },
+    {
+     "name": "Lionel Messi",
+     "value": "1,224",
+     "detail": "2003–",
+     "place": 5
+    },
+    {
+     "name": "Luka Modrić",
+     "value": "1,192",
+     "detail": "2004–",
+     "place": 6
+    },
+    {
+     "name": "Tommy Hutchison",
+     "value": "1,178+",
+     "detail": "1964–1994",
+     "place": 7
+    },
+    {
+     "name": "João Moutinho",
+     "value": "1,169",
+     "detail": "2003–",
+     "place": 8
+    },
+    {
+     "name": "Gianluigi Buffon",
+     "value": "1,155",
+     "detail": "1995–2023",
+     "place": 9
+    },
+    {
+     "name": "Yasuhito Endō",
+     "value": "1,141",
+     "detail": "1997–2023",
+     "place": 10
+    },
+    {
+     "name": "Pat Jennings",
+     "value": "1,140",
+     "detail": "1961–1986",
+     "place": 11
+    },
+    {
+     "name": "Roberto Carlos",
+     "value": "1,138",
+     "detail": "1991–2011 2015",
+     "place": 12
+    },
+    {
+     "name": "Robert Lewandowski",
+     "value": "1,134",
+     "detail": "2005–",
+     "place": 13
+    },
+    {
+     "name": "Nenê",
+     "value": "1,121",
+     "detail": "2000–",
+     "place": 14
+    },
+    {
+     "name": "Ray Clemence",
+     "value": "1,120",
+     "detail": "1963–1988",
+     "place": 15
+    },
+    {
+     "name": "Javier Zanetti",
+     "value": "1,115",
+     "detail": "1992–2014",
+     "place": 16
+    },
+    {
+     "name": "Tony Ford",
+     "value": "1,105",
+     "detail": "1975–2001",
+     "place": 17
+    },
+    {
+     "name": "Edin Džeko",
+     "value": "1,097+",
+     "detail": "2003–",
+     "place": 18
+    },
+    {
+     "name": "Xavi",
+     "value": "1,096",
+     "detail": "1997–2019",
+     "place": 19
+    },
+    {
+     "name": "Iker Casillas",
+     "value": "1,085",
+     "detail": "1998–2019",
+     "place": 20
+    },
+    {
+     "name": "Robbie James",
+     "value": "1,077+",
+     "detail": "1973–1998",
+     "place": 21
+    },
+    {
+     "name": "Kazuyoshi Miura",
+     "value": "1,076+",
+     "detail": "1985–",
+     "place": 22
+    },
+    {
+     "name": "Luis Suárez",
+     "value": "1,069",
+     "detail": "2005–",
+     "place": 23
+    },
+    {
+     "name": "Dani Alves",
+     "value": "1,063",
+     "detail": "2001–2023",
+     "place": 24
+    },
+    {
+     "name": "Sergio Ramos",
+     "value": "1,061",
+     "detail": "2003–",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_men%27s_footballers_with_the_most_official_appearances"
+  },
+  {
+   "id": "football-men-most-ballon-d-or-wins",
+   "sport": "Football",
+   "group": "Men",
+   "title": "Most Ballon d’Or wins",
+   "rows": [
+    {
+     "name": "Lionel Messi",
+     "value": "8",
+     "detail": "2009, 2010, 2011, 2012, 2015, 2019, 2021, 2023",
+     "place": 1
+    },
+    {
+     "name": "Cristiano Ronaldo",
+     "value": "5",
+     "detail": "2008, 2013, 2014, 2016, 2017",
+     "place": 2
+    },
+    {
+     "name": "Michel Platini",
+     "value": "3",
+     "detail": "1983, 1984, 1985",
+     "place": 3
+    },
+    {
+     "name": "Johan Cruyff",
+     "value": "3",
+     "detail": "1971, 1973, 1974",
+     "place": 3
+    },
+    {
+     "name": "Marco van Basten",
+     "value": "3",
+     "detail": "1988, 1989, 1992",
+     "place": 3
+    },
+    {
+     "name": "Franz Beckenbauer",
+     "value": "2",
+     "detail": "1972, 1976",
+     "place": 6
+    },
+    {
+     "name": "Ronaldo",
+     "value": "2",
+     "detail": "1997, 2002",
+     "place": 6
+    },
+    {
+     "name": "Alfredo Di Stéfano",
+     "value": "2",
+     "detail": "1957, 1959",
+     "place": 6
+    },
+    {
+     "name": "Kevin Keegan",
+     "value": "2",
+     "detail": "1978, 1979",
+     "place": 6
+    },
+    {
+     "name": "Karl-Heinz Rummenigge",
+     "value": "2",
+     "detail": "1980, 1981",
+     "place": 6
+    },
+    {
+     "name": "Luis Suárez",
+     "value": "1",
+     "detail": "1960",
+     "place": 11
+    },
+    {
+     "name": "Eusébio",
+     "value": "1",
+     "detail": "1965",
+     "place": 11
+    },
+    {
+     "name": "Bobby Charlton",
+     "value": "1",
+     "detail": "1966",
+     "place": 11
+    },
+    {
+     "name": "Raymond Kopa",
+     "value": "1",
+     "detail": "1958",
+     "place": 11
+    },
+    {
+     "name": "Gerd Müller",
+     "value": "1",
+     "detail": "1970",
+     "place": 11
+    },
+    {
+     "name": "Zinedine Zidane",
+     "value": "1",
+     "detail": "1998",
+     "place": 11
+    },
+    {
+     "name": "Gianni Rivera",
+     "value": "1",
+     "detail": "1969",
+     "place": 11
+    },
+    {
+     "name": "Ruud Gullit",
+     "value": "1",
+     "detail": "1987",
+     "place": 11
+    },
+    {
+     "name": "Lothar Matthäus",
+     "value": "1",
+     "detail": "1990",
+     "place": 11
+    },
+    {
+     "name": "Roberto Baggio",
+     "value": "1",
+     "detail": "1993",
+     "place": 11
+    },
+    {
+     "name": "Hristo Stoichkov",
+     "value": "1",
+     "detail": "1994",
+     "place": 11
+    },
+    {
+     "name": "Andriy Shevchenko",
+     "value": "1",
+     "detail": "2004",
+     "place": 11
+    },
+    {
+     "name": "George Best",
+     "value": "1",
+     "detail": "1968",
+     "place": 11
+    },
+    {
+     "name": "Allan Simonsen",
+     "value": "1",
+     "detail": "1977",
+     "place": 11
+    },
+    {
+     "name": "Ronaldinho",
+     "value": "1",
+     "detail": "2005",
+     "place": 11
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/Ballon_d%27Or"
+  },
+  {
+   "id": "football-clubs-most-valuable-clubs",
+   "sport": "Football",
+   "group": "Clubs",
+   "title": "Most valuable clubs",
+   "rows": [
+    {
+     "name": "Real Madrid",
+     "value": "$9.5 billion",
+     "detail": "Spain",
+     "place": 1
+    },
+    {
+     "name": "Barcelona",
+     "value": "$7.5 billion",
+     "detail": "Spain",
+     "place": 2
+    },
+    {
+     "name": "Manchester United",
+     "value": "$7.2 billion",
+     "detail": "England",
+     "place": 3
+    },
+    {
+     "name": "Liverpool",
+     "value": "$6.2 billion",
+     "detail": "England",
+     "place": 4
+    },
+    {
+     "name": "Paris Saint-Germain",
+     "value": "$5.8 billion",
+     "detail": "France",
+     "place": 5
+    },
+    {
+     "name": "Bayern Munich",
+     "value": "$5.7 billion",
+     "detail": "Germany",
+     "place": 6
+    },
+    {
+     "name": "Manchester City",
+     "value": "$5.5 billion",
+     "detail": "England",
+     "place": 7
+    },
+    {
+     "name": "Arsenal",
+     "value": "$5.4 billion",
+     "detail": "England",
+     "place": 8
+    },
+    {
+     "name": "Chelsea",
+     "value": "$4.2 billion",
+     "detail": "England",
+     "place": 9
+    },
+    {
+     "name": "Tottenham Hotspur",
+     "value": "$3 billion",
+     "detail": "England",
+     "place": 10
+    },
+    {
+     "name": "Atlético Madrid",
+     "value": "$2.95 billion",
+     "detail": "Spain",
+     "place": 11
+    },
+    {
+     "name": "Juventus",
+     "value": "$2.4 billion",
+     "detail": "Italy",
+     "place": 12
+    },
+    {
+     "name": "Borussia Dortmund",
+     "value": "$2.2 billion",
+     "detail": "Germany",
+     "place": 13
+    },
+    {
+     "name": "Milan",
+     "value": "$1.85 billion",
+     "detail": "Italy",
+     "place": 14
+    },
+    {
+     "name": "Internazionale",
+     "value": "$1.8 billion",
+     "detail": "Italy",
+     "place": 15
+    },
+    {
+     "name": "Aston Villa",
+     "value": "$1.4 billion",
+     "detail": "England",
+     "place": 16
+    },
+    {
+     "name": "Inter Miami",
+     "value": "$1.35 billion",
+     "detail": "United States",
+     "place": 17
+    },
+    {
+     "name": "Los Angeles FC",
+     "value": "$1.32 billion",
+     "detail": "United States",
+     "place": 18
+    },
+    {
+     "name": "Newcastle United",
+     "value": "$1.25 billion",
+     "detail": "England",
+     "place": 19
+    },
+    {
+     "name": "LA Galaxy",
+     "value": "$1.08 billion",
+     "detail": "United States",
+     "place": 20
+    },
+    {
+     "name": "New York City FC",
+     "value": "$1.02 billion",
+     "detail": "United States",
+     "place": 21
+    },
+    {
+     "name": "Atlanta United",
+     "value": "$1 billion",
+     "detail": "United States",
+     "place": 22
+    },
+    {
+     "name": "Benfica",
+     "value": "$0.960 billion",
+     "detail": "Portugal",
+     "place": 23
+    },
+    {
+     "name": "Roma",
+     "value": "$0.940 billion",
+     "detail": "Italy",
+     "place": 24
+    },
+    {
+     "name": "Everton",
+     "value": "$0.93 billion",
+     "detail": "England",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/Forbes%27_list_of_the_most_valuable_football_clubs"
+  },
+  {
+   "id": "tennis-men-most-grand-slam-singles-titles",
+   "sport": "Tennis",
+   "group": "Men",
+   "title": "Most Grand Slam singles titles",
+   "rows": [
+    {
+     "name": "Novak Djokovic",
+     "value": "24",
+     "detail": "10 · 3 · 7 · 4",
+     "place": 1
+    },
+    {
+     "name": "Rafael Nadal",
+     "value": "22",
+     "detail": "2 · 14 · 2 · 4",
+     "place": 2
+    },
+    {
+     "name": "Roger Federer",
+     "value": "20",
+     "detail": "6 · 1 · 8 · 5",
+     "place": 3
+    },
+    {
+     "name": "Pete Sampras",
+     "value": "14",
+     "detail": "2 · 0 · 7 · 5",
+     "place": 4
+    },
+    {
+     "name": "Roy Emerson",
+     "value": "12",
+     "detail": "6 · 2 · 2 · 2",
+     "place": 5
+    },
+    {
+     "name": "Rod Laver",
+     "value": "11",
+     "detail": "3 · 2 · 4 · 2",
+     "place": 6
+    },
+    {
+     "name": "Björn Borg",
+     "value": "11",
+     "detail": "0 · 6 · 5 · 0",
+     "place": 6
+    },
+    {
+     "name": "Bill Tilden",
+     "value": "10",
+     "detail": "0 · 0 · 3 · 7",
+     "place": 8
+    },
+    {
+     "name": "Fred Perry",
+     "value": "8",
+     "detail": "1 · 1 · 3 · 3",
+     "place": 9
+    },
+    {
+     "name": "Ken Rosewall",
+     "value": "8",
+     "detail": "4 · 2 · 0 · 2",
+     "place": 9
+    },
+    {
+     "name": "Jimmy Connors",
+     "value": "8",
+     "detail": "1 · 0 · 2 · 5",
+     "place": 9
+    },
+    {
+     "name": "Ivan Lendl",
+     "value": "8",
+     "detail": "2 · 3 · 0 · 3",
+     "place": 9
+    },
+    {
+     "name": "Andre Agassi",
+     "value": "8",
+     "detail": "4 · 1 · 1 · 2",
+     "place": 9
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_Grand_Slam_men%27s_singles_champions"
+  },
+  {
+   "id": "tennis-women-most-grand-slam-singles-titles",
+   "sport": "Tennis",
+   "group": "Women",
+   "title": "Most Grand Slam singles titles",
+   "rows": [
+    {
+     "name": "Margaret Court",
+     "value": "24",
+     "detail": "11 · 5 · 3 · 5",
+     "place": 1
+    },
+    {
+     "name": "Serena Williams",
+     "value": "23",
+     "detail": "7 · 3 · 7 · 6",
+     "place": 2
+    },
+    {
+     "name": "Steffi Graf",
+     "value": "22",
+     "detail": "4 · 6 · 7 · 5",
+     "place": 3
+    },
+    {
+     "name": "Helen Wills Moody",
+     "value": "19",
+     "detail": "0 · 4 · 8 · 7",
+     "place": 4
+    },
+    {
+     "name": "Chris Evert",
+     "value": "18",
+     "detail": "2 · 7 · 3 · 6",
+     "place": 5
+    },
+    {
+     "name": "Martina Navratilova",
+     "value": "18",
+     "detail": "3 · 2 · 9 · 4",
+     "place": 5
+    },
+    {
+     "name": "Billie Jean King",
+     "value": "12",
+     "detail": "1 · 1 · 6 · 4",
+     "place": 7
+    },
+    {
+     "name": "Maureen Connolly",
+     "value": "9",
+     "detail": "1 · 2 · 3 · 3",
+     "place": 8
+    },
+    {
+     "name": "// Monica Seles",
+     "value": "9",
+     "detail": "4 · 3 · 0 · 2",
+     "place": 8
+    },
+    {
+     "name": "/ Molla Bjurstedt Mallory",
+     "value": "8",
+     "detail": "0 · 0 · 0 · 8",
+     "place": 10
+    },
+    {
+     "name": "Suzanne Lenglen",
+     "value": "8",
+     "detail": "0 · 2 · 6 · 0",
+     "place": 10
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_Grand_Slam_women%27s_singles_champions"
+  },
+  {
+   "id": "tennis-men-most-weeks-at-world-no-1",
+   "sport": "Tennis",
+   "group": "Men",
+   "title": "Most weeks at world No. 1",
+   "rows": [
+    {
+     "name": "Novak Djokovic",
+     "value": "428 weeks",
+     "place": 1
+    },
+    {
+     "name": "Roger Federer",
+     "value": "310 weeks",
+     "place": 2
+    },
+    {
+     "name": "Pete Sampras",
+     "value": "286 weeks",
+     "place": 3
+    },
+    {
+     "name": "Ivan Lendl",
+     "value": "270 weeks",
+     "place": 4
+    },
+    {
+     "name": "Jimmy Connors",
+     "value": "268 weeks",
+     "place": 5
+    },
+    {
+     "name": "Rafael Nadal",
+     "value": "209 weeks",
+     "place": 6
+    },
+    {
+     "name": "John McEnroe",
+     "value": "170 weeks",
+     "place": 7
+    },
+    {
+     "name": "Björn Borg",
+     "value": "109 weeks",
+     "place": 8
+    },
+    {
+     "name": "Andre Agassi",
+     "value": "101 weeks",
+     "place": 9
+    },
+    {
+     "name": "Jannik Sinner",
+     "value": "95 weeks",
+     "place": 10
+    },
+    {
+     "name": "Lleyton Hewitt",
+     "value": "80 weeks",
+     "place": 11
+    },
+    {
+     "name": "Stefan Edberg",
+     "value": "72 weeks",
+     "place": 12
+    },
+    {
+     "name": "Carlos Alcaraz",
+     "value": "66 weeks",
+     "place": 13
+    },
+    {
+     "name": "Jim Courier",
+     "value": "58 weeks",
+     "place": 14
+    },
+    {
+     "name": "Gustavo Kuerten",
+     "value": "43 weeks",
+     "place": 15
+    },
+    {
+     "name": "Andy Murray",
+     "value": "41 weeks",
+     "place": 16
+    },
+    {
+     "name": "Ilie Năstase",
+     "value": "40 weeks",
+     "place": 17
+    },
+    {
+     "name": "Rankings frozen",
+     "value": "22 weeks",
+     "place": 18
+    },
+    {
+     "name": "Mats Wilander",
+     "value": "20 weeks",
+     "place": 19
+    },
+    {
+     "name": "Daniil Medvedev",
+     "value": "16 weeks",
+     "place": 20
+    },
+    {
+     "name": "Andy Roddick",
+     "value": "13 weeks",
+     "place": 21
+    },
+    {
+     "name": "Boris Becker",
+     "value": "12 weeks",
+     "place": 22
+    },
+    {
+     "name": "Alexander Zverev",
+     "value": "9 weeks",
+     "place": 23
+    },
+    {
+     "name": "Marat Safin",
+     "value": "9 weeks",
+     "place": 23
+    },
+    {
+     "name": "John Newcombe",
+     "value": "8 weeks",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_ATP_number_1_ranked_singles_tennis_players"
+  },
+  {
+   "id": "tennis-women-most-weeks-at-world-no-1",
+   "sport": "Tennis",
+   "group": "Women",
+   "title": "Most weeks at world No. 1",
+   "rows": [
+    {
+     "name": "Steffi Graf",
+     "value": "377 weeks",
+     "place": 1
+    },
+    {
+     "name": "Martina Navratilova",
+     "value": "332 weeks",
+     "place": 2
+    },
+    {
+     "name": "Serena Williams",
+     "value": "319 weeks",
+     "place": 3
+    },
+    {
+     "name": "Chris Evert",
+     "value": "260 weeks",
+     "place": 4
+    },
+    {
+     "name": "Martina Hingis",
+     "value": "209 weeks",
+     "place": 5
+    },
+    {
+     "name": "Monica Seles",
+     "value": "178 weeks",
+     "place": 6
+    },
+    {
+     "name": "Iga Świątek",
+     "value": "125 weeks",
+     "place": 7
+    },
+    {
+     "name": "Ashleigh Barty",
+     "value": "121 weeks",
+     "place": 8
+    },
+    {
+     "name": "Justine Henin",
+     "value": "117 weeks",
+     "place": 9
+    },
+    {
+     "name": "/ Monica Seles",
+     "value": "113 weeks",
+     "place": 10
+    },
+    {
+     "name": "Aryna Sabalenka",
+     "value": "107 weeks",
+     "place": 11
+    },
+    {
+     "name": "Lindsay Davenport",
+     "value": "98 weeks",
+     "place": 12
+    },
+    {
+     "name": "Caroline Wozniacki",
+     "value": "71 weeks",
+     "place": 13
+    },
+    {
+     "name": "Simona Halep",
+     "value": "64 weeks",
+     "place": 14
+    },
+    {
+     "name": "Victoria Azarenka",
+     "value": "51 weeks",
+     "place": 15
+    },
+    {
+     "name": "Amélie Mauresmo",
+     "value": "39 weeks",
+     "place": 16
+    },
+    {
+     "name": "Angelique Kerber",
+     "value": "34 weeks",
+     "place": 17
+    },
+    {
+     "name": "Dinara Safina",
+     "value": "26 weeks",
+     "place": 18
+    },
+    {
+     "name": "Naomi Osaka",
+     "value": "25 weeks",
+     "place": 19
+    },
+    {
+     "name": "Maria Sharapova",
+     "value": "21 weeks",
+     "place": 20
+    },
+    {
+     "name": "Tracy Austin",
+     "value": "21 weeks",
+     "place": 20
+    },
+    {
+     "name": "Kim Clijsters",
+     "value": "20 weeks",
+     "place": 22
+    },
+    {
+     "name": "Rankings frozen",
+     "value": "20 weeks",
+     "place": 22
+    },
+    {
+     "name": "Jelena Janković",
+     "value": "18 weeks",
+     "place": 24
+    },
+    {
+     "name": "Jennifer Capriati",
+     "value": "17 weeks",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_WTA_number_1_ranked_singles_tennis_players"
+  },
+  {
+   "id": "olympics-all-sports-most-gold-medals",
+   "sport": "Olympics",
+   "group": "All sports",
+   "title": "Most gold medals",
+   "rows": [
+    {
+     "name": "Michael Phelps",
+     "value": "23",
+     "detail": "United States · Swimming · 2004–2016",
+     "place": 1
+    },
+    {
+     "name": "Johannes Høsflot Klæbo",
+     "value": "11",
+     "detail": "Norway · Cross-country skiing · 2018–2026",
+     "place": 2
+    },
+    {
+     "name": "Larisa Latynina",
+     "value": "9",
+     "detail": "Soviet Union · Gymnastics · 1956–1964",
+     "place": 3
+    },
+    {
+     "name": "Katie Ledecky",
+     "value": "9",
+     "detail": "United States · Swimming · 2012–2024",
+     "place": 3
+    },
+    {
+     "name": "Paavo Nurmi",
+     "value": "9",
+     "detail": "Finland · Athletics · 1920–1928",
+     "place": 3
+    },
+    {
+     "name": "Mark Spitz",
+     "value": "9",
+     "detail": "United States · Swimming · 1968–1972",
+     "place": 3
+    },
+    {
+     "name": "Caeleb Dressel",
+     "value": "9",
+     "detail": "United States · Swimming · 2016–2024",
+     "place": 3
+    },
+    {
+     "name": "Carl Lewis",
+     "value": "9",
+     "detail": "United States · Athletics · 1984–1996",
+     "place": 3
+    },
+    {
+     "name": "Isabell Werth",
+     "value": "8",
+     "detail": "Germany · Equestrian · 1992–2024",
+     "place": 9
+    },
+    {
+     "name": "Marit Bjørgen",
+     "value": "8",
+     "detail": "Norway · Cross-country skiing · 2002–2018",
+     "place": 9
+    },
+    {
+     "name": "Ole Einar Bjørndalen",
+     "value": "8",
+     "detail": "Norway · Biathlon · 1998–2014",
+     "place": 9
+    },
+    {
+     "name": "Bjørn Dæhlie",
+     "value": "8",
+     "detail": "Norway · Cross-country skiing · 1992–1998",
+     "place": 9
+    },
+    {
+     "name": "Birgit Fischer",
+     "value": "8",
+     "detail": "East Germany Germany · Canoeing · 1980–2004",
+     "place": 9
+    },
+    {
+     "name": "Sawao Katō",
+     "value": "8",
+     "detail": "Japan · Gymnastics · 1968–1976",
+     "place": 9
+    },
+    {
+     "name": "Jenny Thompson",
+     "value": "8",
+     "detail": "United States · Swimming · 1992–2004",
+     "place": 9
+    },
+    {
+     "name": "Matt Biondi",
+     "value": "8",
+     "detail": "United States · Swimming · 1984–1992",
+     "place": 9
+    },
+    {
+     "name": "Lisa Carrington",
+     "value": "8",
+     "detail": "New Zealand · Canoeing · 2012–2024",
+     "place": 9
+    },
+    {
+     "name": "Usain Bolt",
+     "value": "8",
+     "detail": "Jamaica · Athletics · 2008–2016",
+     "place": 9
+    },
+    {
+     "name": "Ray Ewry",
+     "value": "8",
+     "detail": "United States · Athletics · 1900–1908",
+     "place": 9
+    },
+    {
+     "name": "Nikolai Andrianov",
+     "value": "7",
+     "detail": "Soviet Union · Gymnastics · 1972–1980",
+     "place": 20
+    },
+    {
+     "name": "Boris Shakhlin",
+     "value": "7",
+     "detail": "Soviet Union · Gymnastics · 1956–1964",
+     "place": 20
+    },
+    {
+     "name": "Věra Čáslavská",
+     "value": "7",
+     "detail": "Czechoslovakia · Gymnastics · 1960–1968",
+     "place": 20
+    },
+    {
+     "name": "Viktor Chukarin",
+     "value": "7",
+     "detail": "Soviet Union · Gymnastics · 1952–1956",
+     "place": 20
+    },
+    {
+     "name": "Allyson Felix",
+     "value": "7",
+     "detail": "United States · Athletics · 2004–2020",
+     "place": 20
+    },
+    {
+     "name": "Simone Biles",
+     "value": "7",
+     "detail": "United States · Gymnastics · 2016–2024",
+     "place": 20
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_multiple_Olympic_gold_medalists"
+  },
+  {
+   "id": "olympics-all-sports-most-medals",
+   "sport": "Olympics",
+   "group": "All sports",
+   "title": "Most medals",
+   "rows": [
+    {
+     "name": "Michael Phelps",
+     "value": "28",
+     "detail": "United States · Swimming · 2004–2016",
+     "place": 1
+    },
+    {
+     "name": "Larisa Latynina",
+     "value": "18",
+     "detail": "Soviet Union · Gymnastics · 1956–1964",
+     "place": 2
+    },
+    {
+     "name": "Marit Bjørgen",
+     "value": "15",
+     "detail": "Norway · Cross-country skiing · 2002–2018",
+     "place": 3
+    },
+    {
+     "name": "Nikolai Andrianov",
+     "value": "15",
+     "detail": "Soviet Union · Gymnastics · 1972–1980",
+     "place": 3
+    },
+    {
+     "name": "Katie Ledecky",
+     "value": "14",
+     "detail": "United States · Swimming · 2012–2024",
+     "place": 5
+    },
+    {
+     "name": "Isabell Werth",
+     "value": "14",
+     "detail": "Germany · Equestrian · 1992–2024",
+     "place": 5
+    },
+    {
+     "name": "Ole Einar Bjørndalen",
+     "value": "14",
+     "detail": "Norway · Biathlon · 1998–2014",
+     "place": 5
+    },
+    {
+     "name": "Emma McKeon",
+     "value": "14",
+     "detail": "Australia · Swimming · 2016–2024",
+     "place": 5
+    },
+    {
+     "name": "Arianna Fontana",
+     "value": "14",
+     "detail": "Italy · Short-track speed skating · 2006–2026",
+     "place": 5
+    },
+    {
+     "name": "Johannes Høsflot Klæbo",
+     "value": "13",
+     "detail": "Norway · Cross-country skiing · 2018–2026",
+     "place": 10
+    },
+    {
+     "name": "Boris Shakhlin",
+     "value": "13",
+     "detail": "Soviet Union · Gymnastics · 1956–1964",
+     "place": 10
+    },
+    {
+     "name": "Edoardo Mangiarotti",
+     "value": "13",
+     "detail": "Italy · Fencing · 1936–1960",
+     "place": 10
+    },
+    {
+     "name": "Ireen Wüst",
+     "value": "13",
+     "detail": "Netherlands · Speed skating · 2006–2022",
+     "place": 10
+    },
+    {
+     "name": "Takashi Ono",
+     "value": "13",
+     "detail": "Japan · Gymnastics · 1952–1964",
+     "place": 10
+    },
+    {
+     "name": "Paavo Nurmi",
+     "value": "12",
+     "detail": "Finland · Athletics · 1920–1928",
+     "place": 15
+    },
+    {
+     "name": "Birgit Fischer",
+     "value": "12",
+     "detail": "East Germany Germany · Canoeing · 1980–2004",
+     "place": 15
+    },
+    {
+     "name": "Bjørn Dæhlie",
+     "value": "12",
+     "detail": "Norway · Cross-country skiing · 1992–1998",
+     "place": 15
+    },
+    {
+     "name": "Jenny Thompson",
+     "value": "12",
+     "detail": "United States · Swimming · 1992–2004",
+     "place": 15
+    },
+    {
+     "name": "Sawao Katō",
+     "value": "12",
+     "detail": "Japan · Gymnastics · 1968–1976",
+     "place": 15
+    },
+    {
+     "name": "Ryan Lochte",
+     "value": "12",
+     "detail": "United States · Swimming · 2004–2016",
+     "place": 15
+    },
+    {
+     "name": "Dara Torres",
+     "value": "12",
+     "detail": "United States · Swimming · 1984–2008",
+     "place": 15
+    },
+    {
+     "name": "Alexei Nemov",
+     "value": "12",
+     "detail": "Russia · Gymnastics · 1996–2000",
+     "place": 15
+    },
+    {
+     "name": "Natalie Coughlin",
+     "value": "12",
+     "detail": "United States · Swimming · 2004–2012",
+     "place": 15
+    },
+    {
+     "name": "Mark Spitz",
+     "value": "11",
+     "detail": "United States · Swimming · 1968–1972",
+     "place": 24
+    },
+    {
+     "name": "Matt Biondi",
+     "value": "11",
+     "detail": "United States · Swimming · 1984–1992",
+     "place": 24
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_multiple_Olympic_medalists"
+  },
+  {
+   "id": "basketball-nba-most-points",
+   "sport": "Basketball",
+   "group": "NBA",
+   "title": "Most points",
+   "rows": [
+    {
+     "name": "LeBron James",
+     "value": "43,850",
+     "place": 1
+    },
+    {
+     "name": "Kareem Abdul-Jabbar",
+     "value": "38,387",
+     "place": 2
+    },
+    {
+     "name": "Karl Malone",
+     "value": "36,928",
+     "place": 3
+    },
+    {
+     "name": "Kobe Bryant",
+     "value": "33,643",
+     "place": 4
+    },
+    {
+     "name": "Kevin Durant",
+     "value": "33,245",
+     "place": 5
+    },
+    {
+     "name": "Michael Jordan",
+     "value": "32,292",
+     "place": 6
+    },
+    {
+     "name": "Dirk Nowitzki",
+     "value": "31,560",
+     "place": 7
+    },
+    {
+     "name": "Wilt Chamberlain",
+     "value": "31,419",
+     "place": 8
+    },
+    {
+     "name": "James Harden",
+     "value": "29,897",
+     "place": 9
+    },
+    {
+     "name": "Shaquille O'Neal",
+     "value": "28,596",
+     "place": 10
+    },
+    {
+     "name": "Carmelo Anthony",
+     "value": "28,289",
+     "place": 11
+    },
+    {
+     "name": "Moses Malone",
+     "value": "27,409",
+     "place": 12
+    },
+    {
+     "name": "Elvin Hayes",
+     "value": "27,313",
+     "place": 13
+    },
+    {
+     "name": "Russell Westbrook",
+     "value": "27,176",
+     "place": 14
+    },
+    {
+     "name": "Stephen Curry",
+     "value": "27,022",
+     "place": 15
+    },
+    {
+     "name": "DeMar DeRozan",
+     "value": "26,965",
+     "place": 16
+    },
+    {
+     "name": "Hakeem Olajuwon",
+     "value": "26,946",
+     "place": 17
+    },
+    {
+     "name": "Oscar Robertson",
+     "value": "26,710",
+     "place": 18
+    },
+    {
+     "name": "Dominique Wilkins",
+     "value": "26,668",
+     "place": 19
+    },
+    {
+     "name": "Tim Duncan",
+     "value": "26,496",
+     "place": 20
+    },
+    {
+     "name": "Paul Pierce",
+     "value": "26,397",
+     "place": 21
+    },
+    {
+     "name": "John Havlicek",
+     "value": "26,395",
+     "place": 22
+    },
+    {
+     "name": "Kevin Garnett",
+     "value": "26,071",
+     "place": 23
+    },
+    {
+     "name": "Vince Carter",
+     "value": "25,728",
+     "place": 24
+    },
+    {
+     "name": "Alex English",
+     "value": "25,613",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_National_Basketball_Association_career_scoring_leaders"
+  },
+  {
+   "id": "basketball-nba-most-rebounds",
+   "sport": "Basketball",
+   "group": "NBA",
+   "title": "Most rebounds",
+   "rows": [
+    {
+     "name": "Wilt Chamberlain",
+     "value": "23,924",
+     "place": 1
+    },
+    {
+     "name": "Bill Russell",
+     "value": "21,620",
+     "place": 2
+    },
+    {
+     "name": "Kareem Abdul-Jabbar",
+     "value": "17,440",
+     "place": 3
+    },
+    {
+     "name": "Elvin Hayes",
+     "value": "16,279",
+     "place": 4
+    },
+    {
+     "name": "Moses Malone",
+     "value": "16,212",
+     "place": 5
+    },
+    {
+     "name": "Tim Duncan",
+     "value": "15,091",
+     "place": 6
+    },
+    {
+     "name": "Karl Malone",
+     "value": "14,968",
+     "place": 7
+    },
+    {
+     "name": "Robert Parish",
+     "value": "14,715",
+     "place": 8
+    },
+    {
+     "name": "Kevin Garnett",
+     "value": "14,662",
+     "place": 9
+    },
+    {
+     "name": "Dwight Howard",
+     "value": "14,627",
+     "place": 10
+    },
+    {
+     "name": "Nate Thurmond",
+     "value": "14,464",
+     "place": 11
+    },
+    {
+     "name": "Walt Bellamy",
+     "value": "14,241",
+     "place": 12
+    },
+    {
+     "name": "Wes Unseld",
+     "value": "13,769",
+     "place": 13
+    },
+    {
+     "name": "Hakeem Olajuwon",
+     "value": "13,748",
+     "place": 14
+    },
+    {
+     "name": "Shaquille O'Neal",
+     "value": "13,099",
+     "place": 15
+    },
+    {
+     "name": "Buck Williams",
+     "value": "13,017",
+     "place": 16
+    },
+    {
+     "name": "Jerry Lucas",
+     "value": "12,942",
+     "place": 17
+    },
+    {
+     "name": "Bob Pettit",
+     "value": "12,849",
+     "place": 18
+    },
+    {
+     "name": "Charles Barkley",
+     "value": "12,546",
+     "place": 19
+    },
+    {
+     "name": "Dikembe Mutombo",
+     "value": "12,359",
+     "place": 20
+    },
+    {
+     "name": "Paul Silas",
+     "value": "12,357",
+     "place": 21
+    },
+    {
+     "name": "LeBron James",
+     "value": "12,242",
+     "place": 22
+    },
+    {
+     "name": "Charles Oakley",
+     "value": "12,205",
+     "place": 23
+    },
+    {
+     "name": "Dennis Rodman",
+     "value": "11,954",
+     "place": 24
+    },
+    {
+     "name": "Kevin Willis",
+     "value": "11,901",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_National_Basketball_Association_career_rebounding_leaders"
+  },
+  {
+   "id": "basketball-nba-most-assists",
+   "sport": "Basketball",
+   "group": "NBA",
+   "title": "Most assists",
+   "rows": [
+    {
+     "name": "John Stockton",
+     "value": "15,806",
+     "place": 1
+    },
+    {
+     "name": "Chris Paul",
+     "value": "12,552",
+     "place": 2
+    },
+    {
+     "name": "LeBron James",
+     "value": "12,166",
+     "place": 3
+    },
+    {
+     "name": "Jason Kidd",
+     "value": "12,091",
+     "place": 4
+    },
+    {
+     "name": "Russell Westbrook",
+     "value": "10,351",
+     "place": 5
+    },
+    {
+     "name": "Steve Nash",
+     "value": "10,335",
+     "place": 6
+    },
+    {
+     "name": "Mark Jackson",
+     "value": "10,334",
+     "place": 7
+    },
+    {
+     "name": "Magic Johnson",
+     "value": "10,141",
+     "place": 8
+    },
+    {
+     "name": "Oscar Robertson",
+     "value": "9,887",
+     "place": 9
+    },
+    {
+     "name": "James Harden",
+     "value": "9,068",
+     "place": 10
+    },
+    {
+     "name": "Isiah Thomas",
+     "value": "9,061",
+     "place": 11
+    },
+    {
+     "name": "Gary Payton",
+     "value": "8,966",
+     "place": 12
+    },
+    {
+     "name": "Andre Miller",
+     "value": "8,524",
+     "place": 13
+    },
+    {
+     "name": "Rod Strickland",
+     "value": "7,987",
+     "place": 14
+    },
+    {
+     "name": "Rajon Rondo",
+     "value": "7,584",
+     "place": 15
+    },
+    {
+     "name": "Maurice Cheeks",
+     "value": "7,392",
+     "place": 16
+    },
+    {
+     "name": "Lenny Wilkens",
+     "value": "7,211",
+     "place": 17
+    },
+    {
+     "name": "Terry Porter",
+     "value": "7,160",
+     "place": 18
+    },
+    {
+     "name": "Kyle Lowry",
+     "value": "7,110",
+     "place": 19
+    },
+    {
+     "name": "Tim Hardaway",
+     "value": "7,095",
+     "place": 20
+    },
+    {
+     "name": "Tony Parker",
+     "value": "7,036",
+     "place": 21
+    },
+    {
+     "name": "Bob Cousy",
+     "value": "6,955",
+     "place": 22
+    },
+    {
+     "name": "Guy Rodgers",
+     "value": "6,917",
+     "place": 23
+    },
+    {
+     "name": "Jrue Holiday",
+     "value": "6,879",
+     "place": 24
+    },
+    {
+     "name": "Deron Williams",
+     "value": "6,819",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_National_Basketball_Association_career_assists_leaders"
+  },
+  {
+   "id": "basketball-wnba-most-points",
+   "sport": "Basketball",
+   "group": "WNBA",
+   "title": "Most points",
+   "rows": [
+    {
+     "name": "Diana Taurasi",
+     "value": "10,646",
+     "place": 1
+    },
+    {
+     "name": "Tina Charles",
+     "value": "8,396",
+     "place": 2
+    },
+    {
+     "name": "DeWanna Bonner",
+     "value": "8,243",
+     "place": 3
+    },
+    {
+     "name": "Nneka Ogwumike",
+     "value": "8,047",
+     "place": 4
+    },
+    {
+     "name": "Tina Thompson",
+     "value": "7,488",
+     "place": 5
+    },
+    {
+     "name": "Tamika Catchings",
+     "value": "7,380",
+     "place": 6
+    },
+    {
+     "name": "Candice Dupree",
+     "value": "6,895",
+     "place": 7
+    },
+    {
+     "name": "Breanna Stewart",
+     "value": "6,860",
+     "place": 8
+    },
+    {
+     "name": "Cappie Pondexter",
+     "value": "6,811",
+     "place": 9
+    },
+    {
+     "name": "Sue Bird",
+     "value": "6,803",
+     "place": 10
+    },
+    {
+     "name": "A'ja Wilson",
+     "value": "6,792",
+     "place": 11
+    },
+    {
+     "name": "Candace Parker",
+     "value": "6,574",
+     "place": 12
+    },
+    {
+     "name": "Katie Smith",
+     "value": "6,452",
+     "place": 13
+    },
+    {
+     "name": "Sylvia Fowles",
+     "value": "6,415",
+     "place": 14
+    },
+    {
+     "name": "Jewell Loyd",
+     "value": "6,365",
+     "place": 15
+    },
+    {
+     "name": "Lisa Leslie",
+     "value": "6,263",
+     "place": 16
+    },
+    {
+     "name": "Brittney Griner",
+     "value": "6,192",
+     "place": 17
+    },
+    {
+     "name": "Kayla McBride",
+     "value": "6,164",
+     "place": 18
+    },
+    {
+     "name": "Lauren Jackson",
+     "value": "6,007",
+     "place": 19
+    },
+    {
+     "name": "Seimone Augustus",
+     "value": "6,005",
+     "place": 20
+    },
+    {
+     "name": "Kelsey Mitchell",
+     "value": "5,899",
+     "place": 21
+    },
+    {
+     "name": "Becky Hammon",
+     "value": "5,841",
+     "place": 22
+    },
+    {
+     "name": "Angel McCoughtry",
+     "value": "5,797",
+     "place": 23
+    },
+    {
+     "name": "Skylar Diggins",
+     "value": "5,758",
+     "place": 24
+    },
+    {
+     "name": "DeLisha Milton-Jones",
+     "value": "5,571",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_Women%27s_National_Basketball_Association_career_scoring_leaders"
+  },
+  {
+   "id": "basketball-teams-most-valuable-nba-teams",
+   "sport": "Basketball",
+   "group": "Teams",
+   "title": "Most valuable NBA teams",
+   "rows": [
+    {
+     "name": "Golden State Warriors",
+     "value": "$13.5 billion",
+     "detail": "California",
+     "place": 1
+    },
+    {
+     "name": "New York Knicks",
+     "value": "$12.6 billion",
+     "detail": "New York",
+     "place": 2
+    },
+    {
+     "name": "Los Angeles Lakers",
+     "value": "$12.5 billion",
+     "detail": "California",
+     "place": 3
+    },
+    {
+     "name": "Los Angeles Clippers",
+     "value": "$7.8 billion",
+     "detail": "California",
+     "place": 4
+    },
+    {
+     "name": "Boston Celtics",
+     "value": "$7 billion",
+     "detail": "Massachusetts",
+     "place": 5
+    },
+    {
+     "name": "Chicago Bulls",
+     "value": "$6.7 billion",
+     "detail": "Illinois",
+     "place": 6
+    },
+    {
+     "name": "Houston Rockets",
+     "value": "$6.6 billion",
+     "detail": "Texas",
+     "place": 7
+    },
+    {
+     "name": "Brooklyn Nets",
+     "value": "$6.5 billion",
+     "detail": "New York",
+     "place": 8
+    },
+    {
+     "name": "Philadelphia 76ers",
+     "value": "$6.4 billion",
+     "detail": "Pennsylvania",
+     "place": 9
+    },
+    {
+     "name": "Miami Heat",
+     "value": "$6.1 billion",
+     "detail": "Florida",
+     "place": 10
+    },
+    {
+     "name": "Phoenix Suns",
+     "value": "$6.0 billion",
+     "detail": "Arizona",
+     "place": 11
+    },
+    {
+     "name": "Toronto Raptors",
+     "value": "$5.9 billion",
+     "detail": "Ontario",
+     "place": 12
+    },
+    {
+     "name": "Dallas Mavericks",
+     "value": "$5.8 billion",
+     "detail": "Texas",
+     "place": 13
+    },
+    {
+     "name": "Atlanta Hawks",
+     "value": "$5.7 billion",
+     "detail": "Georgia",
+     "place": 14
+    },
+    {
+     "name": "San Antonio Spurs",
+     "value": "$5.6 billion",
+     "detail": "Texas",
+     "place": 15
+    },
+    {
+     "name": "Cleveland Cavaliers",
+     "value": "$5.5 billion",
+     "detail": "Ohio",
+     "place": 16
+    },
+    {
+     "name": "Washington Wizards",
+     "value": "$5.2 billion",
+     "detail": "District of Columbia",
+     "place": 17
+    },
+    {
+     "name": "Denver Nuggets",
+     "value": "$5.15 billion",
+     "detail": "Colorado",
+     "place": 18
+    },
+    {
+     "name": "Oklahoma City Thunder",
+     "value": "$4.9 billion",
+     "detail": "Oklahoma",
+     "place": 19
+    },
+    {
+     "name": "Utah Jazz",
+     "value": "$4.75 billion",
+     "detail": "Utah",
+     "place": 20
+    },
+    {
+     "name": "Sacramento Kings",
+     "value": "$4.7 billion",
+     "detail": "California",
+     "place": 21
+    },
+    {
+     "name": "Milwaukee Bucks",
+     "value": "$4.6 billion",
+     "detail": "Wisconsin",
+     "place": 22
+    },
+    {
+     "name": "Indiana Pacers",
+     "value": "$4.55 billion",
+     "detail": "Indiana",
+     "place": 23
+    },
+    {
+     "name": "Orlando Magic",
+     "value": "$4.5 billion",
+     "detail": "Florida",
+     "place": 24
+    },
+    {
+     "name": "Charlotte Hornets",
+     "value": "$4.4 billion",
+     "detail": "North Carolina",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/Forbes_list_of_the_most_valuable_NBA_teams"
+  },
+  {
+   "id": "baseball-mlb-batting-most-home-runs",
+   "sport": "Baseball",
+   "group": "MLB batting",
+   "title": "Most home runs",
+   "rows": [
+    {
+     "name": "Barry Bonds",
+     "value": "762",
+     "place": 1
+    },
+    {
+     "name": "Hank Aaron",
+     "value": "755",
+     "place": 2
+    },
+    {
+     "name": "Babe Ruth",
+     "value": "714",
+     "place": 3
+    },
+    {
+     "name": "Albert Pujols",
+     "value": "703",
+     "place": 4
+    },
+    {
+     "name": "Alex Rodriguez",
+     "value": "696",
+     "place": 5
+    },
+    {
+     "name": "Willie Mays",
+     "value": "660",
+     "place": 6
+    },
+    {
+     "name": "Ken Griffey Jr.",
+     "value": "630",
+     "place": 7
+    },
+    {
+     "name": "Jim Thome",
+     "value": "612",
+     "place": 8
+    },
+    {
+     "name": "Sammy Sosa",
+     "value": "609",
+     "place": 9
+    },
+    {
+     "name": "Frank Robinson",
+     "value": "586",
+     "place": 10
+    },
+    {
+     "name": "Mark McGwire",
+     "value": "583",
+     "place": 11
+    },
+    {
+     "name": "Harmon Killebrew",
+     "value": "573",
+     "place": 12
+    },
+    {
+     "name": "Rafael Palmeiro",
+     "value": "569",
+     "place": 13
+    },
+    {
+     "name": "Reggie Jackson",
+     "value": "563",
+     "place": 14
+    },
+    {
+     "name": "Manny Ramirez",
+     "value": "555",
+     "place": 15
+    },
+    {
+     "name": "Mike Schmidt",
+     "value": "548",
+     "place": 16
+    },
+    {
+     "name": "David Ortiz",
+     "value": "541",
+     "place": 17
+    },
+    {
+     "name": "Mickey Mantle",
+     "value": "536",
+     "place": 18
+    },
+    {
+     "name": "Jimmie Foxx",
+     "value": "534",
+     "place": 19
+    },
+    {
+     "name": "Willie McCovey",
+     "value": "521",
+     "place": 20
+    },
+    {
+     "name": "Frank Thomas",
+     "value": "521",
+     "place": 20
+    },
+    {
+     "name": "Ted Williams",
+     "value": "521",
+     "place": 20
+    },
+    {
+     "name": "Ernie Banks",
+     "value": "512",
+     "place": 23
+    },
+    {
+     "name": "Eddie Mathews",
+     "value": "512",
+     "place": 23
+    },
+    {
+     "name": "Miguel Cabrera",
+     "value": "511",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_Major_League_Baseball_career_home_run_leaders"
+  },
+  {
+   "id": "baseball-mlb-batting-most-hits",
+   "sport": "Baseball",
+   "group": "MLB batting",
+   "title": "Most hits",
+   "rows": [
+    {
+     "name": "Pete Rose",
+     "value": "4,256",
+     "place": 1
+    },
+    {
+     "name": "Ty Cobb",
+     "value": "4,189",
+     "place": 2
+    },
+    {
+     "name": "Hank Aaron",
+     "value": "3,771",
+     "place": 3
+    },
+    {
+     "name": "Stan Musial",
+     "value": "3,630",
+     "place": 4
+    },
+    {
+     "name": "Tris Speaker",
+     "value": "3,514",
+     "place": 5
+    },
+    {
+     "name": "Derek Jeter",
+     "value": "3,465",
+     "place": 6
+    },
+    {
+     "name": "Cap Anson",
+     "value": "3,435",
+     "place": 7
+    },
+    {
+     "name": "Honus Wagner",
+     "value": "3,430",
+     "place": 8
+    },
+    {
+     "name": "Carl Yastrzemski",
+     "value": "3,419",
+     "place": 9
+    },
+    {
+     "name": "Albert Pujols",
+     "value": "3,384",
+     "place": 10
+    },
+    {
+     "name": "Paul Molitor",
+     "value": "3,319",
+     "place": 11
+    },
+    {
+     "name": "Eddie Collins",
+     "value": "3,314",
+     "place": 12
+    },
+    {
+     "name": "Willie Mays",
+     "value": "3,293",
+     "place": 13
+    },
+    {
+     "name": "Eddie Murray",
+     "value": "3,255",
+     "place": 14
+    },
+    {
+     "name": "Nap Lajoie",
+     "value": "3,243",
+     "place": 15
+    },
+    {
+     "name": "Cal Ripken Jr.",
+     "value": "3,184",
+     "place": 16
+    },
+    {
+     "name": "Miguel Cabrera",
+     "value": "3,174",
+     "place": 17
+    },
+    {
+     "name": "Adrián Beltré",
+     "value": "3,166",
+     "place": 18
+    },
+    {
+     "name": "George Brett",
+     "value": "3,154",
+     "place": 19
+    },
+    {
+     "name": "Paul Waner",
+     "value": "3,152",
+     "place": 20
+    },
+    {
+     "name": "Robin Yount",
+     "value": "3,142",
+     "place": 21
+    },
+    {
+     "name": "Tony Gwynn",
+     "value": "3,141",
+     "place": 22
+    },
+    {
+     "name": "Alex Rodriguez",
+     "value": "3,115",
+     "place": 23
+    },
+    {
+     "name": "Dave Winfield",
+     "value": "3,110",
+     "place": 24
+    },
+    {
+     "name": "Ichiro Suzuki",
+     "value": "3,089",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_Major_League_Baseball_career_hits_leaders"
+  },
+  {
+   "id": "baseball-mlb-batting-best-batting-average",
+   "sport": "Baseball",
+   "group": "MLB batting",
+   "title": "Best batting average",
+   "rows": [
+    {
+     "name": "Josh Gibson",
+     "value": ".371",
+     "place": 1
+    },
+    {
+     "name": "Ty Cobb",
+     "value": ".367",
+     "place": 2
+    },
+    {
+     "name": "Oscar Charleston",
+     "value": ".363",
+     "place": 3
+    },
+    {
+     "name": "Rogers Hornsby",
+     "value": ".358",
+     "place": 4
+    },
+    {
+     "name": "Jud Wilson",
+     "value": ".351",
+     "place": 5
+    },
+    {
+     "name": "Turkey Stearnes",
+     "value": ".349",
+     "place": 6
+    },
+    {
+     "name": "Ed Delahanty",
+     "value": ".346",
+     "place": 7
+    },
+    {
+     "name": "Tris Speaker",
+     "value": ".345",
+     "place": 8
+    },
+    {
+     "name": "Ted Williams",
+     "value": ".344",
+     "place": 9
+    },
+    {
+     "name": "Billy Hamilton",
+     "value": ".344",
+     "place": 9
+    },
+    {
+     "name": "Buck Leonard",
+     "value": ".344",
+     "place": 9
+    },
+    {
+     "name": "Dan Brouthers",
+     "value": ".342",
+     "place": 12
+    },
+    {
+     "name": "Babe Ruth",
+     "value": ".342",
+     "place": 12
+    },
+    {
+     "name": "Harry Heilmann",
+     "value": ".342",
+     "place": 12
+    },
+    {
+     "name": "Willie Keeler",
+     "value": ".341",
+     "place": 15
+    },
+    {
+     "name": "Bill Terry",
+     "value": ".341",
+     "place": 15
+    },
+    {
+     "name": "Lou Gehrig",
+     "value": ".340",
+     "place": 17
+    },
+    {
+     "name": "George Sisler",
+     "value": ".340",
+     "place": 17
+    },
+    {
+     "name": "Mule Suttles",
+     "value": ".340",
+     "place": 17
+    },
+    {
+     "name": "Nap Lajoie",
+     "value": ".339",
+     "place": 20
+    },
+    {
+     "name": "Jesse Burkett",
+     "value": ".338",
+     "place": 21
+    },
+    {
+     "name": "Tony Gwynn",
+     "value": ".338",
+     "place": 21
+    },
+    {
+     "name": "Bullet Rogan",
+     "value": ".337",
+     "place": 23
+    },
+    {
+     "name": "Cristóbal Torriente",
+     "value": ".335",
+     "place": 24
+    },
+    {
+     "name": "Ben Taylor",
+     "value": ".335",
+     "place": 24
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_Major_League_Baseball_career_batting_average_leaders"
+  },
+  {
+   "id": "baseball-mlb-pitching-most-strikeouts",
+   "sport": "Baseball",
+   "group": "MLB pitching",
+   "title": "Most strikeouts",
+   "rows": [
+    {
+     "name": "Nolan Ryan",
+     "value": "5,714",
+     "place": 1
+    },
+    {
+     "name": "Randy Johnson",
+     "value": "4,875",
+     "place": 2
+    },
+    {
+     "name": "Roger Clemens",
+     "value": "4,672",
+     "place": 3
+    },
+    {
+     "name": "Steve Carlton",
+     "value": "4,136",
+     "place": 4
+    },
+    {
+     "name": "Bert Blyleven",
+     "value": "3,701",
+     "place": 5
+    },
+    {
+     "name": "Tom Seaver",
+     "value": "3,640",
+     "place": 6
+    },
+    {
+     "name": "Don Sutton",
+     "value": "3,574",
+     "place": 7
+    },
+    {
+     "name": "Justin Verlander",
+     "value": "3,560",
+     "place": 8
+    },
+    {
+     "name": "Max Scherzer (0)",
+     "value": "3,557",
+     "place": 9
+    },
+    {
+     "name": "Gaylord Perry",
+     "value": "3,534",
+     "place": 10
+    },
+    {
+     "name": "Walter Johnson",
+     "value": "3,509",
+     "place": 11
+    },
+    {
+     "name": "Greg Maddux",
+     "value": "3,371",
+     "place": 12
+    },
+    {
+     "name": "Phil Niekro",
+     "value": "3,342",
+     "place": 13
+    },
+    {
+     "name": "Ferguson Jenkins",
+     "value": "3,192",
+     "place": 14
+    },
+    {
+     "name": "Pedro Martínez",
+     "value": "3,154",
+     "place": 15
+    },
+    {
+     "name": "Bob Gibson",
+     "value": "3,117",
+     "place": 16
+    },
+    {
+     "name": "Curt Schilling",
+     "value": "3,116",
+     "place": 17
+    },
+    {
+     "name": "CC Sabathia",
+     "value": "3,093",
+     "place": 18
+    },
+    {
+     "name": "John Smoltz",
+     "value": "3,084",
+     "place": 19
+    },
+    {
+     "name": "Clayton Kershaw",
+     "value": "3,052",
+     "place": 20
+    },
+    {
+     "name": "Zack Greinke",
+     "value": "2,979",
+     "place": 21
+    },
+    {
+     "name": "Jim Bunning",
+     "value": "2,855",
+     "place": 22
+    },
+    {
+     "name": "Mickey Lolich",
+     "value": "2,832",
+     "place": 23
+    },
+    {
+     "name": "Mike Mussina",
+     "value": "2,813",
+     "place": 24
+    },
+    {
+     "name": "Cy Young",
+     "value": "2,803",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_Major_League_Baseball_career_strikeout_leaders"
+  },
+  {
+   "id": "baseball-teams-most-valuable-mlb-teams",
+   "sport": "Baseball",
+   "group": "Teams",
+   "title": "Most valuable MLB teams",
+   "rows": [
+    {
+     "name": "New York Yankees",
+     "value": "$8.5 billion",
+     "detail": "New York",
+     "place": 1
+    },
+    {
+     "name": "Los Angeles Dodgers",
+     "value": "$7.8 billion",
+     "detail": "California",
+     "place": 2
+    },
+    {
+     "name": "Boston Red Sox",
+     "value": "$5.25 billion",
+     "detail": "Massachusetts",
+     "place": 3
+    },
+    {
+     "name": "Chicago Cubs",
+     "value": "$5.0 billion",
+     "detail": "Illinois",
+     "place": 4
+    },
+    {
+     "name": "San Francisco Giants",
+     "value": "$4.05 billion",
+     "detail": "California",
+     "place": 5
+    },
+    {
+     "name": "New York Mets",
+     "value": "$3.5 billion",
+     "detail": "New York",
+     "place": 6
+    },
+    {
+     "name": "Philadelphia Phillies",
+     "value": "$3.4 billion",
+     "detail": "Pennsylvania",
+     "place": 7
+    },
+    {
+     "name": "Atlanta Braves",
+     "value": "$3.35 billion",
+     "detail": "Georgia",
+     "place": 8
+    },
+    {
+     "name": "Houston Astros",
+     "value": "$3.2 billion",
+     "detail": "Texas",
+     "place": 9
+    },
+    {
+     "name": "San Diego Padres",
+     "value": "$3.1 billion",
+     "detail": "California",
+     "place": 10
+    },
+    {
+     "name": "Los Angeles Angels",
+     "value": "$2.8 billion",
+     "detail": "California",
+     "place": 11
+    },
+    {
+     "name": "St. Louis Cardinals",
+     "value": "$2.75 billion",
+     "detail": "Missouri",
+     "place": 12
+    },
+    {
+     "name": "Texas Rangers",
+     "value": "$2.7 billion",
+     "detail": "Texas",
+     "place": 13
+    },
+    {
+     "name": "Toronto Blue Jays",
+     "value": "$2.5 billion",
+     "detail": "Ontario",
+     "place": 14
+    },
+    {
+     "name": "Seattle Mariners",
+     "value": "$2.35 billion",
+     "detail": "Washington",
+     "place": 15
+    },
+    {
+     "name": "Washington Nationals",
+     "value": "$2.15 billion",
+     "detail": "District of Columbia",
+     "place": 16
+    },
+    {
+     "name": "Baltimore Orioles",
+     "value": "$2.1 billion",
+     "detail": "Maryland",
+     "place": 17
+    },
+    {
+     "name": "Athletics",
+     "value": "$2 billion",
+     "detail": "California",
+     "place": 18
+    },
+    {
+     "name": "Arizona Diamondbacks",
+     "value": "$1.96 billion",
+     "detail": "Arizona",
+     "place": 19
+    },
+    {
+     "name": "Chicago White Sox",
+     "value": "$1.94 billion",
+     "detail": "Illinois",
+     "place": 20
+    },
+    {
+     "name": "Milwaukee Brewers",
+     "value": "$1.9 billion",
+     "detail": "Wisconsin",
+     "place": 21
+    },
+    {
+     "name": "Detroit Tigers",
+     "value": "$1.8 billion",
+     "detail": "Michigan",
+     "place": 22
+    },
+    {
+     "name": "Minnesota Twins",
+     "value": "$1.71 billion",
+     "detail": "Minnesota",
+     "place": 23
+    },
+    {
+     "name": "Tampa Bay Rays",
+     "value": "$1.7 billion",
+     "detail": "Florida",
+     "place": 24
+    },
+    {
+     "name": "Colorado Rockies",
+     "value": "$1.68 billion",
+     "detail": "Colorado",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/Forbes_list_of_the_most_valuable_MLB_teams"
+  },
+  {
+   "id": "american-football-nfl-most-passing-yards",
+   "sport": "American football",
+   "group": "NFL",
+   "title": "Most passing yards",
+   "rows": [
+    {
+     "name": "Tom Brady",
+     "value": "89,214",
+     "detail": "2000–2019",
+     "place": 1
+    },
+    {
+     "name": "Drew Brees",
+     "value": "80,358",
+     "detail": "2001–2005",
+     "place": 2
+    },
+    {
+     "name": "Peyton Manning",
+     "value": "71,940",
+     "detail": "1998–2011",
+     "place": 3
+    },
+    {
+     "name": "Brett Favre",
+     "value": "71,838",
+     "detail": "1991",
+     "place": 4
+    },
+    {
+     "name": "Aaron Rodgers",
+     "value": "68,515",
+     "detail": "2005–2022",
+     "place": 5
+    },
+    {
+     "name": "Matthew Stafford",
+     "value": "68,012",
+     "detail": "2009–2020",
+     "place": 6
+    },
+    {
+     "name": "Ben Roethlisberger",
+     "value": "64,088",
+     "detail": "2004–2021",
+     "place": 7
+    },
+    {
+     "name": "Philip Rivers",
+     "value": "63,984",
+     "detail": "2004–2019",
+     "place": 8
+    },
+    {
+     "name": "Matt Ryan",
+     "value": "62,792",
+     "detail": "2008–2021",
+     "place": 9
+    },
+    {
+     "name": "Dan Marino",
+     "value": "61,361",
+     "detail": "1983–1999",
+     "place": 10
+    },
+    {
+     "name": "Eli Manning",
+     "value": "57,023",
+     "detail": "2004–2019",
+     "place": 11
+    },
+    {
+     "name": "John Elway",
+     "value": "51,475",
+     "detail": "1983–1998",
+     "place": 12
+    },
+    {
+     "name": "Warren Moon",
+     "value": "49,325",
+     "detail": "1984–1993",
+     "place": 13
+    },
+    {
+     "name": "Kirk Cousins",
+     "value": "48,809",
+     "detail": "2012–2017",
+     "place": 14
+    },
+    {
+     "name": "Joe Flacco",
+     "value": "48,211",
+     "detail": "2008–2018",
+     "place": 15
+    },
+    {
+     "name": "Fran Tarkenton",
+     "value": "47,003",
+     "detail": "1961–1966, 1972–1978",
+     "place": 16
+    },
+    {
+     "name": "Russell Wilson",
+     "value": "46,966",
+     "detail": "2012–2021",
+     "place": 17
+    },
+    {
+     "name": "Carson Palmer",
+     "value": "46,247",
+     "detail": "2003–2010",
+     "place": 18
+    },
+    {
+     "name": "Vinny Testaverde",
+     "value": "46,233",
+     "detail": "1987–1992",
+     "place": 19
+    },
+    {
+     "name": "Drew Bledsoe",
+     "value": "44,611",
+     "detail": "1993–2001",
+     "place": 20
+    },
+    {
+     "name": "Jared Goff",
+     "value": "43,362",
+     "detail": "2016–2020",
+     "place": 21
+    },
+    {
+     "name": "Dan Fouts",
+     "value": "43,040",
+     "detail": "1973–1987",
+     "place": 22
+    },
+    {
+     "name": "Derek Carr",
+     "value": "41,245",
+     "detail": "2014–2022",
+     "place": 23
+    },
+    {
+     "name": "Kerry Collins",
+     "value": "40,922",
+     "detail": "1995–1998",
+     "place": 24
+    },
+    {
+     "name": "Andy Dalton",
+     "value": "40,605",
+     "detail": "2011–2019",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_National_Football_League_career_passing_yards_leaders"
+  },
+  {
+   "id": "american-football-nfl-most-rushing-yards",
+   "sport": "American football",
+   "group": "NFL",
+   "title": "Most rushing yards",
+   "rows": [
+    {
+     "name": "Emmitt Smith",
+     "value": "18,355",
+     "place": 1
+    },
+    {
+     "name": "Walter Payton",
+     "value": "16,726",
+     "place": 2
+    },
+    {
+     "name": "Frank Gore",
+     "value": "16,000",
+     "place": 3
+    },
+    {
+     "name": "Barry Sanders",
+     "value": "15,269",
+     "place": 4
+    },
+    {
+     "name": "Adrian Peterson",
+     "value": "14,918",
+     "place": 5
+    },
+    {
+     "name": "Curtis Martin",
+     "value": "14,101",
+     "place": 6
+    },
+    {
+     "name": "Derrick Henry",
+     "value": "13,960",
+     "place": 7
+    },
+    {
+     "name": "LaDainian Tomlinson",
+     "value": "13,684",
+     "place": 8
+    },
+    {
+     "name": "Jerome Bettis",
+     "value": "13,662",
+     "place": 9
+    },
+    {
+     "name": "Eric Dickerson",
+     "value": "13,259",
+     "place": 10
+    },
+    {
+     "name": "Tony Dorsett",
+     "value": "12,739",
+     "place": 11
+    },
+    {
+     "name": "Jim Brown",
+     "value": "12,312",
+     "place": 12
+    },
+    {
+     "name": "Marshall Faulk",
+     "value": "12,279",
+     "place": 13
+    },
+    {
+     "name": "Edgerrin James",
+     "value": "12,246",
+     "place": 14
+    },
+    {
+     "name": "Marcus Allen",
+     "value": "12,243",
+     "place": 15
+    },
+    {
+     "name": "Franco Harris",
+     "value": "12,120",
+     "place": 16
+    },
+    {
+     "name": "Thurman Thomas",
+     "value": "12,074",
+     "place": 17
+    },
+    {
+     "name": "Fred Taylor",
+     "value": "11,695",
+     "place": 18
+    },
+    {
+     "name": "Steven Jackson",
+     "value": "11,438",
+     "place": 19
+    },
+    {
+     "name": "John Riggins",
+     "value": "11,352",
+     "place": 20
+    },
+    {
+     "name": "Corey Dillon",
+     "value": "11,241",
+     "place": 21
+    },
+    {
+     "name": "O. J. Simpson",
+     "value": "11,236",
+     "place": 22
+    },
+    {
+     "name": "LeSean McCoy",
+     "value": "11,102",
+     "place": 23
+    },
+    {
+     "name": "Warrick Dunn",
+     "value": "10,967",
+     "place": 24
+    },
+    {
+     "name": "Ricky Watters",
+     "value": "10,643",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_National_Football_League_career_rushing_yards_leaders"
+  },
+  {
+   "id": "american-football-nfl-most-receiving-yards",
+   "sport": "American football",
+   "group": "NFL",
+   "title": "Most receiving yards",
+   "rows": [
+    {
+     "name": "Jerry Rice",
+     "value": "22,895",
+     "detail": "Wide receiver",
+     "place": 1
+    },
+    {
+     "name": "Larry Fitzgerald",
+     "value": "17,492",
+     "detail": "Wide receiver",
+     "place": 2
+    },
+    {
+     "name": "Terrell Owens",
+     "value": "15,934",
+     "detail": "Wide receiver",
+     "place": 3
+    },
+    {
+     "name": "Randy Moss",
+     "value": "15,292",
+     "detail": "Wide receiver",
+     "place": 4
+    },
+    {
+     "name": "Isaac Bruce",
+     "value": "15,208",
+     "detail": "Wide receiver",
+     "place": 5
+    },
+    {
+     "name": "Tony Gonzalez",
+     "value": "15,127",
+     "detail": "Tight end",
+     "place": 6
+    },
+    {
+     "name": "Tim Brown",
+     "value": "14,934",
+     "detail": "Wide receiver",
+     "place": 7
+    },
+    {
+     "name": "Steve Smith Sr.",
+     "value": "14,731",
+     "detail": "Wide receiver",
+     "place": 8
+    },
+    {
+     "name": "Marvin Harrison",
+     "value": "14,580",
+     "detail": "Wide receiver",
+     "place": 9
+    },
+    {
+     "name": "Reggie Wayne",
+     "value": "14,345",
+     "detail": "Wide receiver",
+     "place": 10
+    },
+    {
+     "name": "Andre Johnson",
+     "value": "14,185",
+     "detail": "Wide receiver",
+     "place": 11
+    },
+    {
+     "name": "James Lofton",
+     "value": "14,004",
+     "detail": "Wide receiver",
+     "place": 12
+    },
+    {
+     "name": "Cris Carter",
+     "value": "13,899",
+     "detail": "Wide receiver",
+     "place": 13
+    },
+    {
+     "name": "Travis Kelce",
+     "value": "13,835",
+     "detail": "Tight end",
+     "place": 14
+    },
+    {
+     "name": "Mike Evans",
+     "value": "13,798",
+     "detail": "Wide receiver",
+     "place": 15
+    },
+    {
+     "name": "Anquan Boldin",
+     "value": "13,779",
+     "detail": "Wide receiver",
+     "place": 16
+    },
+    {
+     "name": "Henry Ellard",
+     "value": "13,777",
+     "detail": "Wide receiver",
+     "place": 17
+    },
+    {
+     "name": "Julio Jones",
+     "value": "13,703",
+     "detail": "Wide receiver",
+     "place": 18
+    },
+    {
+     "name": "Torry Holt",
+     "value": "13,382",
+     "detail": "Wide receiver",
+     "place": 19
+    },
+    {
+     "name": "DeAndre Hopkins",
+     "value": "13,295",
+     "detail": "Wide receiver",
+     "place": 20
+    },
+    {
+     "name": "Andre Reed",
+     "value": "13,198",
+     "detail": "Wide receiver",
+     "place": 21
+    },
+    {
+     "name": "Davante Adams",
+     "value": "13,113",
+     "detail": "Wide receiver",
+     "place": 22
+    },
+    {
+     "name": "Steve Largent",
+     "value": "13,089",
+     "detail": "Wide receiver",
+     "place": 23
+    },
+    {
+     "name": "Jason Witten",
+     "value": "13,046",
+     "detail": "Tight end",
+     "place": 24
+    },
+    {
+     "name": "Irving Fryar",
+     "value": "12,785",
+     "detail": "Wide receiver",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_National_Football_League_career_receiving_yards_leaders"
+  },
+  {
+   "id": "american-football-nfl-most-points",
+   "sport": "American football",
+   "group": "NFL",
+   "title": "Most points",
+   "rows": [
+    {
+     "name": "Adam Vinatieri",
+     "value": "2,673",
+     "place": 1
+    },
+    {
+     "name": "Morten Andersen",
+     "value": "2,544",
+     "place": 2
+    },
+    {
+     "name": "Gary Anderson",
+     "value": "2,434",
+     "place": 3
+    },
+    {
+     "name": "Jason Hanson",
+     "value": "2,150",
+     "place": 4
+    },
+    {
+     "name": "John Carney",
+     "value": "2,062",
+     "place": 5
+    },
+    {
+     "name": "Matt Stover",
+     "value": "2,004",
+     "place": 6
+    },
+    {
+     "name": "George Blanda",
+     "value": "2,002",
+     "place": 7
+    },
+    {
+     "name": "Jason Elam",
+     "value": "1,983",
+     "place": 8
+    },
+    {
+     "name": "John Kasay",
+     "value": "1,970",
+     "place": 9
+    },
+    {
+     "name": "Robbie Gould",
+     "value": "1,961",
+     "place": 10
+    },
+    {
+     "name": "Mason Crosby",
+     "value": "1,939",
+     "place": 11
+    },
+    {
+     "name": "Sebastian Janikowski",
+     "value": "1,913",
+     "place": 12
+    },
+    {
+     "name": "Matt Prater",
+     "value": "1,908",
+     "place": 13
+    },
+    {
+     "name": "Nick Folk",
+     "value": "1,882",
+     "place": 14
+    },
+    {
+     "name": "Stephen Gostkowski",
+     "value": "1,875",
+     "place": 15
+    },
+    {
+     "name": "Phil Dawson",
+     "value": "1,847",
+     "place": 16
+    },
+    {
+     "name": "Justin Tucker",
+     "value": "1,800",
+     "place": 17
+    },
+    {
+     "name": "Matt Bryant",
+     "value": "1,758",
+     "place": 18
+    },
+    {
+     "name": "Norm Johnson",
+     "value": "1,736",
+     "place": 19
+    },
+    {
+     "name": "David Akers",
+     "value": "1,721",
+     "place": 20
+    },
+    {
+     "name": "Nick Lowery",
+     "value": "1,711",
+     "place": 21
+    },
+    {
+     "name": "Jan Stenerud",
+     "value": "1,699",
+     "place": 22
+    },
+    {
+     "name": "Ryan Longwell",
+     "value": "1,687",
+     "place": 23
+    },
+    {
+     "name": "Lou Groza",
+     "value": "1,608",
+     "place": 24
+    },
+    {
+     "name": "Eddie Murray",
+     "value": "1,594",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_National_Football_League_career_scoring_leaders"
+  },
+  {
+   "id": "american-football-teams-most-valuable-nfl-teams",
+   "sport": "American football",
+   "group": "Teams",
+   "title": "Most valuable NFL teams",
+   "rows": [
+    {
+     "name": "Dallas Cowboys",
+     "value": "$17 billion",
+     "detail": "Texas",
+     "place": 1
+    },
+    {
+     "name": "Los Angeles Rams",
+     "value": "$13.5 billion",
+     "detail": "California",
+     "place": 2
+    },
+    {
+     "name": "New York Giants",
+     "value": "$10.1 billion",
+     "detail": "New Jersey",
+     "place": 3
+    },
+    {
+     "name": "New England Patriots",
+     "value": "$9 billion",
+     "detail": "Massachusetts",
+     "place": 4
+    },
+    {
+     "name": "San Francisco 49ers",
+     "value": "$8.6 billion",
+     "detail": "California",
+     "place": 5
+    },
+    {
+     "name": "Philadelphia Eagles",
+     "value": "$8.3 billion",
+     "detail": "Pennsylvania",
+     "place": 6
+    },
+    {
+     "name": "Chicago Bears",
+     "value": "$8.2 billion",
+     "detail": "Illinois",
+     "place": 7
+    },
+    {
+     "name": "New York Jets",
+     "value": "$8.1 billion",
+     "detail": "New Jersey",
+     "place": 8
+    },
+    {
+     "name": "Las Vegas Raiders",
+     "value": "$7.7 billion",
+     "detail": "Nevada",
+     "place": 9
+    },
+    {
+     "name": "Washington Commanders",
+     "value": "$7.6 billion",
+     "detail": "Maryland",
+     "place": 10
+    },
+    {
+     "name": "Miami Dolphins",
+     "value": "$7.5 billion",
+     "detail": "Florida",
+     "place": 11
+    },
+    {
+     "name": "Houston Texans",
+     "value": "$7.4 billion",
+     "detail": "Texas",
+     "place": 12
+    },
+    {
+     "name": "Denver Broncos",
+     "value": "$6.8 billion",
+     "detail": "Colorado",
+     "place": 13
+    },
+    {
+     "name": "Seattle Seahawks",
+     "value": "$6.7 billion",
+     "detail": "Washington",
+     "place": 14
+    },
+    {
+     "name": "Green Bay Packers",
+     "value": "$6.65 billion",
+     "detail": "Wisconsin",
+     "place": 15
+    },
+    {
+     "name": "Tampa Bay Buccaneers",
+     "value": "$6.6 billion",
+     "detail": "Florida",
+     "place": 16
+    },
+    {
+     "name": "Pittsburgh Steelers",
+     "value": "$6.5 billion",
+     "detail": "Pennsylvania",
+     "place": 17
+    },
+    {
+     "name": "Cleveland Browns",
+     "value": "$6.4 billion",
+     "detail": "Ohio",
+     "place": 18
+    },
+    {
+     "name": "Atlanta Falcons",
+     "value": "$6.35 billion",
+     "detail": "Georgia",
+     "place": 19
+    },
+    {
+     "name": "Tennessee Titans",
+     "value": "$6.3 billion",
+     "detail": "Tennessee",
+     "place": 20
+    },
+    {
+     "name": "Minnesota Vikings",
+     "value": "$6.25 billion",
+     "detail": "Minnesota",
+     "place": 21
+    },
+    {
+     "name": "Kansas City Chiefs",
+     "value": "$6.2 billion",
+     "detail": "Missouri",
+     "place": 22
+    },
+    {
+     "name": "Baltimore Ravens",
+     "value": "$6.1 billion",
+     "detail": "Maryland",
+     "place": 23
+    },
+    {
+     "name": "Los Angeles Chargers",
+     "value": "$6 billion",
+     "detail": "California",
+     "place": 24
+    },
+    {
+     "name": "Buffalo Bills",
+     "value": "$5.95 billion",
+     "detail": "New York",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/Forbes_list_of_the_most_valuable_NFL_teams"
+  },
+  {
+   "id": "australian-football-afl-most-games",
+   "sport": "Australian football",
+   "group": "AFL",
+   "title": "Most games",
+   "rows": [
+    {
+     "name": "Scott Pendlebury",
+     "value": "442",
+     "detail": "Collingwood",
+     "place": 1
+    },
+    {
+     "name": "Brent Harvey",
+     "value": "432",
+     "detail": "North Melbourne/Kangaroos",
+     "place": 2
+    },
+    {
+     "name": "Michael Tuck",
+     "value": "426",
+     "detail": "Hawthorn",
+     "place": 3
+    },
+    {
+     "name": "Shaun Burgoyne",
+     "value": "407",
+     "detail": "Port Adelaide (157 games; 2001–2009)",
+     "place": 4
+    },
+    {
+     "name": "Kevin Bartlett",
+     "value": "403",
+     "detail": "Richmond",
+     "place": 5
+    },
+    {
+     "name": "Dustin Fletcher",
+     "value": "400",
+     "detail": "Essendon",
+     "place": 6
+    },
+    {
+     "name": "Travis Boak",
+     "value": "387",
+     "detail": "Port Adelaide",
+     "place": 7
+    },
+    {
+     "name": "Robert Harvey",
+     "value": "383",
+     "detail": "St Kilda",
+     "place": 8
+    },
+    {
+     "name": "Patrick Dangerfield",
+     "value": "379",
+     "detail": "Adelaide (154 games; 2008–2015)",
+     "place": 9
+    },
+    {
+     "name": "Simon Madden",
+     "value": "378",
+     "detail": "Essendon",
+     "place": 10
+    },
+    {
+     "name": "David Mundy",
+     "value": "376",
+     "detail": "Fremantle",
+     "place": 11
+    },
+    {
+     "name": "Craig Bradley",
+     "value": "375",
+     "detail": "Carlton",
+     "place": 12
+    },
+    {
+     "name": "Steele Sidebottom",
+     "value": "375",
+     "detail": "Collingwood",
+     "place": 12
+    },
+    {
+     "name": "Adam Goodes",
+     "value": "372",
+     "detail": "Sydney",
+     "place": 14
+    },
+    {
+     "name": "Bernie Quinlan",
+     "value": "366",
+     "detail": "Footscray (177 games; 1969–1977)",
+     "place": 15
+    },
+    {
+     "name": "Brad Johnson",
+     "value": "364",
+     "detail": "Footscray/Western Bulldogs",
+     "place": 16
+    },
+    {
+     "name": "John Blakey",
+     "value": "359",
+     "detail": "Fitzroy (135 games; 1985–1992)",
+     "place": 17
+    },
+    {
+     "name": "Tom Hawkins",
+     "value": "359",
+     "detail": "Geelong",
+     "place": 17
+    },
+    {
+     "name": "Gary Ablett Jr.",
+     "value": "357",
+     "detail": "Geelong (247 games; 2002–2010, 2018–2020)",
+     "place": 19
+    },
+    {
+     "name": "Bruce Doull",
+     "value": "356",
+     "detail": "Carlton",
+     "place": 20
+    },
+    {
+     "name": "Paul Roos",
+     "value": "356",
+     "detail": "Fitzroy (269 games; 1982–1994)",
+     "place": 20
+    },
+    {
+     "name": "Joel Selwood",
+     "value": "355",
+     "detail": "Geelong",
+     "place": 22
+    },
+    {
+     "name": "Lance Franklin",
+     "value": "354",
+     "detail": "Hawthorn (182 games; 2005–2013)",
+     "place": 23
+    },
+    {
+     "name": "Matthew Pavlich",
+     "value": "353",
+     "detail": "Fremantle",
+     "place": 24
+    },
+    {
+     "name": "Doug Hawkins",
+     "value": "350",
+     "detail": "Footscray (329 games; 1978–1994)",
+     "place": 25
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/VFL/AFL_games_records"
+  },
+  {
+   "id": "australian-football-afl-most-premierships-by-club",
+   "sport": "Australian football",
+   "group": "AFL",
+   "title": "Most premierships by club",
+   "rows": [
+    {
+     "name": "Carlton",
+     "value": "16",
+     "place": 1
+    },
+    {
+     "name": "Essendon",
+     "value": "16",
+     "place": 1
+    },
+    {
+     "name": "Collingwood",
+     "value": "16",
+     "place": 1
+    },
+    {
+     "name": "Hawthorn",
+     "value": "13",
+     "place": 4
+    },
+    {
+     "name": "Richmond",
+     "value": "13",
+     "place": 4
+    },
+    {
+     "name": "Melbourne",
+     "value": "13",
+     "place": 4
+    },
+    {
+     "name": "Geelong",
+     "value": "10",
+     "place": 7
+    },
+    {
+     "name": "Fitzroy",
+     "value": "8",
+     "place": 8
+    },
+    {
+     "name": "Brisbane Lions",
+     "value": "6",
+     "place": 9
+    },
+    {
+     "name": "Sydney",
+     "value": "5",
+     "place": 10
+    },
+    {
+     "name": "North Melbourne",
+     "value": "4",
+     "place": 11
+    },
+    {
+     "name": "West Coast",
+     "value": "4",
+     "place": 11
+    },
+    {
+     "name": "Adelaide",
+     "value": "2",
+     "place": 13
+    },
+    {
+     "name": "Western Bulldogs",
+     "value": "2",
+     "place": 13
+    },
+    {
+     "name": "St Kilda",
+     "value": "1",
+     "place": 15
+    },
+    {
+     "name": "Port Adelaide",
+     "value": "1",
+     "place": 15
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/AFL_records"
+  },
+  {
+   "id": "badminton-men-s-singles-most-world-titles",
+   "sport": "Badminton",
+   "group": "Men’s singles",
+   "title": "Most world titles",
+   "rows": [
+    {
+     "name": "Lin Dan",
+     "value": "5",
+     "detail": "2 silver · 0 bronze",
+     "place": 1
+    },
+    {
+     "name": "Chen Long",
+     "value": "2",
+     "detail": "0 silver · 2 bronze",
+     "place": 2
+    },
+    {
+     "name": "Kento Momota",
+     "value": "2",
+     "detail": "0 silver · 1 bronze",
+     "place": 2
+    },
+    {
+     "name": "Viktor Axelsen",
+     "value": "2",
+     "detail": "0 silver · 1 bronze",
+     "place": 2
+    },
+    {
+     "name": "Yang Yang",
+     "value": "2",
+     "detail": "0 silver · 1 bronze",
+     "place": 2
+    },
+    {
+     "name": "Kunlavut Vitidsarn",
+     "value": "1",
+     "detail": "2 silver · 0 bronze",
+     "place": 6
+    },
+    {
+     "name": "Taufik Hidayat",
+     "value": "1",
+     "detail": "1 silver · 2 bronze",
+     "place": 6
+    },
+    {
+     "name": "Chen Jin",
+     "value": "1",
+     "detail": "1 silver · 1 bronze",
+     "place": 6
+    },
+    {
+     "name": "Shi Yuqi",
+     "value": "1",
+     "detail": "1 silver · 0 bronze",
+     "place": 6
+    },
+    {
+     "name": "Sun Jun",
+     "value": "1",
+     "detail": "1 silver · 0 bronze",
+     "place": 6
+    },
+    {
+     "name": "Icuk Sugiarto",
+     "value": "1",
+     "detail": "0 silver · 2 bronze",
+     "place": 6
+    },
+    {
+     "name": "Han Jian",
+     "value": "1",
+     "detail": "0 silver · 1 bronze",
+     "place": 6
+    },
+    {
+     "name": "Hariyanto Arbi",
+     "value": "1",
+     "detail": "0 silver · 1 bronze",
+     "place": 6
+    },
+    {
+     "name": "Zhao Jianhua",
+     "value": "1",
+     "detail": "0 silver · 1 bronze",
+     "place": 6
+    },
+    {
+     "name": "Alex Lanier",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 6
+    },
+    {
+     "name": "Flemming Delfs",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 6
+    },
+    {
+     "name": "Hendrawan",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 6
+    },
+    {
+     "name": "Joko Suprianto",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 6
+    },
+    {
+     "name": "Loh Kean Yew",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 6
+    },
+    {
+     "name": "Peter Rasmussen",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 6
+    },
+    {
+     "name": "Rudy Hartono",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 6
+    },
+    {
+     "name": "Xia Xuanze",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 6
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_BWF_World_Championships_medalists"
+  },
+  {
+   "id": "badminton-women-s-singles-most-world-titles",
+   "sport": "Badminton",
+   "group": "Women’s singles",
+   "title": "Most world titles",
+   "rows": [
+    {
+     "name": "Akane Yamaguchi",
+     "value": "3",
+     "detail": "1 silver · 2 bronze",
+     "place": 1
+    },
+    {
+     "name": "Carolina Marín",
+     "value": "3",
+     "detail": "1 silver · 0 bronze",
+     "place": 1
+    },
+    {
+     "name": "Li Lingwei",
+     "value": "2",
+     "detail": "1 silver · 1 bronze",
+     "place": 3
+    },
+    {
+     "name": "Han Aiping",
+     "value": "2",
+     "detail": "1 silver · 0 bronze",
+     "place": 3
+    },
+    {
+     "name": "Xie Xingfang",
+     "value": "2",
+     "detail": "1 silver · 0 bronze",
+     "place": 3
+    },
+    {
+     "name": "An Se-young",
+     "value": "2",
+     "detail": "0 silver · 2 bronze",
+     "place": 3
+    },
+    {
+     "name": "Ye Zhaoying",
+     "value": "2",
+     "detail": "0 silver · 1 bronze",
+     "place": 3
+    },
+    {
+     "name": "P. V. Sindhu",
+     "value": "1",
+     "detail": "2 silver · 2 bronze",
+     "place": 8
+    },
+    {
+     "name": "Zhang Ning",
+     "value": "1",
+     "detail": "2 silver · 2 bronze",
+     "place": 8
+    },
+    {
+     "name": "Gong Ruina",
+     "value": "1",
+     "detail": "1 silver · 1 bronze",
+     "place": 8
+    },
+    {
+     "name": "Nozomi Okuhara",
+     "value": "1",
+     "detail": "1 silver · 0 bronze",
+     "place": 8
+    },
+    {
+     "name": "Susi Susanti",
+     "value": "1",
+     "detail": "0 silver · 2 bronze",
+     "place": 8
+    },
+    {
+     "name": "Tang Jiuhong",
+     "value": "1",
+     "detail": "0 silver · 2 bronze",
+     "place": 8
+    },
+    {
+     "name": "Lene Køppen",
+     "value": "1",
+     "detail": "0 silver · 1 bronze",
+     "place": 8
+    },
+    {
+     "name": "Lu Lan",
+     "value": "1",
+     "detail": "0 silver · 1 bronze",
+     "place": 8
+    },
+    {
+     "name": "Ratchanok Intanon",
+     "value": "1",
+     "detail": "0 silver · 1 bronze",
+     "place": 8
+    },
+    {
+     "name": "Wang Lin",
+     "value": "1",
+     "detail": "0 silver · 1 bronze",
+     "place": 8
+    },
+    {
+     "name": "Camilla Martin",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 8
+    },
+    {
+     "name": "Verawaty Fadjrin",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 8
+    },
+    {
+     "name": "Wang Yihan",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 8
+    },
+    {
+     "name": "Zhu Lin",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 8
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_BWF_World_Championships_medalists"
+  },
+  {
+   "id": "badminton-men-s-singles-most-olympic-golds",
+   "sport": "Badminton",
+   "group": "Men’s singles",
+   "title": "Most Olympic golds",
+   "rows": [
+    {
+     "name": "Viktor Axelsen",
+     "value": "2",
+     "detail": "0 silver · 1 bronze",
+     "place": 1
+    },
+    {
+     "name": "Lin Dan",
+     "value": "2",
+     "detail": "0 silver · 0 bronze",
+     "place": 1
+    },
+    {
+     "name": "Chen Long",
+     "value": "1",
+     "detail": "1 silver · 1 bronze",
+     "place": 3
+    },
+    {
+     "name": "Alan Budikusuma",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 3
+    },
+    {
+     "name": "Ji Xinpeng",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 3
+    },
+    {
+     "name": "Poul-Erik Høyer Larsen",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 3
+    },
+    {
+     "name": "Taufik Hidayat",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 3
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_badminton"
+  },
+  {
+   "id": "badminton-women-s-singles-most-olympic-golds",
+   "sport": "Badminton",
+   "group": "Women’s singles",
+   "title": "Most Olympic golds",
+   "rows": [
+    {
+     "name": "Zhang Ning",
+     "value": "2",
+     "detail": "0 silver · 0 bronze",
+     "place": 1
+    },
+    {
+     "name": "Bang Soo-hyun",
+     "value": "1",
+     "detail": "1 silver · 0 bronze",
+     "place": 2
+    },
+    {
+     "name": "Susi Susanti",
+     "value": "1",
+     "detail": "0 silver · 1 bronze",
+     "place": 2
+    },
+    {
+     "name": "An Se-young",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 2
+    },
+    {
+     "name": "Carolina Marín",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 2
+    },
+    {
+     "name": "Chen Yufei",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 2
+    },
+    {
+     "name": "Gong Zhichao",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 2
+    },
+    {
+     "name": "Li Xuerui",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 2
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_badminton"
+  },
+  {
+   "id": "table-tennis-men-s-singles-most-world-titles",
+   "sport": "Table tennis",
+   "group": "Men’s singles",
+   "title": "Most world titles",
+   "rows": [
+    {
+     "name": "Viktor Barna",
+     "value": "5",
+     "detail": "1 silver · 1 bronze",
+     "place": 1
+    },
+    {
+     "name": "Richard Bergmann",
+     "value": "4",
+     "detail": "1 silver · 2 bronze",
+     "place": 2
+    },
+    {
+     "name": "Wang Liqin",
+     "value": "3",
+     "detail": "1 silver · 0 bronze",
+     "place": 3
+    },
+    {
+     "name": "Ma Long",
+     "value": "3",
+     "detail": "0 silver · 4 bronze",
+     "place": 3
+    },
+    {
+     "name": "Zhuang Zedong",
+     "value": "3",
+     "detail": "0 silver · 0 bronze",
+     "place": 3
+    },
+    {
+     "name": "Jan-Ove Waldner",
+     "value": "2",
+     "detail": "2 silver · 2 bronze",
+     "place": 6
+    },
+    {
+     "name": "Bohumil Váňa",
+     "value": "2",
+     "detail": "2 silver · 1 bronze",
+     "place": 6
+    },
+    {
+     "name": "Guo Yuehua",
+     "value": "2",
+     "detail": "2 silver · 0 bronze",
+     "place": 6
+    },
+    {
+     "name": "Fan Zhendong",
+     "value": "2",
+     "detail": "1 silver · 1 bronze",
+     "place": 6
+    },
+    {
+     "name": "Ichiro Ogimura",
+     "value": "2",
+     "detail": "1 silver · 1 bronze",
+     "place": 6
+    },
+    {
+     "name": "Toshiaki Tanaka",
+     "value": "2",
+     "detail": "1 silver · 0 bronze",
+     "place": 6
+    },
+    {
+     "name": "Jiang Jialiang",
+     "value": "2",
+     "detail": "0 silver · 1 bronze",
+     "place": 6
+    },
+    {
+     "name": "Johnny Leach",
+     "value": "2",
+     "detail": "0 silver · 1 bronze",
+     "place": 6
+    },
+    {
+     "name": "Zhang Jike",
+     "value": "2",
+     "detail": "0 silver · 1 bronze",
+     "place": 6
+    },
+    {
+     "name": "Miklós Szabados",
+     "value": "1",
+     "detail": "3 silver · 1 bronze",
+     "place": 15
+    },
+    {
+     "name": "Ferenc Sidó",
+     "value": "1",
+     "detail": "2 silver · 3 bronze",
+     "place": 15
+    },
+    {
+     "name": "Wang Hao",
+     "value": "1",
+     "detail": "2 silver · 1 bronze",
+     "place": 15
+    },
+    {
+     "name": "Kong Linghui",
+     "value": "1",
+     "detail": "1 silver · 2 bronze",
+     "place": 15
+    },
+    {
+     "name": "Zoltán Mechlovits",
+     "value": "1",
+     "detail": "1 silver · 1 bronze",
+     "place": 15
+    },
+    {
+     "name": "Jörgen Persson",
+     "value": "1",
+     "detail": "1 silver · 0 bronze",
+     "place": 15
+    },
+    {
+     "name": "Liu Guoliang",
+     "value": "1",
+     "detail": "1 silver · 0 bronze",
+     "place": 15
+    },
+    {
+     "name": "Mitsuru Kohno",
+     "value": "1",
+     "detail": "1 silver · 0 bronze",
+     "place": 15
+    },
+    {
+     "name": "Shigeo Itoh",
+     "value": "1",
+     "detail": "1 silver · 0 bronze",
+     "place": 15
+    },
+    {
+     "name": "Stanislav Kolář",
+     "value": "1",
+     "detail": "1 silver · 0 bronze",
+     "place": 15
+    },
+    {
+     "name": "Wang Chuqin",
+     "value": "1",
+     "detail": "1 silver · 0 bronze",
+     "place": 15
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_World_Table_Tennis_Championships_medalists"
+  },
+  {
+   "id": "table-tennis-women-s-singles-most-world-titles",
+   "sport": "Table tennis",
+   "group": "Women’s singles",
+   "title": "Most world titles",
+   "rows": [
+    {
+     "name": "Angelica Rozeanu",
+     "value": "6",
+     "detail": "0 silver · 1 bronze",
+     "place": 1
+    },
+    {
+     "name": "Mária Mednyánszky",
+     "value": "5",
+     "detail": "2 silver · 0 bronze",
+     "place": 2
+    },
+    {
+     "name": "Gizella Farkas",
+     "value": "3",
+     "detail": "4 silver · 0 bronze",
+     "place": 3
+    },
+    {
+     "name": "Wang Nan",
+     "value": "3",
+     "detail": "1 silver · 0 bronze",
+     "place": 3
+    },
+    {
+     "name": "Ding Ning",
+     "value": "3",
+     "detail": "0 silver · 2 bronze",
+     "place": 3
+    },
+    {
+     "name": "Deng Yaping",
+     "value": "3",
+     "detail": "0 silver · 0 bronze",
+     "place": 3
+    },
+    {
+     "name": "Zhang Yining",
+     "value": "2",
+     "detail": "2 silver · 2 bronze",
+     "place": 7
+    },
+    {
+     "name": "Anna Sipos",
+     "value": "2",
+     "detail": "1 silver · 2 bronze",
+     "place": 7
+    },
+    {
+     "name": "Cao Yanhua",
+     "value": "2",
+     "detail": "1 silver · 0 bronze",
+     "place": 7
+    },
+    {
+     "name": "Sun Yingsha",
+     "value": "2",
+     "detail": "1 silver · 0 bronze",
+     "place": 7
+    },
+    {
+     "name": "Marie Kettnerová",
+     "value": "2",
+     "detail": "0 silver · 3 bronze",
+     "place": 7
+    },
+    {
+     "name": "Kimiyo Matsuzaki",
+     "value": "2",
+     "detail": "0 silver · 1 bronze",
+     "place": 7
+    },
+    {
+     "name": "Pak Yung-sun",
+     "value": "2",
+     "detail": "0 silver · 0 bronze",
+     "place": 7
+    },
+    {
+     "name": "Ruth Aarons",
+     "value": "2",
+     "detail": "0 silver · 0 bronze",
+     "place": 7
+    },
+    {
+     "name": "Liu Shiwen",
+     "value": "1",
+     "detail": "2 silver · 3 bronze",
+     "place": 15
+    },
+    {
+     "name": "Li Xiaoxia",
+     "value": "1",
+     "detail": "2 silver · 2 bronze",
+     "place": 15
+    },
+    {
+     "name": "Gertrude Pritzi",
+     "value": "1",
+     "detail": "1 silver · 3 bronze",
+     "place": 15
+    },
+    {
+     "name": "Fujie Eguchi",
+     "value": "1",
+     "detail": "1 silver · 2 bronze",
+     "place": 15
+    },
+    {
+     "name": "Guo Yue",
+     "value": "1",
+     "detail": "1 silver · 2 bronze",
+     "place": 15
+    },
+    {
+     "name": "Qiao Hong",
+     "value": "1",
+     "detail": "1 silver · 1 bronze",
+     "place": 15
+    },
+    {
+     "name": "Wang Manyu",
+     "value": "1",
+     "detail": "1 silver · 1 bronze",
+     "place": 15
+    },
+    {
+     "name": "Lin Huiqing",
+     "value": "1",
+     "detail": "1 silver · 0 bronze",
+     "place": 15
+    },
+    {
+     "name": "Naoko Fukatsu",
+     "value": "1",
+     "detail": "1 silver · 0 bronze",
+     "place": 15
+    },
+    {
+     "name": "Vlasta Depetrisová",
+     "value": "1",
+     "detail": "1 silver · 0 bronze",
+     "place": 15
+    },
+    {
+     "name": "Ge Xinai",
+     "value": "1",
+     "detail": "0 silver · 2 bronze",
+     "place": 15
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_World_Table_Tennis_Championships_medalists"
+  },
+  {
+   "id": "table-tennis-men-s-singles-most-olympic-golds",
+   "sport": "Table tennis",
+   "group": "Men’s singles",
+   "title": "Most Olympic golds",
+   "rows": [
+    {
+     "name": "Ma Long",
+     "value": "2",
+     "detail": "0 silver · 0 bronze",
+     "place": 1
+    },
+    {
+     "name": "Fan Zhendong",
+     "value": "1",
+     "detail": "1 silver · 0 bronze",
+     "place": 2
+    },
+    {
+     "name": "Jan-Ove Waldner",
+     "value": "1",
+     "detail": "1 silver · 0 bronze",
+     "place": 2
+    },
+    {
+     "name": "Zhang Jike",
+     "value": "1",
+     "detail": "1 silver · 0 bronze",
+     "place": 2
+    },
+    {
+     "name": "Liu Guoliang",
+     "value": "1",
+     "detail": "0 silver · 1 bronze",
+     "place": 2
+    },
+    {
+     "name": "Kong Linghui",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 2
+    },
+    {
+     "name": "Ma Lin",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 2
+    },
+    {
+     "name": "Ryu Seung-min",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 2
+    },
+    {
+     "name": "Yoo Nam-kyu",
+     "value": "1",
+     "detail": "0 silver · 0 bronze",
+     "place": 2
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_table_tennis"
+  },
+  {
+   "id": "table-tennis-women-s-singles-most-olympic-golds",
+   "sport": "Table tennis",
+   "group": "Women’s singles",
+   "title": "Most Olympic golds",
+   "rows": [
+    {
+     "name": "Chen Meng",
+     "value": "2",
+     "detail": "0 silver · 0 bronze",
+     "place": 1
+    },
+    {
+     "name": "Deng Yaping",
+     "value": "2",
+     "detail": "0 silver · 0 bronze",
+     "place": 1
+    },
+    {
+     "name": "Zhang Yining",
+     "value": "2",
+     "detail": "0 silver · 0 bronze",
+     "place": 1
+    },
+    {
+     "name": "Chen Jing",
+     "value": "1",
+     "detail": "1 silver · 1 bronze",
+     "place": 4
+    },
+    {
+     "name": "Ding Ning",
+     "value": "1",
+     "detail": "1 silver · 0 bronze",
+     "place": 4
+    },
+    {
+     "name": "Li Xiaoxia",
+     "value": "1",
+     "detail": "1 silver · 0 bronze",
+     "place": 4
+    },
+    {
+     "name": "Wang Nan",
+     "value": "1",
+     "detail": "1 silver · 0 bronze",
+     "place": 4
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_table_tennis"
+  },
+  {
+   "id": "volleyball-men-most-olympic-golds",
+   "sport": "Volleyball",
+   "group": "Men",
+   "title": "Most Olympic golds",
+   "rows": [
+    {
+     "name": "Brazil",
+     "value": "3",
+     "detail": "3 · 0",
+     "place": 1
+    },
+    {
+     "name": "Soviet Union",
+     "value": "3",
+     "detail": "2 · 1",
+     "place": 1
+    },
+    {
+     "name": "United States",
+     "value": "3",
+     "detail": "0 · 3",
+     "place": 1
+    },
+    {
+     "name": "France",
+     "value": "2",
+     "detail": "0 · 0",
+     "place": 4
+    },
+    {
+     "name": "Russia",
+     "value": "1",
+     "detail": "1 · 2",
+     "place": 5
+    },
+    {
+     "name": "Japan",
+     "value": "1",
+     "detail": "1 · 1",
+     "place": 5
+    },
+    {
+     "name": "Netherlands",
+     "value": "1",
+     "detail": "1 · 0",
+     "place": 5
+    },
+    {
+     "name": "Poland",
+     "value": "1",
+     "detail": "1 · 0",
+     "place": 5
+    },
+    {
+     "name": "Yugoslavia",
+     "value": "1",
+     "detail": "0 · 1",
+     "place": 5
+    },
+    {
+     "name": "Italy",
+     "value": "0",
+     "detail": "3 · 3",
+     "place": 10
+    },
+    {
+     "name": "Czechoslovakia",
+     "value": "0",
+     "detail": "1 · 1",
+     "place": 10
+    },
+    {
+     "name": "Bulgaria",
+     "value": "0",
+     "detail": "1 · 0",
+     "place": 10
+    },
+    {
+     "name": "East Germany",
+     "value": "0",
+     "detail": "1 · 0",
+     "place": 10
+    },
+    {
+     "name": "ROC",
+     "value": "0",
+     "detail": "1 · 0",
+     "place": 10
+    },
+    {
+     "name": "Argentina",
+     "value": "0",
+     "detail": "0 · 2",
+     "place": 10
+    },
+    {
+     "name": "Cuba",
+     "value": "0",
+     "detail": "0 · 1",
+     "place": 10
+    },
+    {
+     "name": "Romania",
+     "value": "0",
+     "detail": "0 · 1",
+     "place": 10
+    },
+    {
+     "name": "Totals (17 entries)",
+     "value": "16",
+     "detail": "16 · 16",
+     "place": 18
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/Volleyball_at_the_Summer_Olympics"
+  },
+  {
+   "id": "volleyball-women-most-olympic-golds",
+   "sport": "Volleyball",
+   "group": "Women",
+   "title": "Most Olympic golds",
+   "rows": [
+    {
+     "name": "Soviet Union",
+     "value": "4",
+     "detail": "2 · 0",
+     "place": 1
+    },
+    {
+     "name": "China",
+     "value": "3",
+     "detail": "1 · 2",
+     "place": 2
+    },
+    {
+     "name": "Cuba",
+     "value": "3",
+     "detail": "0 · 1",
+     "place": 2
+    },
+    {
+     "name": "Japan",
+     "value": "2",
+     "detail": "2 · 2",
+     "place": 4
+    },
+    {
+     "name": "Brazil",
+     "value": "2",
+     "detail": "1 · 3",
+     "place": 4
+    },
+    {
+     "name": "United States",
+     "value": "1",
+     "detail": "4 · 2",
+     "place": 6
+    },
+    {
+     "name": "Italy",
+     "value": "1",
+     "detail": "0 · 0",
+     "place": 6
+    },
+    {
+     "name": "Russia",
+     "value": "0",
+     "detail": "2 · 0",
+     "place": 8
+    },
+    {
+     "name": "Serbia",
+     "value": "0",
+     "detail": "1 · 1",
+     "place": 8
+    },
+    {
+     "name": "East Germany",
+     "value": "0",
+     "detail": "1 · 0",
+     "place": 8
+    },
+    {
+     "name": "Peru",
+     "value": "0",
+     "detail": "1 · 0",
+     "place": 8
+    },
+    {
+     "name": "Unified Team",
+     "value": "0",
+     "detail": "1 · 0",
+     "place": 8
+    },
+    {
+     "name": "Poland",
+     "value": "0",
+     "detail": "0 · 2",
+     "place": 8
+    },
+    {
+     "name": "Bulgaria",
+     "value": "0",
+     "detail": "0 · 1",
+     "place": 8
+    },
+    {
+     "name": "North Korea",
+     "value": "0",
+     "detail": "0 · 1",
+     "place": 8
+    },
+    {
+     "name": "South Korea",
+     "value": "0",
+     "detail": "0 · 1",
+     "place": 8
+    },
+    {
+     "name": "Totals (16 entries)",
+     "value": "16",
+     "detail": "16 · 16",
+     "place": 17
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/Volleyball_at_the_Summer_Olympics"
+  },
+  {
+   "id": "volleyball-men-most-world-titles",
+   "sport": "Volleyball",
+   "group": "Men",
+   "title": "Most world titles",
+   "rows": [
+    {
+     "name": "Soviet Union",
+     "value": "6",
+     "detail": "2 · 3",
+     "place": 1
+    },
+    {
+     "name": "Italy",
+     "value": "5",
+     "detail": "1 · 0",
+     "place": 2
+    },
+    {
+     "name": "Brazil",
+     "value": "3",
+     "detail": "3 · 1",
+     "place": 3
+    },
+    {
+     "name": "Poland",
+     "value": "3",
+     "detail": "2 · 1",
+     "place": 3
+    },
+    {
+     "name": "Czechoslovakia",
+     "value": "2",
+     "detail": "4 · 0",
+     "place": 5
+    },
+    {
+     "name": "United States",
+     "value": "1",
+     "detail": "0 · 2",
+     "place": 6
+    },
+    {
+     "name": "East Germany",
+     "value": "1",
+     "detail": "0 · 0",
+     "place": 6
+    },
+    {
+     "name": "Bulgaria",
+     "value": "0",
+     "detail": "2 · 4",
+     "place": 8
+    },
+    {
+     "name": "Cuba",
+     "value": "0",
+     "detail": "2 · 2",
+     "place": 8
+    },
+    {
+     "name": "Romania",
+     "value": "0",
+     "detail": "2 · 2",
+     "place": 8
+    },
+    {
+     "name": "FR Yugoslavia",
+     "value": "0",
+     "detail": "1 · 0",
+     "place": 8
+    },
+    {
+     "name": "Netherlands",
+     "value": "0",
+     "detail": "1 · 0",
+     "place": 8
+    },
+    {
+     "name": "Russia",
+     "value": "0",
+     "detail": "1 · 0",
+     "place": 8
+    },
+    {
+     "name": "Japan",
+     "value": "0",
+     "detail": "0 · 2",
+     "place": 8
+    },
+    {
+     "name": "Argentina",
+     "value": "0",
+     "detail": "0 · 1",
+     "place": 8
+    },
+    {
+     "name": "France",
+     "value": "0",
+     "detail": "0 · 1",
+     "place": 8
+    },
+    {
+     "name": "Germany",
+     "value": "0",
+     "detail": "0 · 1",
+     "place": 8
+    },
+    {
+     "name": "Serbia",
+     "value": "0",
+     "detail": "0 · 1",
+     "place": 8
+    },
+    {
+     "name": "Totals (18 entries)",
+     "value": "21",
+     "detail": "21 · 21",
+     "place": 19
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/FIVB_Men%27s_Volleyball_World_Championship"
+  },
+  {
+   "id": "volleyball-women-most-world-titles",
+   "sport": "Volleyball",
+   "group": "Women",
+   "title": "Most world titles",
+   "rows": [
+    {
+     "name": "Soviet Union",
+     "value": "5",
+     "detail": "2 · 1",
+     "place": 1
+    },
+    {
+     "name": "Japan",
+     "value": "3",
+     "detail": "3 · 1",
+     "place": 2
+    },
+    {
+     "name": "Cuba",
+     "value": "3",
+     "detail": "1 · 0",
+     "place": 2
+    },
+    {
+     "name": "China",
+     "value": "2",
+     "detail": "3 · 1",
+     "place": 4
+    },
+    {
+     "name": "Italy",
+     "value": "2",
+     "detail": "1 · 1",
+     "place": 4
+    },
+    {
+     "name": "Russia",
+     "value": "2",
+     "detail": "0 · 3",
+     "place": 4
+    },
+    {
+     "name": "Serbia",
+     "value": "2",
+     "detail": "0 · 0",
+     "place": 4
+    },
+    {
+     "name": "United States",
+     "value": "1",
+     "detail": "2 · 2",
+     "place": 8
+    },
+    {
+     "name": "Brazil",
+     "value": "0",
+     "detail": "4 · 2",
+     "place": 9
+    },
+    {
+     "name": "Poland",
+     "value": "0",
+     "detail": "1 · 2",
+     "place": 9
+    },
+    {
+     "name": "Peru",
+     "value": "0",
+     "detail": "1 · 1",
+     "place": 9
+    },
+    {
+     "name": "Romania",
+     "value": "0",
+     "detail": "1 · 0",
+     "place": 9
+    },
+    {
+     "name": "Turkey",
+     "value": "0",
+     "detail": "1 · 0",
+     "place": 9
+    },
+    {
+     "name": "Czechoslovakia",
+     "value": "0",
+     "detail": "0 · 2",
+     "place": 9
+    },
+    {
+     "name": "South Korea",
+     "value": "0",
+     "detail": "0 · 2",
+     "place": 9
+    },
+    {
+     "name": "North Korea",
+     "value": "0",
+     "detail": "0 · 1",
+     "place": 9
+    },
+    {
+     "name": "Serbia and Montenegro",
+     "value": "0",
+     "detail": "0 · 1",
+     "place": 9
+    },
+    {
+     "name": "Totals (17 entries)",
+     "value": "20",
+     "detail": "20 · 20",
+     "place": 18
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/FIVB_Women%27s_Volleyball_World_Championship"
+  },
+  {
+   "id": "all-sports-teams-most-valuable-teams",
+   "sport": "All sports",
+   "group": "Teams",
+   "title": "Most valuable teams",
+   "rows": [
+    {
+     "name": "Dallas Cowboys",
+     "value": "$13 billion",
+     "detail": "American football · NFL",
+     "place": 1
+    },
+    {
+     "name": "Golden State Warriors",
+     "value": "$11 billion",
+     "detail": "Basketball · NBA",
+     "place": 2
+    },
+    {
+     "name": "Los Angeles Rams",
+     "value": "$10.5 billion",
+     "detail": "American football · NFL",
+     "place": 3
+    },
+    {
+     "name": "New York Giants",
+     "value": "$10.1 billion",
+     "detail": "American football · NFL",
+     "place": 4
+    },
+    {
+     "name": "Los Angeles Lakers",
+     "value": "$10 billion",
+     "detail": "Basketball · NBA",
+     "place": 5
+    },
+    {
+     "name": "New York Knicks",
+     "value": "$9.75 billion",
+     "detail": "Basketball · NBA",
+     "place": 6
+    },
+    {
+     "name": "New England Patriots",
+     "value": "$9 billion",
+     "detail": "American football · NFL",
+     "place": 7
+    },
+    {
+     "name": "San Francisco 49ers",
+     "value": "$8.6 billion",
+     "detail": "American football · NFL",
+     "place": 8
+    },
+    {
+     "name": "Philadelphia Eagles",
+     "value": "$8.3 billion",
+     "detail": "American football · NFL",
+     "place": 9
+    },
+    {
+     "name": "Chicago Bears",
+     "value": "$8.2 billion",
+     "detail": "American football · NFL",
+     "place": 10
+    },
+    {
+     "name": "New York Yankees",
+     "value": "$8.2 billion",
+     "detail": "Baseball · MLB",
+     "place": 10
+    },
+    {
+     "name": "New York Jets",
+     "value": "$8.1 billion",
+     "detail": "American football · NFL",
+     "place": 12
+    },
+    {
+     "name": "Las Vegas Raiders",
+     "value": "$7.7 billion",
+     "detail": "American football · NFL",
+     "place": 13
+    },
+    {
+     "name": "Washington Commanders",
+     "value": "$7.6 billion",
+     "detail": "American football · NFL",
+     "place": 14
+    },
+    {
+     "name": "Los Angeles Clippers",
+     "value": "$7.5 billion",
+     "detail": "Basketball · NBA",
+     "place": 15
+    },
+    {
+     "name": "Miami Dolphins",
+     "value": "$7.5 billion",
+     "detail": "American football · NFL",
+     "place": 15
+    },
+    {
+     "name": "Houston Texans",
+     "value": "$7.4 billion",
+     "detail": "American football · NFL",
+     "place": 17
+    },
+    {
+     "name": "Denver Broncos",
+     "value": "$6.8 billion",
+     "detail": "American football · NFL",
+     "place": 18
+    },
+    {
+     "name": "Los Angeles Dodgers",
+     "value": "$6.8 billion",
+     "detail": "Baseball · MLB",
+     "place": 18
+    },
+    {
+     "name": "Real Madrid",
+     "value": "$6.75 billion",
+     "detail": "Association football · La Liga",
+     "place": 20
+    },
+    {
+     "name": "Boston Celtics",
+     "value": "$6.7 billion",
+     "detail": "Basketball · NBA",
+     "place": 21
+    },
+    {
+     "name": "Seattle Seahawks",
+     "value": "$6.7 billion",
+     "detail": "American football · NFL",
+     "place": 21
+    },
+    {
+     "name": "Green Bay Packers",
+     "value": "$6.65 billion",
+     "detail": "American football · NFL",
+     "place": 23
+    },
+    {
+     "name": "Manchester United",
+     "value": "$6.6 billion",
+     "detail": "Association football · Premier League",
+     "place": 24
+    },
+    {
+     "name": "Tampa Bay Buccaneers",
+     "value": "$6.6 billion",
+     "detail": "American football · NFL",
+     "place": 24
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/Forbes_list_of_the_most_valuable_sports_teams"
+  }
+ ]
+}
