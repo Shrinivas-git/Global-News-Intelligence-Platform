@@ -22,7 +22,8 @@ logger = logging.getLogger(__name__)
 
 BUNDLED = Path(__file__).with_name("sports.json")
 PICKS = Path(__file__).with_name("sports_picks.json")
-MAX_AGE_DAYS = 30
+MAX_AGE_DAYS = 7  # player rankings change every week
+ICC_URL = "https://www.icc-cricket.com/rankings"
 ROWS = 25
 
 
@@ -74,6 +75,21 @@ def _cricket() -> list[dict]:
     return lists
 
 
+def _icc() -> list[dict]:
+    """ICC's own top tens, credited to ICC, as Wikipedia lists them."""
+    lists = []
+    for prefix, page, forms in (
+        ("", "ICC_Men's_Player_Rankings", (("Test", "Test"), ("ODI", "ODI"), ("T20I", "T20I"))),
+        ("Women’s ", "ICC_Women's_Player_Rankings", (("ODI", "WODI"), ("T20I", "WT20I"))),
+    ):
+        batters = "batters" if prefix else "batsmen"
+        for form, code in forms:
+            for title, heading in (("batters", batters), ("bowlers", "bowlers"), ("all-rounders", "all-rounders")):
+                lists.append(_list("Cricket", prefix + form, f"ICC ranking: {title}", page,
+                                   f"Top 10 {code} {heading}$", "Name$", "Rating$", (), "icc"))
+    return lists
+
+
 GRAND_SLAM = ("^AO", "^FO", "^WIM", "^USO")
 MEDALS = ("^Silver", "^Bronze")
 NBA = "List_of_National_Basketball_Association_career_{}_leaders"
@@ -81,6 +97,7 @@ NFL = "List_of_National_Football_League_career_{}_leaders"
 MLB = "List_of_Major_League_Baseball_career_{}_leaders"
 
 LISTS = [
+    *_icc(),
     *_cricket(),
     # Football
     _list("Football", "Men", "Most international goals",
@@ -191,6 +208,17 @@ def _places(rows: list[dict]) -> list[dict]:
 def _number(text: str) -> float:
     found = re.search(r"\d*\.?\d+", text.replace(",", ""))
     return float(found.group()) if found else 0.0
+
+
+def as_of(tables: list[dict], heading: str) -> str:
+    """The date under a ranking table: "Reference: ICC Rankings, 22 December 2026"."""
+    for table in tables:
+        if re.search(heading, table["headings"], re.I):
+            for row in reversed(table["rows"]):
+                found = re.search(r"\d{1,2} [A-Z][a-z]+ \d{4}", " ".join(row))
+                if found:
+                    return found.group()
+    return ""
 
 
 def _tidy(rows: list[dict], kind: str) -> list[dict]:
@@ -310,13 +338,15 @@ def build(fetch=_page) -> dict:
             if spec["id"] in old:
                 lists.append(old[spec["id"]])
             continue
-        lists.append(
-            {
-                "id": spec["id"], "sport": spec["sport"], "group": spec["group"],
-                "title": spec["title"], "rows": rows,
-                "url": "https://en.wikipedia.org/wiki/" + urllib.parse.quote(spec["page"]),
-            }
-        )
+        entry = {
+            "id": spec["id"], "sport": spec["sport"], "group": spec["group"],
+            "title": spec["title"], "rows": rows,
+            "url": "https://en.wikipedia.org/wiki/" + urllib.parse.quote(spec["page"]),
+        }
+        if spec["kind"] == "icc":
+            date = as_of(pages[spec["page"]], spec["heading"])
+            entry.update(source="ICC", url=ICC_URL, as_of=date)
+        lists.append(entry)
     return {"updated": datetime.now(timezone.utc).date().isoformat(), "lists": lists}
 
 
@@ -336,7 +366,7 @@ def load() -> dict:
 def everything() -> list[dict]:
     """Every sports list, in the same shape as the country rankings."""
     shared = {"category": "Sports", "unit": "text", "method": "", "ours": False}
-    records = [{**shared, **item, "source": "Wikipedia"} for item in load()["lists"]]
+    records = [{**shared, "source": "Wikipedia", **item} for item in load()["lists"]]
     picks = json.loads(PICKS.read_text("utf-8"))
     greats = [
         {
@@ -347,7 +377,8 @@ def everything() -> list[dict]:
         }
         for sport, group, title, names in picks["lists"]
     ]
-    return [*greats, *records]
+    # ICC's current rankings come first in each format.
+    return sorted([*greats, *records], key=lambda item: item["source"] != "ICC")
 
 
 def refresh_if_old() -> bool:

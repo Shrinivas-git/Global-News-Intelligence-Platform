@@ -2,6 +2,931 @@
  "updated": "2026-12-28",
  "lists": [
   {
+   "id": "cricket-test-icc-ranking-batters",
+   "sport": "Cricket",
+   "group": "Test",
+   "title": "ICC ranking: batters",
+   "rows": [
+    {
+     "name": "Joe Root",
+     "value": "875",
+     "place": 1
+    },
+    {
+     "name": "Harry Brook",
+     "value": "816",
+     "place": 2
+    },
+    {
+     "name": "Travis Head",
+     "value": "803",
+     "place": 3
+    },
+    {
+     "name": "Temba Bavuma",
+     "value": "802",
+     "place": 4
+    },
+    {
+     "name": "Steven Smith",
+     "value": "774",
+     "place": 5
+    },
+    {
+     "name": "Rishabh Pant",
+     "value": "735",
+     "place": 6
+    },
+    {
+     "name": "Glenn Phillips",
+     "value": "721",
+     "place": 7
+    },
+    {
+     "name": "Shubman Gill",
+     "value": "716",
+     "place": 8
+    },
+    {
+     "name": "Devon Conway",
+     "value": "714",
+     "place": 9
+    },
+    {
+     "name": "Rahmat Shah",
+     "value": "712",
+     "place": 10
+    }
+   ],
+   "url": "https://www.icc-cricket.com/rankings",
+   "source": "ICC",
+   "as_of": "22 December 2026"
+  },
+  {
+   "id": "cricket-test-icc-ranking-bowlers",
+   "sport": "Cricket",
+   "group": "Test",
+   "title": "ICC ranking: bowlers",
+   "rows": [
+    {
+     "name": "Ollie Robinson",
+     "value": "877",
+     "place": 1
+    },
+    {
+     "name": "Mitchell Starc",
+     "value": "869",
+     "place": 2
+    },
+    {
+     "name": "Jasprit Bumrah",
+     "value": "845",
+     "place": 3
+    },
+    {
+     "name": "Scott Boland",
+     "value": "842",
+     "place": 4
+    },
+    {
+     "name": "Marco Jansen",
+     "value": "837",
+     "place": 5
+    },
+    {
+     "name": "Kagiso Rabada",
+     "value": "815",
+     "place": 6
+    },
+    {
+     "name": "Simon Harmer",
+     "value": "814",
+     "place": 7
+    },
+    {
+     "name": "Matt Henry",
+     "value": "805",
+     "place": 8
+    },
+    {
+     "name": "Josh Hazlewood",
+     "value": "769",
+     "place": 9
+    },
+    {
+     "name": "Pat Cummins",
+     "value": "765",
+     "place": 10
+    }
+   ],
+   "url": "https://www.icc-cricket.com/rankings",
+   "source": "ICC",
+   "as_of": "22 December 2026"
+  },
+  {
+   "id": "cricket-test-icc-ranking-all-rounders",
+   "sport": "Cricket",
+   "group": "Test",
+   "title": "ICC ranking: all-rounders",
+   "rows": [
+    {
+     "name": "Marco Jansen",
+     "value": "421",
+     "place": 1
+    },
+    {
+     "name": "Ravindra Jadeja",
+     "value": "406",
+     "place": 2
+    },
+    {
+     "name": "Wiaan Mulder",
+     "value": "351",
+     "place": 3
+    },
+    {
+     "name": "Mehidy Hasan Miraz",
+     "value": "271",
+     "place": 4
+    },
+    {
+     "name": "Ollie Robinson",
+     "value": "248",
+     "place": 5
+    },
+    {
+     "name": "Simon Harmer",
+     "value": "245",
+     "place": 6
+    },
+    {
+     "name": "Washington Sundar",
+     "value": "238",
+     "place": 7
+    },
+    {
+     "name": "Pat Cummins",
+     "value": "236",
+     "place": 8
+    },
+    {
+     "name": "Mitchell Starc",
+     "value": "234",
+     "place": 9
+    },
+    {
+     "name": "Gus Atkinson",
+     "value": "231",
+     "place": 10
+    }
+   ],
+   "url": "https://www.icc-cricket.com/rankings",
+   "source": "ICC",
+   "as_of": "22 December 2026"
+  },
+  {
+   "id": "cricket-odi-icc-ranking-batters",
+   "sport": "Cricket",
+   "group": "ODI",
+   "title": "ICC ranking: batters",
+   "rows": [
+    {
+     "name": "Shubman Gill",
+     "value": "818",
+     "place": 1
+    },
+    {
+     "name": "Virat Kohli",
+     "value": "781",
+     "place": 2
+    },
+    {
+     "name": "Daryl Mitchell",
+     "value": "778",
+     "place": 3
+    },
+    {
+     "name": "Rohit Sharma",
+     "value": "770",
+     "place": 4
+    },
+    {
+     "name": "Ben Duckett",
+     "value": "754",
+     "place": 5
+    },
+    {
+     "name": "Ibrahim Zadran",
+     "value": "752",
+     "place": 6
+    },
+    {
+     "name": "Shai Hope",
+     "value": "710",
+     "place": 7
+    },
+    {
+     "name": "Kusal Mendis",
+     "value": "679",
+     "place": 8
+    },
+    {
+     "name": "Babar Azam",
+     "value": "661",
+     "place": 9
+    },
+    {
+     "name": "Joe Root",
+     "value": "645",
+     "place": 10
+    }
+   ],
+   "url": "https://www.icc-cricket.com/rankings",
+   "source": "ICC",
+   "as_of": "22 December 2026"
+  },
+  {
+   "id": "cricket-odi-icc-ranking-bowlers",
+   "sport": "Cricket",
+   "group": "ODI",
+   "title": "ICC ranking: bowlers",
+   "rows": [
+    {
+     "name": "Rashid Khan",
+     "value": "760",
+     "place": 1
+    },
+    {
+     "name": "Keshav Maharaj",
+     "value": "651",
+     "place": 2
+    },
+    {
+     "name": "Abrar Ahmed",
+     "value": "642",
+     "place": 3
+    },
+    {
+     "name": "Shaheen Shah Afridi",
+     "value": "621",
+     "place": 4
+    },
+    {
+     "name": "Mitchell Santner",
+     "value": "610",
+     "place": 5
+    },
+    {
+     "name": "Azmatullah Omarzai",
+     "value": "610",
+     "place": 5
+    },
+    {
+     "name": "Bernard Scholtz",
+     "value": "606",
+     "place": 7
+    },
+    {
+     "name": "Matt Henry",
+     "value": "591",
+     "place": 8
+    },
+    {
+     "name": "Jofra Archer",
+     "value": "591",
+     "place": 8
+    },
+    {
+     "name": "Jayden Seales",
+     "value": "591",
+     "place": 8
+    }
+   ],
+   "url": "https://www.icc-cricket.com/rankings",
+   "source": "ICC",
+   "as_of": "22 December 2026"
+  },
+  {
+   "id": "cricket-odi-icc-ranking-all-rounders",
+   "sport": "Cricket",
+   "group": "ODI",
+   "title": "ICC ranking: all-rounders",
+   "rows": [
+    {
+     "name": "Azmatullah Omarzai",
+     "value": "359",
+     "place": 1
+    },
+    {
+     "name": "Sikandar Raza",
+     "value": "288",
+     "place": 2
+    },
+    {
+     "name": "Mohammad Nabi",
+     "value": "251",
+     "place": 3
+    },
+    {
+     "name": "Rashid Khan",
+     "value": "245",
+     "place": 4
+    },
+    {
+     "name": "Mehidy Hasan Miraz",
+     "value": "244",
+     "place": 5
+    },
+    {
+     "name": "Mitchell Santner",
+     "value": "241",
+     "place": 6
+    },
+    {
+     "name": "Brandon McMullen",
+     "value": "238",
+     "place": 7
+    },
+    {
+     "name": "Michael Bracewell",
+     "value": "233",
+     "place": 8
+    },
+    {
+     "name": "Axar Patel",
+     "value": "218",
+     "place": 9
+    },
+    {
+     "name": "Curtis Campher",
+     "value": "195",
+     "place": 10
+    },
+    {
+     "name": "Gudakesh Motie",
+     "value": "195",
+     "place": 10
+    }
+   ],
+   "url": "https://www.icc-cricket.com/rankings",
+   "source": "ICC",
+   "as_of": "22 December 2026"
+  },
+  {
+   "id": "cricket-t20i-icc-ranking-batters",
+   "sport": "Cricket",
+   "group": "T20I",
+   "title": "ICC ranking: batters",
+   "rows": [
+    {
+     "name": "Abhishek Sharma",
+     "value": "893",
+     "place": 1
+    },
+    {
+     "name": "Sahibzada Farhan",
+     "value": "883",
+     "place": 2
+    },
+    {
+     "name": "Ishan Kishan",
+     "value": "869",
+     "place": 3
+    },
+    {
+     "name": "Dewald Brevis",
+     "value": "826",
+     "place": 4
+    },
+    {
+     "name": "Mitchell Marsh",
+     "value": "804",
+     "place": 5
+    },
+    {
+     "name": "Harry Brook",
+     "value": "783",
+     "place": 6
+    },
+    {
+     "name": "Shai Hope",
+     "value": "759",
+     "place": 7
+    },
+    {
+     "name": "Jos Buttler",
+     "value": "750",
+     "place": 8
+    },
+    {
+     "name": "Shreyas Iyer",
+     "value": "749",
+     "place": 9
+    },
+    {
+     "name": "Phil Salt",
+     "value": "741",
+     "place": 10
+    }
+   ],
+   "url": "https://www.icc-cricket.com/rankings",
+   "source": "ICC",
+   "as_of": "22 December 2026"
+  },
+  {
+   "id": "cricket-t20i-icc-ranking-bowlers",
+   "sport": "Cricket",
+   "group": "T20I",
+   "title": "ICC ranking: bowlers",
+   "rows": [
+    {
+     "name": "Rashid Khan",
+     "value": "731",
+     "place": 1
+    },
+    {
+     "name": "Adil Rashid",
+     "value": "721",
+     "place": 2
+    },
+    {
+     "name": "Abrar Ahmed",
+     "value": "695",
+     "place": 3
+    },
+    {
+     "name": "Adam Zampa",
+     "value": "687",
+     "place": 4
+    },
+    {
+     "name": "Nasum Ahmed",
+     "value": "683",
+     "place": 5
+    },
+    {
+     "name": "Mitchell Santner",
+     "value": "676",
+     "place": 6
+    },
+    {
+     "name": "Jamie Overton",
+     "value": "671",
+     "place": 7
+    },
+    {
+     "name": "Liam Dawson",
+     "value": "664",
+     "place": 8
+    },
+    {
+     "name": "Axar Patel",
+     "value": "652",
+     "place": 9
+    },
+    {
+     "name": "Nathan Ellis",
+     "value": "642",
+     "place": 10
+    }
+   ],
+   "url": "https://www.icc-cricket.com/rankings",
+   "source": "ICC",
+   "as_of": "22 December 2026"
+  },
+  {
+   "id": "cricket-t20i-icc-ranking-all-rounders",
+   "sport": "Cricket",
+   "group": "T20I",
+   "title": "ICC ranking: all-rounders",
+   "rows": [
+    {
+     "name": "Sikandar Raza",
+     "value": "331",
+     "place": 1
+    },
+    {
+     "name": "Saim Ayub",
+     "value": "290",
+     "place": 2
+    },
+    {
+     "name": "Azmatullah Omarzai",
+     "value": "279",
+     "place": 3
+    },
+    {
+     "name": "Roston Chase",
+     "value": "258",
+     "place": 4
+    },
+    {
+     "name": "Dipendra Singh Airee",
+     "value": "255",
+     "place": 5
+    },
+    {
+     "name": "Sam Curran",
+     "value": "249",
+     "place": 6
+    },
+    {
+     "name": "Will Jacks",
+     "value": "239",
+     "place": 7
+    },
+    {
+     "name": "Gerhard Erasmus",
+     "value": "213",
+     "place": 8
+    },
+    {
+     "name": "Rashid Khan",
+     "value": "201",
+     "place": 9
+    },
+    {
+     "name": "Mitchell Santner",
+     "value": "200",
+     "place": 10
+    }
+   ],
+   "url": "https://www.icc-cricket.com/rankings",
+   "source": "ICC",
+   "as_of": "22 December 2026"
+  },
+  {
+   "id": "cricket-women-s-odi-icc-ranking-batters",
+   "sport": "Cricket",
+   "group": "Women’s ODI",
+   "title": "ICC ranking: batters",
+   "rows": [
+    {
+     "name": "Smriti Mandhana",
+     "value": "761",
+     "place": 1
+    },
+    {
+     "name": "Laura Wolvaardt",
+     "value": "747",
+     "place": 2
+    },
+    {
+     "name": "Phoebe Litchfield",
+     "value": "742",
+     "place": 3
+    },
+    {
+     "name": "Hayley Matthews",
+     "value": "710",
+     "place": 4
+    },
+    {
+     "name": "Maddy Green",
+     "value": "709",
+     "place": 5
+    },
+    {
+     "name": "Harmanpreet Kaur",
+     "value": "704",
+     "place": 6
+    },
+    {
+     "name": "Beth Mooney",
+     "value": "699",
+     "place": 7
+    },
+    {
+     "name": "Ellyse Perry",
+     "value": "689",
+     "place": 8
+    },
+    {
+     "name": "Nat Sciver-Brunt",
+     "value": "672",
+     "place": 9
+    },
+    {
+     "name": "Ashleigh Gardner",
+     "value": "666",
+     "place": 10
+    }
+   ],
+   "url": "https://www.icc-cricket.com/rankings",
+   "source": "ICC",
+   "as_of": "21 December 2026"
+  },
+  {
+   "id": "cricket-women-s-odi-icc-ranking-bowlers",
+   "sport": "Cricket",
+   "group": "Women’s ODI",
+   "title": "ICC ranking: bowlers",
+   "rows": [
+    {
+     "name": "Alana King",
+     "value": "716",
+     "place": 1
+    },
+    {
+     "name": "Sophie Ecclestone",
+     "value": "696",
+     "place": 2
+    },
+    {
+     "name": "Ashleigh Gardner",
+     "value": "686",
+     "place": 3
+    },
+    {
+     "name": "Marizanne Kapp",
+     "value": "656",
+     "place": 4
+    },
+    {
+     "name": "Annabel Sutherland",
+     "value": "647",
+     "place": 5
+    },
+    {
+     "name": "Hayley Matthews",
+     "value": "646",
+     "place": 6
+    },
+    {
+     "name": "Megan Schutt",
+     "value": "641",
+     "place": 7
+    },
+    {
+     "name": "Nashra Sandhu",
+     "value": "623",
+     "place": 8
+    },
+    {
+     "name": "Deepti Sharma",
+     "value": "610",
+     "place": 9
+    },
+    {
+     "name": "Charlie Dean",
+     "value": "599",
+     "place": 10
+    }
+   ],
+   "url": "https://www.icc-cricket.com/rankings",
+   "source": "ICC",
+   "as_of": "21 December 2026"
+  },
+  {
+   "id": "cricket-women-s-odi-icc-ranking-all-rounders",
+   "sport": "Cricket",
+   "group": "Women’s ODI",
+   "title": "ICC ranking: all-rounders",
+   "rows": [
+    {
+     "name": "Hayley Matthews",
+     "value": "458",
+     "place": 1
+    },
+    {
+     "name": "Ashleigh Gardner",
+     "value": "456",
+     "place": 2
+    },
+    {
+     "name": "Annabel Sutherland",
+     "value": "403",
+     "place": 3
+    },
+    {
+     "name": "Amelia Kerr",
+     "value": "377",
+     "place": 4
+    },
+    {
+     "name": "Marizanne Kapp",
+     "value": "360",
+     "place": 5
+    },
+    {
+     "name": "Deepti Sharma",
+     "value": "356",
+     "place": 6
+    },
+    {
+     "name": "Chamari Athapaththu",
+     "value": "278",
+     "place": 7
+    },
+    {
+     "name": "Alana King",
+     "value": "267",
+     "place": 8
+    },
+    {
+     "name": "Nat Sciver-Brunt",
+     "value": "248",
+     "place": 9
+    },
+    {
+     "name": "Charlie Dean",
+     "value": "248",
+     "place": 9
+    }
+   ],
+   "url": "https://www.icc-cricket.com/rankings",
+   "source": "ICC",
+   "as_of": "21 December 2026"
+  },
+  {
+   "id": "cricket-women-s-t20i-icc-ranking-batters",
+   "sport": "Cricket",
+   "group": "Women’s T20I",
+   "title": "ICC ranking: batters",
+   "rows": [
+    {
+     "name": "Beth Mooney",
+     "value": "787",
+     "place": 1
+    },
+    {
+     "name": "Laura Wolvaardt",
+     "value": "766",
+     "place": 2
+    },
+    {
+     "name": "Shafali Verma",
+     "value": "759",
+     "place": 3
+    },
+    {
+     "name": "Smriti Mandhana",
+     "value": "753",
+     "place": 4
+    },
+    {
+     "name": "Georgia Voll",
+     "value": "746",
+     "place": 5
+    },
+    {
+     "name": "Hayley Matthews",
+     "value": "732",
+     "place": 6
+    },
+    {
+     "name": "Amelia Kerr",
+     "value": "685",
+     "place": 7
+    },
+    {
+     "name": "Chamari Athapaththu",
+     "value": "678",
+     "place": 8
+    },
+    {
+     "name": "Tahlia McGrath",
+     "value": "665",
+     "place": 9
+    },
+    {
+     "name": "Harmanpreet Kaur",
+     "value": "660",
+     "place": 10
+    }
+   ],
+   "url": "https://www.icc-cricket.com/rankings",
+   "source": "ICC",
+   "as_of": "21 December 2026"
+  },
+  {
+   "id": "cricket-women-s-t20i-icc-ranking-bowlers",
+   "sport": "Cricket",
+   "group": "Women’s T20I",
+   "title": "ICC ranking: bowlers",
+   "rows": [
+    {
+     "name": "Shree Charani",
+     "value": "803",
+     "place": 1
+    },
+    {
+     "name": "Deepti Sharma",
+     "value": "748",
+     "place": 2
+    },
+    {
+     "name": "Sophie Ecclestone",
+     "value": "723",
+     "place": 3
+    },
+    {
+     "name": "Charlie Dean",
+     "value": "722",
+     "place": 4
+    },
+    {
+     "name": "Bree Illing",
+     "value": "714",
+     "place": 5
+    },
+    {
+     "name": "Lauren Bell",
+     "value": "712",
+     "place": 6
+    },
+    {
+     "name": "Linsey Smith",
+     "value": "704",
+     "place": 7
+    },
+    {
+     "name": "Jess Kerr",
+     "value": "694",
+     "place": 8
+    },
+    {
+     "name": "Kavisha Dilhari",
+     "value": "686",
+     "place": 9
+    },
+    {
+     "name": "Georgia Wareham",
+     "value": "683",
+     "place": 10
+    },
+    {
+     "name": "Nonkululeko Mlaba",
+     "value": "683",
+     "place": 10
+    }
+   ],
+   "url": "https://www.icc-cricket.com/rankings",
+   "source": "ICC",
+   "as_of": "21 December 2026"
+  },
+  {
+   "id": "cricket-women-s-t20i-icc-ranking-all-rounders",
+   "sport": "Cricket",
+   "group": "Women’s T20I",
+   "title": "ICC ranking: all-rounders",
+   "rows": [
+    {
+     "name": "Amelia Kerr",
+     "value": "461",
+     "place": 1
+    },
+    {
+     "name": "Hayley Matthews",
+     "value": "453",
+     "place": 2
+    },
+    {
+     "name": "Kathryn Bryce",
+     "value": "390",
+     "place": 3
+    },
+    {
+     "name": "Deepti Sharma",
+     "value": "382",
+     "place": 4
+    },
+    {
+     "name": "Ashleigh Gardner",
+     "value": "364",
+     "place": 5
+    },
+    {
+     "name": "Chamari Athapaththu",
+     "value": "351",
+     "place": 6
+    },
+    {
+     "name": "Orla Prendergast",
+     "value": "320",
+     "place": 7
+    },
+    {
+     "name": "Fatima Sana",
+     "value": "281",
+     "place": 8
+    },
+    {
+     "name": "Sophie Ecclestone",
+     "value": "272",
+     "place": 9
+    },
+    {
+     "name": "Marizanne Kapp",
+     "value": "260",
+     "place": 10
+    }
+   ],
+   "url": "https://www.icc-cricket.com/rankings",
+   "source": "ICC",
+   "as_of": "21 December 2026"
+  },
+  {
    "id": "cricket-test-most-runs",
    "sport": "Cricket",
    "group": "Test",

@@ -15,6 +15,7 @@ interface Ranking extends Summary {
   source: string
   method: string
   url?: string
+  as_of?: string
   rows: { name: string; value: number | string; year?: string; detail?: string; place?: number }[]
 }
 
@@ -99,7 +100,17 @@ function Table({ id, onCountry }: { id: string; onCountry: (name: string) => voi
           {all ? 'Show top 10' : `Show all ${ranking.rows.length}`}
         </button>
       )}
-      {ranking.source && (
+      {ranking.source === 'ICC' && (
+        <p className="profile-source">
+          Official ICC ranking{ranking.as_of && `, as of ${ranking.as_of}`}, as listed on Wikipedia.
+          The number is the rating.{' '}
+          <a href={ranking.url} target="_blank" rel="noreferrer">
+            See ICC’s site
+          </a>
+          .
+        </p>
+      )}
+      {ranking.source && ranking.source !== 'ICC' && (
         <p className="profile-source">
           Data:{' '}
           {ranking.url ? (
