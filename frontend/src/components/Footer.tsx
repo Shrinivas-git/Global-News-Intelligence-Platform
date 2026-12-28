@@ -5,6 +5,9 @@ function Footer({ sources, onReplay }: { sources: string[]; onReplay: () => void
         <img src="/favicon.svg" alt="" width="36" height="36" />
         <h3>Orbivect</h3>
         <p>Live headlines from around the world, on one map.</p>
+        <p>
+          <a href="#advertise">Ads and promotions: contact us</a>
+        </p>
         <button type="button" onClick={onReplay}>
           Replay opening animation
         </button>
@@ -24,7 +27,7 @@ function Footer({ sources, onReplay }: { sources: string[]; onReplay: () => void
         <p>
           Headlines and articles belong to their publishers. We link to the
           original. Countries and categories are picked automatically and can be
-          wrong. Map data: Natural Earth. Disaster data: USGS and NASA EONET.
+          wrong. Public headlines are sent to Groq for AI sorting and summaries. Map data: Natural Earth. Disaster data: USGS and NASA EONET.
         </p>
       </div>
       <div>

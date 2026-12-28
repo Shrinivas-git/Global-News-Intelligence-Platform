@@ -18,12 +18,16 @@ def app_url() -> str:
     return (os.environ.get("APP_URL") or "http://localhost:5173").rstrip("/")
 
 
-def send(to: str, subject: str, body: str, html: str = "") -> None:
+def send(
+    to: str, subject: str, body: str, html: str = "", reply_to: str = ""
+) -> None:
     message = EmailMessage()
     address = os.environ.get("SMTP_FROM") or os.environ["SMTP_USER"]
     message["From"] = formataddr(("Orbivect", address))
     message["To"] = to
     message["Subject"] = subject
+    if reply_to:
+        message["Reply-To"] = reply_to
     message.set_content(body)
     if html:
         message.add_alternative(html, subtype="html")

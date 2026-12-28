@@ -1,5 +1,6 @@
 import asyncio
 import logging
+import os
 import re
 import threading
 import time
@@ -12,13 +13,14 @@ from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel, Field
 
-from . import mailer, places, store, subscribers
+from . import ai, mailer, places, store, subscribers
 from .categories import CATEGORIES
 from .dedupe import group
 from .disasters import get_disasters
 from .india import STATES, get_india_articles, states_in
 from .news import get_articles
 from .search import (
+    COUNTRY_NAMES,
     category_of,
     countries_of,
     filter_articles,
@@ -65,9 +67,33 @@ async def _warm_loop() -> None:
         await asyncio.sleep(60)
 
 
+def _sort_with_ai() -> None:
+    world = _articles()
+    indian = get_india_articles() or []
+    # One group per turn: Indian stories first get a turn when world is done.
+    if not ai.sort_topics(world):
+        ai.sort_topics(indian)
+    else:
+        ai.apply_saved(indian)
+
+
+async def _ai_loop() -> None:
+    while True:
+        if ai.is_configured():
+            try:
+                await asyncio.to_thread(_sort_with_ai)
+            except Exception as error:  # keyword topics stay in place
+                logger.warning("AI sorting failed: %s", type(error).__name__)
+        await asyncio.sleep(60)
+
+
 @asynccontextmanager
 async def lifespan(_: FastAPI):
-    tasks = [asyncio.create_task(_digest_loop()), asyncio.create_task(_warm_loop())]
+    tasks = [
+        asyncio.create_task(_digest_loop()),
+        asyncio.create_task(_warm_loop()),
+        asyncio.create_task(_ai_loop()),
+    ]
     yield
     for task in tasks:
         task.cancel()
@@ -260,6 +286,46 @@ def subscribe(body: Subscription, request: Request) -> dict:
     return {"message": "Check your inbox and click the link to confirm."}
 
 
+class Enquiry(BaseModel):
+    name: str = Field(min_length=1, max_length=60)
+    email: str = Field(max_length=254)
+    company: str = Field("", max_length=80)
+    message: str = Field(min_length=10, max_length=1500)
+    website: str = Field("", max_length=200)  # a trap for spam programs
+
+
+@app.post("/api/contact")
+def contact(body: Enquiry, request: Request) -> dict:
+    """Email an advertising enquiry to the site owner."""
+    thanks = {"message": "Thank you. We will reply by email."}
+    if body.website:
+        return thanks  # spam: pretend it worked
+    email = body.email.strip().lower()
+    if not re.fullmatch(r"[^@\s,;<>]+@[^@\s,;<>]+\.[a-z]{2,}", email):
+        raise HTTPException(422, "Enter a valid email address")
+    if not mailer.is_configured():
+        raise HTTPException(503, "Email is not set up on this server yet")
+
+    key = "contact:" + (request.client.host if request.client else "")
+    recent = [t for t in _requests[key] if time.time() - t < 3600]
+    if len(recent) >= 3:
+        raise HTTPException(429, "Too many messages. Try again later")
+    _requests[key] = [*recent, time.time()]
+
+    try:
+        mailer.send(
+            os.environ.get("CONTACT_EMAIL") or os.environ["SMTP_USER"],
+            "Orbivect advertising enquiry",
+            f"Name: {body.name}\nCompany: {body.company or '-'}\nEmail: {email}\n\n"
+            f"{body.message}",
+            reply_to=email,
+        )
+    except Exception as error:
+        logger.exception("Could not send the enquiry")
+        raise HTTPException(502, "Could not send your message") from error
+    return thanks
+
+
 def _page(message: str, action: str = "", token: str = "") -> HTMLResponse:
     # A button, so that email scanners opening the link change nothing.
     form = (
@@ -298,15 +364,40 @@ def unsubscribe(token: str = Query(max_length=100)) -> HTMLResponse:
 
 
 @app.get("/api/brief")
-def brief(country: str = Query(max_length=60)) -> dict:
-    """An automatic summary made by counting, not written by AI."""
-    stories = group(filter_articles(_articles(), country, hours=24))
+def brief(
+    country: str = Query("", max_length=60), state: str = Query("", max_length=60)
+) -> dict:
+    """Counted facts about a place, plus an AI summary when one is available."""
+    # Only known places, so that visitors cannot put their own words in a prompt.
+    if state in STATES:
+        everything, place = [a for a in _india() if state in a["states"]], state
+    elif country in COUNTRY_NAMES:
+        everything, place = filter_articles(_articles(), country), country
+    else:
+        raise HTTPException(422, "Unknown place")
+    stories = group(filter_articles(everything, hours=24))
     topics = Counter(category_of(a) for a in stories if category_of(a) != "General")
     widest = sorted(stories, key=lambda a: len(a["also"]), reverse=True)[:3]
+    # India has its own feeds, which say far more about it than the world ones.
+    to_summarise = stories
+    if country == "India" and not state:
+        try:
+            to_summarise = group(filter_articles(_india(), hours=24))
+        except HTTPException:
+            pass
     return {
         "total": len(stories),
         "topics": [name for name, _ in topics.most_common(2)],
         "top": [{"title": a["title"], "url": a["url"]} for a in widest],
+        # The most widely reported stories first, then the newest.
+        "ai": ai.summarise(
+            place,
+            sorted(
+                sort_articles(to_summarise, "newest"),
+                key=lambda a: len(a["also"]),
+                reverse=True,
+            ),
+        ),
     }
 
 
