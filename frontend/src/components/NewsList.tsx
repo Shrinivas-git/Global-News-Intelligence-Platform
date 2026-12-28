@@ -1,4 +1,5 @@
 import { categoryColors } from '../categories'
+import Share from './Share'
 import type { Article } from '../types'
 
 function ago(published: string) {
@@ -19,7 +20,6 @@ function NewsList({ articles, saved, onToggleSave }: NewsListProps) {
     <ul className="news-list">
       {articles.map((article, index) => {
         const isSaved = saved.some((item) => item.url === article.url)
-        const share = `https://wa.me/?text=${encodeURIComponent(`${article.title} ${article.url}`)}`
         return (
           <li key={article.url} style={{ animationDelay: `${Math.min(index, 12) * 45}ms` }}>
             <em style={{ color: categoryColors[article.category] }}>{article.category}</em>
@@ -45,9 +45,7 @@ function NewsList({ articles, saved, onToggleSave }: NewsListProps) {
               <button type="button" aria-pressed={isSaved} onClick={() => onToggleSave(article)}>
                 {isSaved ? '★ Saved' : '☆ Save'}
               </button>
-              <a href={share} target="_blank" rel="noreferrer">
-                Share on WhatsApp
-              </a>
+              <Share link={article.url} title={article.title} />
             </div>
           </li>
         )

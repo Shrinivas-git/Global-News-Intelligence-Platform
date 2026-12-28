@@ -36,8 +36,8 @@ function links(url: string, title: string) {
   ] as const
 }
 
-// Shares the address of the page as it is now.
-function Share() {
+// Shares a story if given one, or else the address of the page as it is now.
+function Share({ link, title }: { link?: string; title?: string }) {
   const [open, setOpen] = useState(false)
   const [copied, setCopied] = useState(false)
   const box = useRef<HTMLDivElement>(null)
@@ -63,7 +63,8 @@ function Share() {
     return () => clearTimeout(timer)
   }, [copied])
 
-  const url = window.location.href
+  const url = link ?? window.location.href
+  const heading = title ?? document.title
   const copy = () =>
     navigator.clipboard
       .writeText(url)
@@ -71,14 +72,14 @@ function Share() {
       .catch(() => window.prompt('Copy this link', url))
 
   return (
-    <div className="share" ref={box}>
+    <div className={link ? 'share share-story' : 'share'} ref={box}>
       <button type="button" className="share-main" aria-expanded={open} onClick={() => setOpen(!open)}>
         <Icon name={open ? 'close' : 'share'} />
         Share
       </button>
       {open && (
-        <div className="share-menu" role="group" aria-label="Share this page">
-          {links(url, document.title).map(([name, href]) => (
+        <div className="share-menu" role="group" aria-label={link ? 'Share this story' : 'Share this page'}>
+          {links(url, heading).map(([name, href]) => (
             <a key={name} href={href} target="_blank" rel="noreferrer" aria-label={name} data-tip={name}>
               <Icon name={name} />
             </a>
@@ -98,7 +99,7 @@ function Share() {
               aria-label="More apps"
               data-tip="More apps"
               // Closing the menu of the phone is not an error.
-              onClick={() => navigator.share({ title: document.title, url }).catch(() => {})}
+              onClick={() => navigator.share({ title: heading, url }).catch(() => {})}
             >
               <Icon name="More apps" />
             </button>

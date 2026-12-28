@@ -19,6 +19,7 @@ from .dedupe import group
 from .disasters import get_disasters
 from .india import STATES, get_india_articles, states_in
 from .news import get_articles
+from .publishers import not_in_future, publisher
 from .search import (
     COUNTRY_NAMES,
     category_of,
@@ -135,7 +136,10 @@ def _articles() -> list[dict]:
                 logger.exception("Could not use the news database")
                 merged = live
             # Work these out once. Grouping copies articles, so later would be lost.
+            now = datetime.now(timezone.utc).isoformat()
             for article in merged:
+                article["published"] = not_in_future(article["published"], now)
+                article["source"] = publisher(article["url"], article["source"])
                 category_of(article)
                 countries_of(article)
             _history = (live, sort_articles(merged, "newest"))
@@ -508,12 +512,12 @@ def stats() -> dict:
     """Numbers for the charts, over the stored week."""
     stories = group(_articles())
     today = datetime.now(timezone.utc).date()
-    days = [(today - timedelta(days=n)).isoformat() for n in range(6, -1, -1)]
+    dates = [today - timedelta(days=n) for n in range(6, -1, -1)]
     per_day = Counter((a["published"] or "")[:10] for a in stories)
     countries = Counter(n for a in stories for n in countries_of(a))
     topics = Counter(category_of(a) for a in stories)
     return {
-        "days": [{"name": d[5:], "count": per_day[d]} for d in days],
+        "days": [{"name": f"{d.day} {d:%b}", "count": per_day[d.isoformat()]} for d in dates],
         "countries": [{"name": n, "count": c} for n, c in countries.most_common(8)],
         "categories": [{"name": n, "count": c} for n, c in topics.most_common()],
     }

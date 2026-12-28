@@ -19,7 +19,7 @@ function Bars({ title, bars, onPick }: { title: string; bars: Bar[]; onPick?: (n
       <h3>{title}</h3>
       {bars.map((bar) => (
         <button key={bar.name} type="button" disabled={!onPick} onClick={() => onPick?.(bar.name)}>
-          <span>{bar.name}</span>
+          <span>{bar.name === 'United States of America' ? 'United States' : bar.name}</span>
           <i>
             <b
               style={{

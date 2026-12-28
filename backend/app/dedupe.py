@@ -8,6 +8,8 @@ STOPWORDS = frozenset(
     "that the to was were will with after over new more".split()
 )
 SIMILAR = 0.5
+# One publisher often reports the same event twice, with other headlines.
+SIMILAR_SAME_PUBLISHER = 0.4
 
 
 def _words(title: str) -> frozenset[str]:
@@ -28,7 +30,12 @@ def group(articles: list[dict]) -> list[dict]:
                 i
                 for i, common in shared.most_common()
                 if common >= 3
-                and common / len(words | words_of[i]) >= SIMILAR
+                and common / len(words | words_of[i])
+                >= (
+                    SIMILAR_SAME_PUBLISHER
+                    if common >= 4 and stories[i]["source"] == article["source"]
+                    else SIMILAR
+                )
             ),
             None,
         )

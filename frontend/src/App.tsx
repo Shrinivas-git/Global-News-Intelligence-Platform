@@ -265,7 +265,7 @@ function App() {
               className="status-chip"
               onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
             >
-              {theme === 'dark' ? '☀ Light' : '🌙 Dark'}
+              {theme === 'dark' ? '☀ Light' : '☾ Dark'}
             </button>
             <button type="button" className="status-chip" onClick={() => openEmail()}>
               Get email updates
@@ -290,7 +290,7 @@ function App() {
                   href="/rankings"
                   onClick={(event) => follow(event, '/rankings')}
                 >
-                  🏆 Rankings
+                  ♛ Rankings
                 </a>
                 <div className="status-chip">
                   <span className="status-dot" />
@@ -329,7 +329,7 @@ function App() {
 
             <div className="view-switch" role="group" aria-label="Choose a map">
               <button type="button" aria-pressed={!india} onClick={() => switchView('world')}>
-                🌍 World
+                World
               </button>
               <button type="button" aria-pressed={india} onClick={() => switchView('india')}>
                 India by state

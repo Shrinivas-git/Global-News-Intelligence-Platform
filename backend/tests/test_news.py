@@ -1,3 +1,4 @@
+import time
 from fastapi.testclient import TestClient
 
 from app import main
@@ -64,3 +65,20 @@ def test_api_replies_are_normalised():
 def test_service_without_key_is_skipped(monkeypatch):
     monkeypatch.delenv("GNEWS_API_KEY", raising=False)
     assert fetch_service("GNews") == []
+
+
+def test_an_old_copy_is_given_at_once_while_new_news_is_fetched(monkeypatch):
+    import threading
+
+    from app import news
+
+    fetched = threading.Event()
+
+    def slow_fetch():
+        fetched.set()
+        return []
+
+    monkeypatch.setattr(news, "_cache", (time.monotonic() - news.CACHE_SECONDS - 1, ["old"]))
+    monkeypatch.setattr(news, "_get_articles", slow_fetch)
+    assert news.get_articles() == ["old"]
+    assert fetched.wait(2)

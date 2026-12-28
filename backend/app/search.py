@@ -1,5 +1,6 @@
 """Filter and sort articles. Used by the API and by the email digest."""
 
+from functools import lru_cache
 import json
 import re
 from datetime import datetime, timedelta, timezone
@@ -20,11 +21,18 @@ def category_of(article: dict) -> str:
     return article["category"]
 
 
+# The feeds are read again every few minutes and mostly hold the same stories,
+# so what a text mentions is kept rather than searched for again.
+@lru_cache(maxsize=20_000)
+def _countries_in(text: str) -> tuple[str, ...]:
+    return tuple(name for name in COUNTRY_NAMES if mentions(text, name))
+
+
 def countries_of(article: dict) -> list[str]:
     # Worked out once per article, then remembered.
     if "countries" not in article:
         text = f"{article['title']} {article['summary']}"
-        article["countries"] = [n for n in COUNTRY_NAMES if mentions(text, n)]
+        article["countries"] = list(_countries_in(text))
     return article["countries"]
 
 

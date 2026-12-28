@@ -68,9 +68,25 @@ _lock = threading.Lock()
 
 
 def get_articles() -> list[dict] | None:
-    # One request fetches the feeds; the others wait and use the result.
-    with _lock:
-        return _get_articles()
+    """Nobody waits for the feeds once there is a copy: an old copy is given
+    at once, and a new one is fetched in the background."""
+    cached = _cache
+    if cached is None:
+        with _lock:  # the first time, the others wait for the one that fetches
+            return _get_articles()
+    if time.monotonic() - cached[0] >= CACHE_SECONDS and _lock.acquire(blocking=False):
+        threading.Thread(target=_refresh, daemon=True).start()
+    return cached[1]
+
+
+def _refresh() -> None:
+    """Fetch again, then free the lock taken by get_articles."""
+    try:
+        _get_articles()
+    except Exception:  # keep the old copy and try next time
+        logger.exception("Could not refresh the feeds")
+    finally:
+        _lock.release()
 
 
 def _get_articles() -> list[dict] | None:
