@@ -1,0 +1,4722 @@
+{
+ "updated": "2026-12-28",
+ "countries": {
+  "Afghanistan": {
+   "description": "Afghanistan, officially the Islamic Emirate of Afghanistan, is a landlocked country located at the crossroads of Central and South Asia.",
+   "wiki": "https://en.wikipedia.org/wiki/Afghanistan",
+   "population": 41454761,
+   "population_year": "2023",
+   "area": 652230,
+   "capital": [
+    "Kabul"
+   ],
+   "languages": [
+    "Arabic",
+    "Balochi",
+    "Dari",
+    "Nuristani",
+    "Pamir",
+    "Pashayi"
+   ],
+   "currencies": [
+    "afghani"
+   ],
+   "state": "Hibatullah Akhundzada",
+   "state_title": "Supreme Leader",
+   "government": "Hasan Akhund",
+   "government_title": "Prime Minister"
+  },
+  "Aland": {
+   "description": "Åland ( AW-lənd, Swedish: [ˈǒːland] ; Finnish: Ahvenanmaa) is an autonomous and demilitarised region of Finland. Receiving its autonomy in 1920, it is the smallest region of Finland by both area (1,580 km2 or 610 sq mi) and population (30,654), constituting 0.51% of Finland's land area and 0.54% of its population.",
+   "wiki": "https://en.wikipedia.org/wiki/%C3%85land",
+   "population": 30836,
+   "population_year": "2025",
+   "area": 1583,
+   "capital": [
+    "Mariehamn"
+   ],
+   "languages": [
+    "Swedish"
+   ],
+   "currencies": [
+    "euro"
+   ]
+  },
+  "Albania": {
+   "description": "Albania, officially the Republic of Albania, is a country in Southeastern Europe. It is located in the Balkans, on the Adriatic and Ionian Seas within the Mediterranean Sea, and shares land borders with Montenegro to the northwest, Kosovo to the northeast, North Macedonia to the east and Greece to the south.",
+   "wiki": "https://en.wikipedia.org/wiki/Albania",
+   "population": 2811655,
+   "population_year": "2023",
+   "area": 28748,
+   "capital": [
+    "Tirana"
+   ],
+   "languages": [
+    "Albanian"
+   ],
+   "currencies": [
+    "Albanian lek"
+   ],
+   "state": "Bajram Begaj",
+   "state_title": "President",
+   "government": "Edi Rama",
+   "government_title": "Prime Minister"
+  },
+  "Algeria": {
+   "description": "Algeria, officially the People's Democratic Republic of Algeria, is a country in the Maghreb region of North Africa.",
+   "wiki": "https://en.wikipedia.org/wiki/Algeria",
+   "population": 45600000,
+   "population_year": "2026",
+   "area": 2381741,
+   "capital": [
+    "Algiers"
+   ],
+   "languages": [
+    "Arabic",
+    "Standard Algerian Berber"
+   ],
+   "currencies": [
+    "Algerian dinar"
+   ],
+   "state": "Abdelmadjid Tebboune",
+   "state_title": "President",
+   "government": "Sifi Ghrieb",
+   "government_title": "Prime Minister"
+  },
+  "American Samoa": {
+   "description": "American Samoa is a self-governing, unincorporated and unorganized territory of the United States located in the south Pacific Ocean, within the Polynesia subregion of Oceania.",
+   "wiki": "https://en.wikipedia.org/wiki/American_Samoa",
+   "population": 49710,
+   "population_year": "2020",
+   "area": 199,
+   "capital": [
+    "Pago Pago"
+   ],
+   "languages": [
+    "English",
+    "Samoan"
+   ],
+   "currencies": [
+    "United States dollar"
+   ]
+  },
+  "Andorra": {
+   "description": "Andorra, officially the Principality of Andorra, is a landlocked country on the Iberian Peninsula. It is located in the eastern Pyrenees in southwestern Europe and is bordered by France to the north and Spain to the south.",
+   "wiki": "https://en.wikipedia.org/wiki/Andorra",
+   "population": 89752,
+   "population_year": "2026",
+   "area": 468,
+   "capital": [
+    "Andorra la Vella"
+   ],
+   "languages": [
+    "Catalan"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Josep-Lluís Serrano Pentinat",
+   "state_title": "Episcopal Co-Prince",
+   "government": "Xavier Espot Zamora",
+   "government_title": "Prime Minister"
+  },
+  "Angola": {
+   "description": "Angola, officially the Republic of Angola, is a country on the western coast of Southern Africa. It is the second-largest Portuguese-speaking (Lusophone) country after Brazil in both total area and population and is the seventh-largest country in Africa.",
+   "wiki": "https://en.wikipedia.org/wiki/Angola",
+   "population": 36749906,
+   "population_year": "2023",
+   "area": 1246700,
+   "capital": [
+    "Luanda"
+   ],
+   "languages": [
+    "Portuguese"
+   ],
+   "currencies": [
+    "kwanza"
+   ],
+   "state": "João Lourenço",
+   "state_title": "President",
+   "government": "João Lourenço",
+   "government_title": "President"
+  },
+  "Anguilla": {
+   "description": "Anguilla is a British Overseas Territory of the Caribbean region in the North Atlantic Ocean. It is one of the most northerly of the Leeward Islands in the Lesser Antilles, lying east of Puerto Rico and the Virgin Islands and directly north of Saint Martin.",
+   "wiki": "https://en.wikipedia.org/wiki/Anguilla",
+   "population": 16293,
+   "population_year": "2025",
+   "area": 98,
+   "capital": [
+    "The Valley"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Eastern Caribbean dollar"
+   ]
+  },
+  "Antigua and Barbuda": {
+   "description": "Antigua and Barbuda is an archipelagic country in the Caribbean composed of Antigua, Barbuda, and dozens of other small islands. Antigua and Barbuda has a total area of 440 km2 (170 sq mi). The country is mostly flat, with the highest points on Antigua being in the Shekerley Mountains and on Barbuda the Highlands.",
+   "wiki": "https://en.wikipedia.org/wiki/Antigua_and_Barbuda",
+   "population": 101489,
+   "population_year": "2023",
+   "area": 440,
+   "capital": [
+    "St. John's"
+   ],
+   "languages": [
+    "English",
+    "Spanish"
+   ],
+   "currencies": [
+    "Eastern Caribbean dollar"
+   ],
+   "state": "Charles III",
+   "state_title": "King",
+   "government": "Gaston Browne",
+   "government_title": "Prime Minister"
+  },
+  "Argentina": {
+   "description": "Argentina, officially the Argentine Republic, is a country in the far south of South America. It covers an area of 2,780,085 km2 (1,073,397 mi2), making it the second-largest country in South America, after Brazil, the fourth-largest country in the Americas, and the eighth-largest country in the world.",
+   "wiki": "https://en.wikipedia.org/wiki/Argentina",
+   "population": 47327407,
+   "population_year": "2022",
+   "area": 2780085,
+   "capital": [
+    "Buenos Aires"
+   ],
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "Argentine convertible peso"
+   ],
+   "state": "Javier Milei",
+   "state_title": "President",
+   "government": "Javier Milei",
+   "government_title": "President"
+  },
+  "Armenia": {
+   "description": "Armenia, officially the Republic of Armenia, is a landlocked country in the Armenian highlands of West Asia. It is a part of the Caucasus region and is bordered by Turkey to the west, Georgia to the north, Azerbaijan to the east, and Iran and the Azerbaijani exclave of Nakhchivan to the south.",
+   "wiki": "https://en.wikipedia.org/wiki/Armenia",
+   "population": 2930450,
+   "population_year": "2017",
+   "area": 29743,
+   "capital": [
+    "Yerevan"
+   ],
+   "languages": [
+    "Armenian"
+   ],
+   "currencies": [
+    "Armenian dram"
+   ],
+   "state": "Vahagn Khachaturyan",
+   "state_title": "President",
+   "government": "Nikol Pashinyan",
+   "government_title": "Prime Minister"
+  },
+  "Aruba": {
+   "description": "Aruba, officially the Country of Aruba, is an island constituent within the Kingdom of the Netherlands, in the southern Caribbean Sea 29 kilometres (18 mi) north of the Venezuelan peninsula of Paraguaná and 80 kilometres (50 mi) north-west of Curaçao.",
+   "wiki": "https://en.wikipedia.org/wiki/Aruba",
+   "population": 106739,
+   "population_year": "2022",
+   "area": 193,
+   "capital": [
+    "Oranjestad"
+   ],
+   "languages": [
+    "Dutch",
+    "Papiamento"
+   ],
+   "currencies": [
+    "Aruban florin"
+   ]
+  },
+  "Australia": {
+   "description": "Australia, officially the Commonwealth of Australia, is a country comprising the mainland of the Australian continent, the island of Tasmania and numerous smaller islands. It has a land area of 7,688,287 km2 (2,968,464 sq mi), making it the sixth-largest country in the world.",
+   "wiki": "https://en.wikipedia.org/wiki/Australia",
+   "population": 27614411,
+   "population_year": "2025",
+   "area": 7688287,
+   "capital": [
+    "Canberra"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Australian dollar"
+   ],
+   "state": "Charles III",
+   "state_title": "King",
+   "government": "Anthony Albanese",
+   "government_title": "Prime Minister"
+  },
+  "Austria": {
+   "description": "Austria, formally the Republic of Austria, is a landlocked country in Central Europe, lying in the Eastern Alps. It is a federation of nine states, of which the capital Vienna is the most populous city and state.",
+   "wiki": "https://en.wikipedia.org/wiki/Austria",
+   "population": 8979894,
+   "population_year": "2022",
+   "area": 83879,
+   "capital": [
+    "Vienna"
+   ],
+   "languages": [
+    "Austrian Sign Language",
+    "German"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Alexander Van der Bellen",
+   "state_title": "President",
+   "government": "Christian Stocker",
+   "government_title": "Chancellor"
+  },
+  "Azerbaijan": {
+   "description": "Azerbaijan, officially the Republic of Azerbaijan, is a landlocked country at the boundary of Western Asia and Eastern Europe.",
+   "wiki": "https://en.wikipedia.org/wiki/Azerbaijan",
+   "population": 10180770,
+   "population_year": "2023",
+   "area": 86600,
+   "capital": [
+    "Baku"
+   ],
+   "languages": [
+    "Azerbaijani",
+    "Azerbaijani Sign Language"
+   ],
+   "currencies": [
+    "Azerbaijani manat"
+   ],
+   "state": "Ilham Aliyev",
+   "state_title": "President",
+   "government": "Ali Asadov",
+   "government_title": "Prime Minister"
+  },
+  "Bahrain": {
+   "description": "Bahrain, officially the Kingdom of Bahrain, is an island country east of the Arabian Peninsula in West Asia.",
+   "wiki": "https://en.wikipedia.org/wiki/Bahrain",
+   "population": 2700000,
+   "population_year": "2026",
+   "area": 786,
+   "capital": [
+    "Manama"
+   ],
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "Bahraini dinar"
+   ],
+   "state": "Hamad bin Isa Al Khalifa",
+   "state_title": "King",
+   "government": "Salman bin Hamad Al Khalifa",
+   "government_title": "Prime Minister"
+  },
+  "Bangladesh": {
+   "description": "Bangladesh, officially the People's Republic of Bangladesh, is a country in South Asia. It is the eighth-most populous country in the world with a population of almost 180 million within an area of 148,461 square kilometres (57,321 sq mi), making it one of the most densely populated countries on Earth.",
+   "wiki": "https://en.wikipedia.org/wiki/Bangladesh",
+   "population": 175686899,
+   "population_year": "2025",
+   "area": 147570,
+   "capital": [
+    "Dhaka"
+   ],
+   "languages": [
+    "Bangla"
+   ],
+   "currencies": [
+    "Bangladeshi taka"
+   ],
+   "state": "Mirza Fakhrul Islam Alamgir",
+   "state_title": "President",
+   "government": "Tarique Rahman",
+   "government_title": "Prime Minister"
+  },
+  "Barbados": {
+   "description": "Barbados is an island country in the Atlantic Ocean. It is part of the Lesser Antilles of the West Indies and is the southernmost and easternmost island of the Caribbean region. It lies on the boundary of the South American and Caribbean tectonic plates. Its capital and largest city is Bridgetown.",
+   "wiki": "https://en.wikipedia.org/wiki/Barbados",
+   "population": 303431,
+   "population_year": "2023",
+   "area": 439,
+   "capital": [
+    "Bridgetown"
+   ],
+   "languages": [
+    "Bajan Creole",
+    "English"
+   ],
+   "currencies": [
+    "Barbadian dollar"
+   ],
+   "state": "Jeffrey Bostic",
+   "state_title": "President",
+   "government": "Mia Mottley",
+   "government_title": "Prime Minister"
+  },
+  "Belarus": {
+   "description": "Belarus, officially the Republic of Belarus, is a landlocked country in Eastern Europe. It is bordered by Russia to the east and northeast, Ukraine to the south, Poland to the west, and Lithuania and Latvia to the northwest.",
+   "wiki": "https://en.wikipedia.org/wiki/Belarus",
+   "population": 9056080,
+   "population_year": "2026",
+   "area": 207597,
+   "capital": [
+    "Minsk"
+   ],
+   "languages": [
+    "Belarusian",
+    "Russian"
+   ],
+   "currencies": [
+    "Belarusian ruble"
+   ],
+   "state": "Alexander Lukashenko",
+   "state_title": "Chairman of the All-Belarusian People's Assembly",
+   "government": "Alexander Lukashenko",
+   "government_title": "Chairman of the All-Belarusian People's Assembly"
+  },
+  "Belgium": {
+   "description": "Belgium, officially the Kingdom of Belgium, is a country in Northwestern Europe. Situated in a coastal lowland region known as the Low Countries, it is bordered by the Netherlands to the north, Germany to the east, Luxembourg to the southeast, France to the south, and the North Sea to the west.",
+   "wiki": "https://en.wikipedia.org/wiki/Belgium",
+   "population": 11825551,
+   "population_year": "2025",
+   "area": 30688,
+   "capital": [
+    "Brussels"
+   ],
+   "languages": [
+    "Dutch",
+    "French",
+    "German"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Philippe",
+   "state_title": "King",
+   "government": "Bart De Wever",
+   "government_title": "Prime Minister"
+  },
+  "Belize": {
+   "description": "Belize is a country on the north-eastern coast of Central America. It is bordered by Mexico to the north, the Caribbean Sea to the east, and Guatemala to the west and south. It also shares a maritime boundary with Honduras to the southeast.",
+   "wiki": "https://en.wikipedia.org/wiki/Belize",
+   "population": 411106,
+   "population_year": "2023",
+   "area": 22966,
+   "capital": [
+    "Belmopan"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Belize dollar"
+   ],
+   "state": "Charles III",
+   "state_title": "King",
+   "government": "Johnny Briceño",
+   "government_title": "Prime Minister"
+  },
+  "Benin": {
+   "description": "Benin, officially the Republic of Benin, formerly known as Dahomey, is a country in West Africa. It is bordered by Togo to the west, Nigeria to the east, Burkina Faso to the northwest, and Niger to the northeast.",
+   "wiki": "https://en.wikipedia.org/wiki/Benin",
+   "population": 14111034,
+   "population_year": "2023",
+   "area": 114763,
+   "capital": [
+    "Porto-Novo"
+   ],
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "West African CFA franc"
+   ],
+   "state": "Romuald Wadagni",
+   "state_title": "President",
+   "government": "Romuald Wadagni",
+   "government_title": "President"
+  },
+  "Bermuda": {
+   "description": "Bermuda is a British Overseas Territory in the North Atlantic Ocean. The closest land outside the territory is in the US state of North Carolina, about 1,035 km (643 mi) to the west-northwest.",
+   "wiki": "https://en.wikipedia.org/wiki/Bermuda",
+   "population": 63179,
+   "population_year": "2024",
+   "area": 53,
+   "capital": [
+    "Hamilton"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Bermudian dollar"
+   ]
+  },
+  "Bhutan": {
+   "description": "Bhutan, officially the Kingdom of Bhutan, is a landlocked country in South Asia, located in the Eastern Himalayas, bordering China's Tibet Autonomous Region to the north and northwest and India to the south and southeast.",
+   "wiki": "https://en.wikipedia.org/wiki/Bhutan",
+   "population": 796682,
+   "population_year": "2025",
+   "area": 38394,
+   "capital": [
+    "Thimphu"
+   ],
+   "languages": [
+    "Dzongkha"
+   ],
+   "currencies": [
+    "ngultrum"
+   ],
+   "state": "Jigme Khesar Namgyel Wangchuck",
+   "state_title": "King",
+   "government": "Tshering Tobgay",
+   "government_title": "Prime Minister"
+  },
+  "Bolivia": {
+   "description": "Bolivia, officially the Plurinational State of Bolivia, is a landlocked country located in central South America. Its geography primarily consists of an Andean region to the west and tropical lowlands to the east and north.",
+   "wiki": "https://en.wikipedia.org/wiki/Bolivia",
+   "population": 12244159,
+   "population_year": "2023",
+   "area": 1098581,
+   "capital": [
+    "La Paz",
+    "Sucre"
+   ],
+   "languages": [
+    "Aymara",
+    "Guarani",
+    "Quechua",
+    "Spanish"
+   ],
+   "currencies": [
+    "boliviano"
+   ],
+   "state": "Rodrigo Paz",
+   "state_title": "President",
+   "government": "Rodrigo Paz",
+   "government_title": "President"
+  },
+  "Bosnia and Herzegovina": {
+   "description": "Bosnia and Herzegovina, often referred to as Bosnia-Herzegovina or simply Bosnia, is a country in Southeastern Europe.",
+   "wiki": "https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina",
+   "population": 3816459,
+   "population_year": "2022",
+   "area": 51187,
+   "capital": [
+    "Sarajevo"
+   ],
+   "languages": [
+    "Bosnian",
+    "Croatian",
+    "Serbian"
+   ],
+   "currencies": [
+    "convertible mark"
+   ],
+   "state": "Louis Crishock",
+   "state_title": "Acting High Representative",
+   "government": "Louis Crishock",
+   "government_title": "Acting High Representative"
+  },
+  "Botswana": {
+   "description": "Botswana, officially the Republic of Botswana, is a landlocked country in Southern Africa. Botswana is topographically flat, with approximately 70% of its territory being a part of the Kalahari Desert.",
+   "wiki": "https://en.wikipedia.org/wiki/Botswana",
+   "population": 2480244,
+   "population_year": "2023",
+   "area": 581737,
+   "capital": [
+    "Gaborone"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Botswana pula"
+   ],
+   "state": "Duma Boko",
+   "state_title": "President",
+   "government": "Duma Boko",
+   "government_title": "President"
+  },
+  "Brazil": {
+   "description": "Brazil, officially the Federative Republic of Brazil, is the largest country in South America, the world's fifth-largest country by area, and the seventh-largest country by population, with over 214 million people. Brazil is a federation composed of 26 states and a Federal District, which hosts the capital, Brasília.",
+   "wiki": "https://en.wikipedia.org/wiki/Brazil",
+   "population": 214211951,
+   "population_year": "2026",
+   "area": 8509361,
+   "capital": [
+    "Brasília"
+   ],
+   "languages": [
+    "Portuguese"
+   ],
+   "currencies": [
+    "Brazilian real"
+   ],
+   "state": "Luiz Inácio Lula da Silva",
+   "state_title": "President",
+   "government": "Luiz Inácio Lula da Silva",
+   "government_title": "President"
+  },
+  "British Indian Ocean Territory": {
+   "description": "The British Indian Ocean Territory (BIOT) is a British Overseas Territory situated in the Indian Ocean. The territory comprises the seven atolls of the Chagos Archipelago with over 1,000 individual islands, many very small, amounting to a total land area of 60 square kilometres (23 square miles).",
+   "wiki": "https://en.wikipedia.org/wiki/British_Indian_Ocean_Territory",
+   "population": 3000,
+   "population_year": "2018",
+   "area": 60,
+   "capital": [],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "United States dollar",
+    "pound sterling"
+   ]
+  },
+  "British Virgin Islands": {
+   "description": "The British Virgin Islands (BVI), officially the Virgin Islands, is a British Overseas Territory in the Caribbean, to the east of Puerto Rico and the US Virgin Islands and north-west of Anguilla.",
+   "wiki": "https://en.wikipedia.org/wiki/British_Virgin_Islands",
+   "population": 39369,
+   "population_year": "2023",
+   "area": 153,
+   "capital": [
+    "Road Town"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "United States dollar"
+   ]
+  },
+  "Brunei": {
+   "description": "Brunei, officially Brunei Darussalam, is a country in Southeast Asia, situated on the northern coast of the island of Borneo. Apart from its coastline on the South China Sea, it is completely surrounded by the Malaysian state of Sarawak, with its territory bifurcated by the Sarawak district of Limbang.",
+   "wiki": "https://en.wikipedia.org/wiki/Brunei",
+   "population": 458949,
+   "population_year": "2023",
+   "area": 5765,
+   "capital": [
+    "Bandar Seri Begawan"
+   ],
+   "languages": [
+    "British English",
+    "Malay"
+   ],
+   "currencies": [
+    "Brunei dollar"
+   ],
+   "state": "Hassanal Bolkiah",
+   "state_title": "Sultan"
+  },
+  "Bulgaria": {
+   "description": "Bulgaria, officially the Republic of Bulgaria, is a country in Southeastern Europe. Situated directly below the Danube River, on the western shore of the Black Sea, it is bordered by Greece and Turkey to the south, Serbia and North Macedonia to the west, and Romania to the north.",
+   "wiki": "https://en.wikipedia.org/wiki/Bulgaria",
+   "population": 6423207,
+   "population_year": "2025",
+   "area": 110994,
+   "capital": [
+    "Sofia"
+   ],
+   "languages": [
+    "Bulgarian"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Iliana Iotova",
+   "state_title": "President",
+   "government": "Rumen Radev",
+   "government_title": "Prime Minister"
+  },
+  "Burkina Faso": {
+   "description": "Burkina Faso, formerly known as Upper Volta, is a landlocked country in West Africa. It is bordered by Mali to the northwest, Niger to the northeast, Benin to the southeast, Togo and Ghana to the south, and Ivory Coast to the southwest. It covers an area of 274,223 km2 (105,878 sq mi).",
+   "wiki": "https://en.wikipedia.org/wiki/Burkina_Faso",
+   "population": 23025776,
+   "population_year": "2023",
+   "area": 274200,
+   "capital": [
+    "Ouagadougou"
+   ],
+   "languages": [
+    "Bissa",
+    "Dioula",
+    "Mooré"
+   ],
+   "currencies": [
+    "West African CFA franc"
+   ],
+   "state": "Ibrahim Traoré",
+   "state_title": "Patriotic Movement for Safeguard and Restoration",
+   "government": "Ibrahim Traoré",
+   "government_title": "Patriotic Movement for Safeguard and Restoration"
+  },
+  "Burundi": {
+   "description": "Burundi, officially the Republic of Burundi, is a landlocked country in East Africa. It is located in the Great Rift Valley at the junction between the African Great Lakes region and southeastern Africa, with a population of over 14 million people.",
+   "wiki": "https://en.wikipedia.org/wiki/Burundi",
+   "population": 13689450,
+   "population_year": "2023",
+   "area": 27834,
+   "capital": [
+    "Gitega"
+   ],
+   "languages": [
+    "English",
+    "French",
+    "Kirundi"
+   ],
+   "currencies": [
+    "Burundian franc"
+   ],
+   "state": "Évariste Ndayishimiye",
+   "state_title": "President",
+   "government": "Nestor Ntahontuye",
+   "government_title": "Prime Minister"
+  },
+  "Cabo Verde": {
+   "description": "Cape Verde or Cabo Verde, officially the Republic of Cabo Verde, is an archipelagic country in the eastern Atlantic Ocean, off the coast of West Africa. It consists of ten volcanic islands with a combined land area of about 4,033 square kilometres (1,557 sq mi).",
+   "wiki": "https://en.wikipedia.org/wiki/Cape_Verde",
+   "population": 555988,
+   "population_year": "2020",
+   "area": 4033,
+   "capital": [
+    "Praia"
+   ],
+   "languages": [
+    "Cape Verdean Creole",
+    "Portuguese"
+   ],
+   "currencies": [
+    "Cape Verdean escudo"
+   ],
+   "state": "José Maria Neves",
+   "state_title": "President",
+   "government": "Francisco Carvalho",
+   "government_title": "Prime Minister"
+  },
+  "Cambodia": {
+   "description": "Cambodia, officially the Kingdom of Cambodia, is a country in Mainland Southeast Asia. It is bordered by Thailand to the northwest, Laos to the north, and Vietnam to the east, and has a coastline along the Gulf of Thailand in the southwest.",
+   "wiki": "https://en.wikipedia.org/wiki/Cambodia",
+   "population": 17423880,
+   "population_year": "2023",
+   "area": 181035,
+   "capital": [
+    "Phnom Penh"
+   ],
+   "languages": [
+    "Khmer"
+   ],
+   "currencies": [
+    "riel"
+   ],
+   "state": "Hun Sen",
+   "state_title": "People's Party",
+   "government": "Hun Sen",
+   "government_title": "People's Party"
+  },
+  "Cameroon": {
+   "description": "Cameroon, officially the Republic of Cameroon, is a country in Central Africa. It shares boundaries with Nigeria to the west and north, Chad to the northeast, the Central African Republic to the east, and Equatorial Guinea, Gabon, and the Republic of the Congo to the south.",
+   "wiki": "https://en.wikipedia.org/wiki/Cameroon",
+   "population": 28372687,
+   "population_year": "2023",
+   "area": 475442,
+   "capital": [
+    "Yaoundé"
+   ],
+   "languages": [
+    "English",
+    "French"
+   ],
+   "currencies": [
+    "Central African CFA franc"
+   ],
+   "state": "Paul Biya",
+   "state_title": "President",
+   "government": "Joseph Ngute",
+   "government_title": "Prime Minister"
+  },
+  "Canada": {
+   "description": "Canada is a country in North America. Its ten provinces and three territories extend from the Atlantic Ocean to the Pacific Ocean and northward into the Arctic Ocean, making it the second-largest country by total area, with the longest coastline of any country.",
+   "wiki": "https://en.wikipedia.org/wiki/Canada",
+   "population": 41798407,
+   "population_year": "2026",
+   "area": 9984670,
+   "capital": [
+    "Ottawa"
+   ],
+   "languages": [
+    "English",
+    "French"
+   ],
+   "currencies": [
+    "Canadian dollar"
+   ],
+   "state": "Charles III",
+   "state_title": "King",
+   "government": "Mark Carney",
+   "government_title": "Prime Minister"
+  },
+  "Cayman Islands": {
+   "description": "The Cayman Islands () is a self-governing British Overseas Territory in the western Caribbean. With a population of over 90,000, it is the most populated of all the British Overseas Territories.",
+   "wiki": "https://en.wikipedia.org/wiki/Cayman_Islands",
+   "population": 88833,
+   "population_year": "2024",
+   "area": 262,
+   "capital": [
+    "George Town"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Cayman Islands dollar"
+   ]
+  },
+  "Central African Republic": {
+   "description": "The Central African Republic (CAR) is a landlocked country in Central Africa. It is bordered by Chad to the north, Sudan to the northeast, South Sudan to the east, the Democratic Republic of the Congo to the south, the Republic of the Congo to the southwest, and Cameroon to the west.",
+   "wiki": "https://en.wikipedia.org/wiki/Central_African_Republic",
+   "population": 5152421,
+   "population_year": "2023",
+   "area": 622984,
+   "capital": [
+    "Bangui"
+   ],
+   "languages": [
+    "French",
+    "Sango"
+   ],
+   "currencies": [
+    "Central African CFA franc"
+   ],
+   "state": "Faustin-Archange Touadéra",
+   "state_title": "President",
+   "government": "Félix Moloua",
+   "government_title": "Prime Minister"
+  },
+  "Chad": {
+   "description": "Chad, officially the Republic of Chad, is a landlocked country in Central Africa. It is bordered by Libya to the north, Sudan to the east, the Central African Republic to the south, Cameroon to the southwest, Nigeria to the southwest (at Lake Chad), and Niger to the west.",
+   "wiki": "https://en.wikipedia.org/wiki/Chad",
+   "population": 19319064,
+   "population_year": "2023",
+   "area": 1284000,
+   "capital": [
+    "N'Djamena"
+   ],
+   "languages": [
+    "Arabic",
+    "French"
+   ],
+   "currencies": [
+    "Central African CFA franc"
+   ],
+   "state": "Mahamat Déby",
+   "state_title": "President",
+   "government": "Allamaye Halina",
+   "government_title": "Prime Minister"
+  },
+  "Chile": {
+   "description": "Chile, officially the Republic of Chile, is a country in the Southern Cone of southwestern South America. It is the southernmost country in the world and the closest to Antarctica, extending along a narrow strip of land between the Andes Mountains and the Pacific Ocean.",
+   "wiki": "https://en.wikipedia.org/wiki/Chile",
+   "population": 19458000,
+   "population_year": "2021",
+   "area": 756102,
+   "capital": [
+    "Santiago"
+   ],
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "Chilean peso"
+   ],
+   "state": "José Antonio Kast",
+   "state_title": "President",
+   "government": "José Antonio Kast",
+   "government_title": "President"
+  },
+  "China": {
+   "description": "China, officially the People's Republic of China (PRC), is a country in East Asia. It is divided into 33 province-level divisions, including two special administrative regions. Beijing is the capital, while Shanghai is the most populous city by urban area.",
+   "wiki": "https://en.wikipedia.org/wiki/China",
+   "population": 1404890000,
+   "population_year": "2025",
+   "area": 9562910,
+   "capital": [
+    "Beijing"
+   ],
+   "languages": [
+    "Mandarin Chinese"
+   ],
+   "currencies": [
+    "renminbi"
+   ],
+   "state": "Xi Jinping",
+   "state_title": "General Secretary of the Communist Party",
+   "government": "Xi Jinping",
+   "government_title": "General Secretary of the Communist Party"
+  },
+  "Clipperton Island": {
+   "description": "Clipperton Island (French: La Passion–Clipperton [la pasjɔ̃ klipœʁtɔn]; Spanish: Isla de la Pasión), also known as Clipperton Atoll and previously as Clipperton's Rock, is an 8.9 km2 (3.4 sq mi) uninhabited coral atoll in the eastern Pacific Ocean.",
+   "wiki": "https://en.wikipedia.org/wiki/Clipperton_Island",
+   "population": 0,
+   "population_year": "2025",
+   "area": 9,
+   "capital": [],
+   "languages": [],
+   "currencies": []
+  },
+  "Colombia": {
+   "description": "Colombia, officially the Republic of Colombia, is a country located in South America, with insular regions in North America.",
+   "wiki": "https://en.wikipedia.org/wiki/Colombia",
+   "population": 52321152,
+   "population_year": "2023",
+   "area": 1141748,
+   "capital": [
+    "Bogotá"
+   ],
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "Colombian peso"
+   ],
+   "state": "Abelardo de la Espriella",
+   "state_title": "President",
+   "government": "Abelardo de la Espriella",
+   "government_title": "President"
+  },
+  "Comoros": {
+   "description": "The Comoros, officially the Union of the Comoros, is an archipelagic country made up of three islands in Southeast Africa, located at the northern end of the Mozambique Channel in the Indian Ocean. Its capital and largest city is Moroni.",
+   "wiki": "https://en.wikipedia.org/wiki/Comoros",
+   "population": 900000,
+   "population_year": "2026",
+   "area": 2034,
+   "capital": [
+    "Moroni"
+   ],
+   "languages": [
+    "Arabic",
+    "Comorian",
+    "French"
+   ],
+   "currencies": [
+    "Comorian franc"
+   ],
+   "state": "Azali Assoumani",
+   "state_title": "President",
+   "government": "Azali Assoumani",
+   "government_title": "President"
+  },
+  "Cook Islands": {
+   "description": "The Cook Islands is an island country in Polynesia, part of Oceania, in the South Pacific Ocean. While self-governing, the country is in free association with New Zealand. It consists of 15 islands whose total land area is approximately 236.7 square kilometres (91 sq mi).",
+   "wiki": "https://en.wikipedia.org/wiki/Cook_Islands",
+   "population": 14222,
+   "population_year": "2023",
+   "area": 240,
+   "capital": [
+    "Avarua"
+   ],
+   "languages": [
+    "Cook Islands Maori",
+    "English"
+   ],
+   "currencies": [
+    "Cook Islands dollar",
+    "New Zealand dollar"
+   ],
+   "state": "Charles III",
+   "state_title": "King",
+   "government": "Mark Brown",
+   "government_title": "Prime Minister"
+  },
+  "Costa Rica": {
+   "description": "Costa Rica, officially the Republic of Costa Rica, is a country in Central America. It borders Nicaragua to the north, the Caribbean Sea to the northeast, Panama to the southeast, and the Pacific Ocean to the southwest, sharing a maritime border with Ecuador to the south of Cocos Island.",
+   "wiki": "https://en.wikipedia.org/wiki/Costa_Rica",
+   "population": 5265575,
+   "population_year": "2024",
+   "area": 51180,
+   "capital": [
+    "San José"
+   ],
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "Costa Rican colón"
+   ],
+   "state": "Laura Fernández",
+   "state_title": "President",
+   "government": "Laura Fernández",
+   "government_title": "President"
+  },
+  "Croatia": {
+   "description": "Croatia, officially the Republic of Croatia, is a country in Central and Southeastern Europe, on the coast of the Adriatic Sea. It borders Slovenia to the northwest, Hungary to the northeast, Serbia to the east, Bosnia and Herzegovina and Montenegro to the southeast, and shares a maritime border with Italy to the west.",
+   "wiki": "https://en.wikipedia.org/wiki/Croatia",
+   "population": 3871833,
+   "population_year": "2021",
+   "area": 56594,
+   "capital": [
+    "Zagreb"
+   ],
+   "languages": [
+    "Croatian"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Zoran Milanović",
+   "state_title": "President",
+   "government": "Andrej Plenković",
+   "government_title": "Prime Minister"
+  },
+  "Cuba": {
+   "description": "Cuba, officially the Republic of Cuba, is an island country in the Caribbean. It comprises the eponymous main island as well as 4,195 islands, islets, and cays.",
+   "wiki": "https://en.wikipedia.org/wiki/Cuba",
+   "population": 10985974,
+   "population_year": "2023",
+   "area": 109884,
+   "capital": [
+    "Havana"
+   ],
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "Cuban peso"
+   ],
+   "state": "Miguel Díaz-Canel",
+   "state_title": "First Secretary of the Communist Party",
+   "government": "Miguel Díaz-Canel",
+   "government_title": "First Secretary of the Communist Party"
+  },
+  "Curaçao": {
+   "description": "Curaçao, officially the Country of Curaçao, is a constituent country within the Kingdom of the Netherlands. It is an island country located in the southern Caribbean Sea, specifically the Dutch Caribbean region, about 65 km (40 mi) north of Venezuela and 80 km (50 mi) southeast of Aruba.",
+   "wiki": "https://en.wikipedia.org/wiki/Cura%C3%A7ao",
+   "population": 152849,
+   "population_year": "2023",
+   "area": 444,
+   "capital": [
+    "Willemstad"
+   ],
+   "languages": [
+    "Dutch",
+    "English",
+    "Papiamento"
+   ],
+   "currencies": [
+    "Caribbean guilder"
+   ]
+  },
+  "Cyprus": {
+   "description": "Cyprus, officially the Republic of Cyprus, is an island country in the eastern Mediterranean Sea, located off the coast of the Levant region in West Asia.",
+   "wiki": "https://en.wikipedia.org/wiki/Cyprus",
+   "population": 1344976,
+   "population_year": "2023",
+   "area": 9242,
+   "capital": [
+    "Nicosia"
+   ],
+   "languages": [
+    "Modern Greek",
+    "Turkish"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Nikos Christodoulides",
+   "state_title": "President",
+   "government": "Nikos Christodoulides",
+   "government_title": "President"
+  },
+  "Czechia": {
+   "description": "The Czech Republic, also known as Czechia and historically known as Bohemia, is a landlocked country in Central Europe. The country is bordered by Austria to the south, Germany to the west, Poland to the northeast, and Slovakia to the southeast.",
+   "wiki": "https://en.wikipedia.org/wiki/Czech_Republic",
+   "population": 10909500,
+   "population_year": "2025",
+   "area": 78871,
+   "capital": [
+    "Prague"
+   ],
+   "languages": [
+    "Czech"
+   ],
+   "currencies": [
+    "Czech koruna"
+   ],
+   "state": "Petr Pavel",
+   "state_title": "President",
+   "government": "Andrej Babiš",
+   "government_title": "Prime Minister"
+  },
+  "Democratic Republic of the Congo": {
+   "description": "The Democratic Republic of the Congo (DRC), also known as the DR Congo, or Congo-Kinshasa, and formerly named Zaire, is a country in Central Africa. By land area, it is the second-largest country in Africa and the eleventh-largest in the world.",
+   "wiki": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo",
+   "population": 105789731,
+   "population_year": "2023",
+   "area": 2345410,
+   "capital": [
+    "Kinshasa"
+   ],
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "Congolese franc"
+   ],
+   "state": "Félix Tshisekedi",
+   "state_title": "President",
+   "government": "Judith Suminwa",
+   "government_title": "Prime Minister"
+  },
+  "Denmark": {
+   "description": "Denmark is a Nordic country in Northern Europe. It is the metropole and most populous constituent of the Kingdom of Denmark, also known as the Danish Realm, a constitutionally unitary state that includes the autonomous territories of the Faroe Islands and Greenland in the north Atlantic Ocean.",
+   "wiki": "https://en.wikipedia.org/wiki/Denmark",
+   "population": 5822863,
+   "population_year": "2020",
+   "area": 42925,
+   "capital": [
+    "Copenhagen"
+   ],
+   "languages": [
+    "Danish"
+   ],
+   "currencies": [
+    "Danish krone"
+   ],
+   "state": "Frederik X",
+   "state_title": "King",
+   "government": "Mette Frederiksen",
+   "government_title": "Prime Minister"
+  },
+  "Djibouti": {
+   "description": "Djibouti, officially the Republic of Djibouti, is a country in the Horn of Africa, bordered by Somalia to the south, Ethiopia to the southwest, Eritrea in the north, and the Red Sea and the Gulf of Aden to the east. The country has an area of 23,200 km2 (8,958 sq mi).",
+   "wiki": "https://en.wikipedia.org/wiki/Djibouti",
+   "population": 1000000,
+   "population_year": "2026",
+   "area": 23200,
+   "capital": [
+    "Djibouti"
+   ],
+   "languages": [
+    "Arabic",
+    "French"
+   ],
+   "currencies": [
+    "Djiboutian franc"
+   ],
+   "state": "Ismaïl Omar Guelleh",
+   "state_title": "President",
+   "government": "Ismaïl Omar Guelleh",
+   "government_title": "President"
+  },
+  "Dominica": {
+   "description": "Dominica officially the Commonwealth of Dominica, is an island country in the Caribbean. It is part of the Windward Islands chain in the Lesser Antilles archipelago in the Caribbean Sea. The capital, Roseau, is located on the western side of the island.",
+   "wiki": "https://en.wikipedia.org/wiki/Dominica",
+   "population": 74656,
+   "population_year": "2023",
+   "area": 751,
+   "capital": [
+    "Roseau"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Eastern Caribbean dollar"
+   ],
+   "state": "Sylvanie Burton",
+   "state_title": "President",
+   "government": "Roosevelt Skerrit",
+   "government_title": "Prime Minister"
+  },
+  "Dominican Republic": {
+   "description": "The Dominican Republic is an island country on the eastern part of the Caribbean island of Hispaniola in the Greater Antilles of the Caribbean Sea in the North Atlantic Ocean.",
+   "wiki": "https://en.wikipedia.org/wiki/Dominican_Republic",
+   "population": 10760028,
+   "population_year": "2022",
+   "area": 48671,
+   "capital": [
+    "Santo Domingo"
+   ],
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "Dominican peso"
+   ],
+   "state": "Luis Abinader",
+   "state_title": "President",
+   "government": "Luis Abinader",
+   "government_title": "President"
+  },
+  "East Timor": {
+   "description": "Timor-Leste, also known as East Timor, officially the Democratic Republic of Timor-Leste, is a country in Southeast Asia.",
+   "wiki": "https://en.wikipedia.org/wiki/Timor-Leste",
+   "population": 1400638,
+   "population_year": "2024",
+   "area": 14919,
+   "capital": [
+    "Dili"
+   ],
+   "languages": [
+    "Portuguese",
+    "Tetum"
+   ],
+   "currencies": [
+    "East Timor centavo coins",
+    "United States dollar"
+   ],
+   "state": "José Ramos-Horta",
+   "state_title": "President",
+   "government": "Xanana Gusmão",
+   "government_title": "Prime Minister"
+  },
+  "Ecuador": {
+   "description": "Ecuador, officially the Republic of Ecuador, is a country in northwestern South America, bordered by Colombia on the north, Peru on the east and south, and the Pacific Ocean on the west.",
+   "wiki": "https://en.wikipedia.org/wiki/Ecuador",
+   "population": 16938986,
+   "population_year": "2022",
+   "area": 257204,
+   "capital": [
+    "Quito"
+   ],
+   "languages": [
+    "Northern Quichua",
+    "Shuar",
+    "Spanish"
+   ],
+   "currencies": [
+    "United States dollar"
+   ],
+   "state": "Daniel Noboa",
+   "state_title": "President",
+   "government": "Daniel Noboa",
+   "government_title": "President"
+  },
+  "Egypt": {
+   "description": "Egypt, officially the Arab Republic of Egypt, is a country spanning the northeast corner of Africa and southwest corner of Asia via the Sinai Peninsula.",
+   "wiki": "https://en.wikipedia.org/wiki/Egypt",
+   "population": 114500000,
+   "population_year": "2026",
+   "area": 1010408,
+   "capital": [
+    "Cairo"
+   ],
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "Egyptian pound"
+   ],
+   "state": "Abdel Fattah el-Sisi",
+   "state_title": "President",
+   "government": "Mostafa Madbouly",
+   "government_title": "Prime Minister"
+  },
+  "El Salvador": {
+   "description": "El Salvador, officially the Republic of El Salvador, is a sovereign nation in Central America. Situated along the Pacific coast, it is bounded by Guatemala to the northwest and Honduras to the northeast. The country's political, economic, and cultural center is its capital and largest city, San Salvador.",
+   "wiki": "https://en.wikipedia.org/wiki/El_Salvador",
+   "population": 6029976,
+   "population_year": "2024",
+   "area": 21041,
+   "capital": [
+    "San Salvador"
+   ],
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "Bitcoin",
+    "United States dollar"
+   ],
+   "state": "Nayib Bukele",
+   "state_title": "President",
+   "government": "Nayib Bukele",
+   "government_title": "President"
+  },
+  "Equatorial Guinea": {
+   "description": "Equatorial Guinea, officially the Republic of Equatorial Guinea, is a country on the west coast of Central Africa and the only Spanish-speaking country in Africa. It has an area of 28,000 square kilometres (11,000 sq mi).",
+   "wiki": "https://en.wikipedia.org/wiki/Equatorial_Guinea",
+   "population": 1847549,
+   "population_year": "2023",
+   "area": 28051,
+   "capital": [
+    "Ciudad de la Paz"
+   ],
+   "languages": [
+    "French",
+    "Portuguese",
+    "Spanish"
+   ],
+   "currencies": [
+    "Central African CFA franc"
+   ],
+   "state": "Teodoro Obiang Nguema Mbasogo",
+   "state_title": "President",
+   "government": "Manuel Osa Nsue Nsua",
+   "government_title": "Prime Minister"
+  },
+  "Eritrea": {
+   "description": "Eritrea, officially the State of Eritrea, is a country in the Horn of Africa region of East Africa. Its capital and largest city is Asmara. The country is bordered by Ethiopia to the south, Sudan to the west, and Djibouti to the southeast.",
+   "wiki": "https://en.wikipedia.org/wiki/Eritrea",
+   "population": 3497000,
+   "population_year": "2019",
+   "area": 117600,
+   "capital": [
+    "Asmara"
+   ],
+   "languages": [
+    "Arabic",
+    "English",
+    "Tigrinya"
+   ],
+   "currencies": [
+    "nakfa"
+   ],
+   "state": "Isaias Afwerki",
+   "state_title": "President",
+   "government": "Isaias Afwerki",
+   "government_title": "President"
+  },
+  "Estonia": {
+   "description": "Estonia, officially the Republic of Estonia, is a country in the Baltic region of Northern Europe. It is bordered to the north by the Gulf of Finland across from Finland, to the west by the Baltic Sea across from Sweden, to the south by Latvia, and to the east by Russia.",
+   "wiki": "https://en.wikipedia.org/wiki/Estonia",
+   "population": 1369995,
+   "population_year": "2025",
+   "area": 45335,
+   "capital": [
+    "Tallinn"
+   ],
+   "languages": [
+    "Estonian"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Ülle Madise",
+   "state_title": "President",
+   "government": "Kristen Michal",
+   "government_title": "Prime Minister"
+  },
+  "Ethiopia": {
+   "description": "Ethiopia, officially the Federal Democratic Republic of Ethiopia (FDRE), is a landlocked country located in the Horn of Africa region of East Africa. It shares borders with Eritrea to the north, Djibouti to the northeast, Somalia to the southeast, Kenya to the south, South Sudan to the west, and Sudan to the northwest.",
+   "wiki": "https://en.wikipedia.org/wiki/Ethiopia",
+   "population": 128691692,
+   "population_year": "2023",
+   "area": 1129819,
+   "capital": [
+    "Addis Ababa"
+   ],
+   "languages": [
+    "Amharic"
+   ],
+   "currencies": [
+    "bir"
+   ],
+   "state": "Taye Atske Selassie",
+   "state_title": "President",
+   "government": "Abiy Ahmed",
+   "government_title": "Prime Minister"
+  },
+  "Falkland Islands": {
+   "description": "The Falkland Islands (; Spanish: Islas Malvinas [ˈislas malˈβinas]), commonly referred to as the Falklands, is an archipelago in the South Atlantic Ocean on the Patagonian Shelf.",
+   "wiki": "https://en.wikipedia.org/wiki/Falkland_Islands",
+   "population": 3662,
+   "population_year": "2021",
+   "area": 12173,
+   "capital": [
+    "Stanley"
+   ],
+   "languages": [
+    "British English"
+   ],
+   "currencies": [
+    "Falkland Islands pound"
+   ]
+  },
+  "Faroe Islands": {
+   "description": "The Faroe Islands ( FAIR-oh), also known as the Faroes, are an archipelago in the North Atlantic Ocean and a rigsdel ('autonomous territory') of the Kingdom of Denmark.",
+   "wiki": "https://en.wikipedia.org/wiki/Faroe_Islands",
+   "population": 54149,
+   "population_year": "2023",
+   "area": 1399,
+   "capital": [
+    "Tórshavn"
+   ],
+   "languages": [
+    "Danish",
+    "Faroese"
+   ],
+   "currencies": [
+    "Danish krone",
+    "Faroese króna"
+   ]
+  },
+  "Federated States of Micronesia": {
+   "description": "The Federated States of Micronesia (FSM), or simply Micronesia ( ), is an island country in Micronesia, a region of Oceania.",
+   "wiki": "https://en.wikipedia.org/wiki/Federated_States_of_Micronesia",
+   "population": 75817,
+   "population_year": "2023",
+   "area": 702,
+   "capital": [
+    "Palikir"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "United States dollar"
+   ],
+   "state": "Wesley Simina",
+   "state_title": "President",
+   "government": "Wesley Simina",
+   "government_title": "President"
+  },
+  "Fiji": {
+   "description": "Fiji, officially the Republic of Fiji, is an archipelagic country in the Melanesia region of Oceania, in the South Pacific Ocean. It lies about 1,100 nautical miles (2,000 km; 1,300 mi) north-northeast of New Zealand.",
+   "wiki": "https://en.wikipedia.org/wiki/Fiji",
+   "population": 926276,
+   "population_year": "2018",
+   "area": 18274,
+   "capital": [
+    "Suva"
+   ],
+   "languages": [
+    "English",
+    "Fiji Hindi",
+    "Fijian"
+   ],
+   "currencies": [
+    "Fijian dollar"
+   ],
+   "state": "Naiqama Lalabalavu",
+   "state_title": "President",
+   "government": "Sitiveni Rabuka",
+   "government_title": "Prime Minister"
+  },
+  "Finland": {
+   "description": "Finland, officially the Republic of Finland, is a Nordic country in Northern Europe. It borders Sweden to the northwest, Norway to the north, and Russia to the east, with the Gulf of Bothnia to the west and the Gulf of Finland to the south, opposite Estonia. Its capital and largest city is Helsinki.",
+   "wiki": "https://en.wikipedia.org/wiki/Finland",
+   "population": 5652881,
+   "population_year": "2025",
+   "area": 338478,
+   "capital": [
+    "Helsinki"
+   ],
+   "languages": [
+    "Finnish",
+    "Swedish"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Alexander Stubb",
+   "state_title": "President",
+   "government": "Petteri Orpo",
+   "government_title": "Prime Minister"
+  },
+  "France": {
+   "description": "France, officially the French Republic, is a country primarily located in Western Europe. Its overseas regions and territories include French Guiana in South America, Saint Pierre and Miquelon in the North Atlantic, the French West Indies, and many islands in Oceania and the Indian Ocean.",
+   "wiki": "https://en.wikipedia.org/wiki/France",
+   "population": 68605616,
+   "population_year": "2025",
+   "area": 643801,
+   "capital": [
+    "Paris"
+   ],
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "CFP Franc",
+    "euro"
+   ],
+   "state": "Emmanuel Macron",
+   "state_title": "President",
+   "government": "Sébastien Lecornu",
+   "government_title": "Prime Minister"
+  },
+  "French Polynesia": {
+   "description": "French Polynesia ( POL-ih-NEE-zhə; French: Polynésie française [pɔlinezi fʁɑ̃sɛːz] ; Tahitian: Pōrīnetia farāni) is an overseas collectivity of France and its sole overseas country; it is classified as a non-self-governing territory by the United Nations.",
+   "wiki": "https://en.wikipedia.org/wiki/French_Polynesia",
+   "population": 278786,
+   "population_year": "2022",
+   "area": 4167,
+   "capital": [
+    "Papeete"
+   ],
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "CFP Franc"
+   ]
+  },
+  "French Southern and Antarctic Lands": {
+   "description": "The French Southern and Antarctic Lands (French: Terres australes et antarctiques françaises, TAAF) is an overseas territory (French: Territoire d'outre-mer or TOM) of France.",
+   "wiki": "https://en.wikipedia.org/wiki/French_Southern_and_Antarctic_Lands",
+   "population": 196,
+   "population_year": "2012",
+   "area": 7829,
+   "capital": [
+    "Port-aux-Français"
+   ],
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "euro"
+   ]
+  },
+  "Gabon": {
+   "description": "Gabon, officially the Gabonese Republic, is a country on the Atlantic coast of Central Africa, lying on the equator.",
+   "wiki": "https://en.wikipedia.org/wiki/Gabon",
+   "population": 2300000,
+   "population_year": "2023",
+   "area": 267667,
+   "capital": [
+    "Libreville"
+   ],
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "Central African CFA franc"
+   ],
+   "state": "Brice Oligui Nguema",
+   "state_title": "President",
+   "government": "Brice Oligui Nguema",
+   "government_title": "President"
+  },
+  "Gambia": {
+   "description": "The Gambia, officially the Republic of The Gambia, is a country in West Africa. Geographically, the Gambia is the smallest country in continental Africa; it is bounded by Senegal on all sides except for the western part, which is bordered by the Atlantic Ocean.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Gambia",
+   "population": 2639916,
+   "population_year": "2021",
+   "area": 11300,
+   "capital": [
+    "Banjul"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "dalasi"
+   ],
+   "state": "Adama Barrow",
+   "state_title": "President",
+   "government": "Adama Barrow",
+   "government_title": "President"
+  },
+  "Georgia": {
+   "description": "Georgia is a country in the Caucasus region on the east coast of the Black Sea. It is located at the intersection of Eastern Europe and West Asia and is generally regarded as part of Europe.",
+   "wiki": "https://en.wikipedia.org/wiki/Georgia_%28country%29",
+   "population": 3929581,
+   "population_year": "2024",
+   "area": 69700,
+   "capital": [
+    "Tbilisi"
+   ],
+   "languages": [
+    "Georgian"
+   ],
+   "currencies": [
+    "Georgian lari"
+   ],
+   "state": "Bidzina Ivanishvili",
+   "state_title": "Georgian Dream",
+   "government": "Bidzina Ivanishvili",
+   "government_title": "Georgian Dream"
+  },
+  "Germany": {
+   "description": "Germany, officially the Federal Republic of Germany, is a country in Western and Central Europe. It lies between the Baltic Sea and the North Sea to the north with the Alps to the south.",
+   "wiki": "https://en.wikipedia.org/wiki/Germany",
+   "population": 83467117,
+   "population_year": "2025",
+   "area": 357588,
+   "capital": [
+    "Berlin"
+   ],
+   "languages": [
+    "German"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Frank-Walter Steinmeier",
+   "state_title": "President",
+   "government": "Friedrich Merz",
+   "government_title": "Chancellor"
+  },
+  "Ghana": {
+   "description": "Ghana, officially the Republic of Ghana, is a country in West Africa. It is situated with the Gulf of Guinea and the Atlantic Ocean to the south, and shares borders with Ivory Coast to the west, Burkina Faso to the north, and Togo to the east.",
+   "wiki": "https://en.wikipedia.org/wiki/Ghana",
+   "population": 32833031,
+   "population_year": "2021",
+   "area": 238535,
+   "capital": [
+    "Accra"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Ghana cedi"
+   ],
+   "state": "John Mahama",
+   "state_title": "President",
+   "government": "John Mahama",
+   "government_title": "President"
+  },
+  "Gibraltar": {
+   "description": "Gibraltar ( jih-BRAWL-tər, -⁠BROL-, Spanish: [xiβɾalˈtaɾ]) is a British Overseas Territory and city located near the southern tip of the Iberian Peninsula, on the Bay of Gibraltar, near the exit of the Mediterranean Sea into the Atlantic Ocean (Strait of Gibraltar).",
+   "wiki": "https://en.wikipedia.org/wiki/Gibraltar",
+   "population": 37936,
+   "population_year": "2026",
+   "area": 7,
+   "capital": [
+    "Gibraltar"
+   ],
+   "languages": [
+    "British English"
+   ],
+   "currencies": [
+    "Gibraltar pound"
+   ]
+  },
+  "Greece": {
+   "description": "Greece, officially the Hellenic Republic, is a country located mostly on the Balkan peninsula of Southeastern Europe, with thousands of islands extending geographically to Asia Minor. It has a population of around 10 million.",
+   "wiki": "https://en.wikipedia.org/wiki/Greece",
+   "population": 10566531,
+   "population_year": "2022",
+   "area": 131957,
+   "capital": [
+    "Athens"
+   ],
+   "languages": [
+    "Greek"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Konstantinos Tasoulas",
+   "state_title": "President",
+   "government": "Kyriakos Mitsotakis",
+   "government_title": "Prime Minister"
+  },
+  "Greenland": {
+   "description": "Greenland is an autonomous territory of the Kingdom of Denmark and is the largest of the kingdom's three constituent parts by land area, the others being Denmark proper and the Faroe Islands. Citizens of Greenland are citizens of Denmark.",
+   "wiki": "https://en.wikipedia.org/wiki/Greenland",
+   "population": 56542,
+   "population_year": "2025",
+   "area": 2166086,
+   "capital": [
+    "Nuuk"
+   ],
+   "languages": [
+    "Greenlandic"
+   ],
+   "currencies": [
+    "Danish krone"
+   ]
+  },
+  "Grenada": {
+   "description": "Grenada is an archipelagic country of the West Indies in the eastern Caribbean Sea. The southernmost of the Windward Islands, Grenada is directly south of Saint Vincent and the Grenadines and about 160 kilometres (100 miles) north of Trinidad and the South American mainland.",
+   "wiki": "https://en.wikipedia.org/wiki/Grenada",
+   "population": 114299,
+   "population_year": "2023",
+   "area": 348,
+   "capital": [
+    "St. George's"
+   ],
+   "languages": [
+    "English",
+    "Grenadian Creole English"
+   ],
+   "currencies": [
+    "Eastern Caribbean dollar"
+   ],
+   "state": "Charles III",
+   "state_title": "King",
+   "government": "Dickon Mitchell",
+   "government_title": "Prime Minister"
+  },
+  "Guam": {
+   "description": "Guam ( GWAHM; Chamorro: Guåhan [ˈɡʷɑhɑn]) is an organized, unincorporated territory of the United States in the Micronesia subregion of Oceania, in the western Pacific Ocean. Guam's capital is Hagåtña, and the most populous village is Dededo.",
+   "wiki": "https://en.wikipedia.org/wiki/Guam",
+   "population": 153836,
+   "population_year": "2020",
+   "area": 544,
+   "capital": [
+    "Hagåtña"
+   ],
+   "languages": [
+    "Chamorro",
+    "English"
+   ],
+   "currencies": [
+    "United States dollar"
+   ]
+  },
+  "Guatemala": {
+   "description": "Guatemala, officially the Republic of Guatemala, is a country in northern Central America. It is bordered to the north and west by Mexico, to the northeast (in the adjacency zone) by Belize, to the east by Honduras, and to the southeast by El Salvador.",
+   "wiki": "https://en.wikipedia.org/wiki/Guatemala",
+   "population": 17263239,
+   "population_year": "2018",
+   "area": 108889,
+   "capital": [
+    "Guatemala City"
+   ],
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "quetzal"
+   ],
+   "state": "Bernardo Arévalo",
+   "state_title": "President",
+   "government": "Bernardo Arévalo",
+   "government_title": "President"
+  },
+  "Guernsey": {
+   "description": "Guernsey, officially the Bailiwick of Guernsey (French: Bailliage de Guernesey; Guernésiais: Bailliage dé Guernési) is a self-governing British Crown Dependency off the coast of Normandy, France, comprising several islands of the Channel Islands.",
+   "wiki": "https://en.wikipedia.org/wiki/Bailiwick_of_Guernsey",
+   "population": 67787,
+   "population_year": "2024",
+   "area": 78,
+   "capital": [
+    "Saint Peter Port"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Guernsey pound",
+    "pound sterling"
+   ]
+  },
+  "Guinea": {
+   "description": "Guinea, officially the Republic of Guinea, is a coastal country located in West Africa. It borders the Atlantic Ocean to the west, Guinea-Bissau to the northwest, Senegal to the north, Mali to the northeast, Ivory Coast to the southeast, and Sierra Leone and Liberia to the south.",
+   "wiki": "https://en.wikipedia.org/wiki/Guinea",
+   "population": 17521167,
+   "population_year": "2025",
+   "area": 245857,
+   "capital": [
+    "Conakry"
+   ],
+   "languages": [
+    "French",
+    "languages of Guinea"
+   ],
+   "currencies": [
+    "Guinean franc"
+   ],
+   "state": "Mamady Doumbouya",
+   "state_title": "President",
+   "government": "Bah Oury",
+   "government_title": "Prime Minister"
+  },
+  "Guinea-Bissau": {
+   "description": "Guinea-Bissau, officially the Republic of Guinea-Bissau, is a country in West Africa that covers 36,125 square kilometres (13,948 sq mi) with an estimated population of 2,080,000. It borders Senegal to its north and Guinea to its southeast.",
+   "wiki": "https://en.wikipedia.org/wiki/Guinea-Bissau",
+   "population": 1861283,
+   "population_year": "2017",
+   "area": 36125,
+   "capital": [
+    "Bissau"
+   ],
+   "languages": [
+    "Portuguese"
+   ],
+   "currencies": [
+    "West African CFA franc"
+   ],
+   "state": "Horta Inta-A Na Man",
+   "state_title": "Chief of the High Command",
+   "government": "Horta Inta-A Na Man",
+   "government_title": "Chief of the High Command"
+  },
+  "Guyana": {
+   "description": "Guyana, officially the Co-operative Republic of Guyana, is a country in northern South America. It is bordered by the Atlantic Ocean to the north, Suriname to the east, Brazil to the south and southwest, and Venezuela to the west. It is part of the Guianas. The capital and largest city is Georgetown.",
+   "wiki": "https://en.wikipedia.org/wiki/Guyana",
+   "population": 878674,
+   "population_year": "2022",
+   "area": 214970,
+   "capital": [
+    "Georgetown"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Guyanese dollar"
+   ],
+   "state": "Irfaan Ali",
+   "state_title": "President",
+   "government": "Irfaan Ali",
+   "government_title": "President"
+  },
+  "Haiti": {
+   "description": "Haiti, officially the Republic of Haiti, is a country in the Caribbean on the island of Hispaniola in the Caribbean Sea, east of Cuba and Jamaica and south of the Bahamas. It occupies the western side of the island, which it shares with the Dominican Republic.",
+   "wiki": "https://en.wikipedia.org/wiki/Haiti",
+   "population": 10981229,
+   "population_year": "2017",
+   "area": 27750,
+   "capital": [
+    "Port-au-Prince"
+   ],
+   "languages": [
+    "French",
+    "Haitian Creole"
+   ],
+   "currencies": [
+    "gourde"
+   ],
+   "government": "Alix Didier Fils-Aimé",
+   "government_title": "Acting Prime Minister"
+  },
+  "Heard Island and McDonald Islands": {
+   "description": "The Territory of Heard Island and McDonald Islands is an Australian external territory in the southern Indian Ocean. Discovered in the mid-19th century, the territory is a group of sub-Antarctic volcanic islands that lie on the Kerguelen Plateau.",
+   "wiki": "https://en.wikipedia.org/wiki/Heard_Island_and_McDonald_Islands",
+   "area": 368,
+   "capital": [],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Australian dollar"
+   ]
+  },
+  "Honduras": {
+   "description": "Honduras, officially the Republic of Honduras, is a country in Central America. It is bordered to the west by Guatemala, to the southwest by El Salvador, to the southeast by Nicaragua, to the south by the Pacific Ocean at the Gulf of Fonseca, and to the north by the Gulf of Honduras, a large inlet of the Caribbean Sea.",
+   "wiki": "https://en.wikipedia.org/wiki/Honduras",
+   "population": 11002356,
+   "population_year": "2025",
+   "area": 112492,
+   "capital": [
+    "Tegucigalpa"
+   ],
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "Honduran lempira"
+   ],
+   "state": "Nasry Asfura",
+   "state_title": "President",
+   "government": "Nasry Asfura",
+   "government_title": "President"
+  },
+  "Hong Kong S.A.R.": {
+   "description": "Hong Kong is a special administrative region of China. Situated on China's southern coast just south of Shenzhen, it consists of Hong Kong Island, Kowloon, and the New Territories.",
+   "wiki": "https://en.wikipedia.org/wiki/Hong_Kong",
+   "population": 7413070,
+   "population_year": "2021",
+   "area": 2755,
+   "capital": [],
+   "languages": [
+    "Standard Chinese"
+   ],
+   "currencies": [
+    "Hong Kong dollar"
+   ]
+  },
+  "Hungary": {
+   "description": "Hungary is a landlocked country in Central Europe. Spanning much of the Carpathian Basin, it is bordered by Slovakia to the north, Ukraine to the northeast, Romania to the east and southeast, Serbia to the south, Croatia and Slovenia to the southwest, and Austria to the west.",
+   "wiki": "https://en.wikipedia.org/wiki/Hungary",
+   "population": 9489000,
+   "population_year": "2025",
+   "area": 93011,
+   "capital": [
+    "Budapest"
+   ],
+   "languages": [
+    "Hungarian"
+   ],
+   "currencies": [
+    "forint"
+   ],
+   "state": "András Baka",
+   "state_title": "President",
+   "government": "Péter Magyar",
+   "government_title": "Prime Minister"
+  },
+  "Iceland": {
+   "description": "Iceland is a Nordic island country between the Arctic Ocean and the North Atlantic Ocean, located on the Mid-Atlantic Ridge between Europe and North America. It is Europe's westernmost and most sparsely populated country.",
+   "wiki": "https://en.wikipedia.org/wiki/Iceland",
+   "population": 376248,
+   "population_year": "2022",
+   "area": 103004,
+   "capital": [
+    "Reykjavík"
+   ],
+   "languages": [
+    "Icelandic"
+   ],
+   "currencies": [
+    "Icelandic króna"
+   ],
+   "state": "Halla Tómasdóttir",
+   "state_title": "President",
+   "government": "Kristrún Frostadóttir",
+   "government_title": "Prime Minister"
+  },
+  "India": {
+   "description": "India, officially the Republic of India, is a country in South Asia. It is the world's seventh-largest country by area and its most populous.",
+   "wiki": "https://en.wikipedia.org/wiki/India",
+   "population": 1326093247,
+   "population_year": "2020",
+   "area": 3287593,
+   "capital": [
+    "New Delhi"
+   ],
+   "languages": [
+    "English",
+    "Hindi"
+   ],
+   "currencies": [
+    "Indian rupee"
+   ],
+   "state": "Droupadi Murmu",
+   "state_title": "President",
+   "government": "Narendra Modi",
+   "government_title": "Prime Minister"
+  },
+  "Indonesia": {
+   "description": "Indonesia, officially the Republic of Indonesia, is a country in Southeast Asia and Oceania, between the Indian and Pacific oceans. Comprising more than 17,000 islands—including Sumatra, Java, Sulawesi, and parts of Borneo and New Guinea—it is the world's largest archipelagic state and the 14th-largest country by area.",
+   "wiki": "https://en.wikipedia.org/wiki/Indonesia",
+   "population": 275439000,
+   "population_year": "2021",
+   "area": 1916907,
+   "capital": [
+    "Jakarta"
+   ],
+   "languages": [
+    "Indonesian"
+   ],
+   "currencies": [
+    "rupiah"
+   ],
+   "state": "Prabowo Subianto",
+   "state_title": "President",
+   "government": "Prabowo Subianto",
+   "government_title": "President"
+  },
+  "Iran": {
+   "description": "Iran, officially the Islamic Republic of Iran, and historically known as Persia, is a country in West Asia.",
+   "wiki": "https://en.wikipedia.org/wiki/Iran",
+   "population": 92417700,
+   "population_year": "2025",
+   "area": 1648195,
+   "capital": [
+    "Tehran"
+   ],
+   "languages": [
+    "Persian"
+   ],
+   "currencies": [
+    "Iranian rial"
+   ],
+   "state": "Mojtaba Khamenei",
+   "state_title": "Supreme Leader",
+   "government": "Mojtaba Khamenei",
+   "government_title": "Supreme Leader"
+  },
+  "Iraq": {
+   "description": "Iraq, officially the Republic of Iraq, is a country in West Asia. Located within the Middle East, it is bordered by Saudi Arabia to the south, Turkey to the north, Iran to the east, the Persian Gulf and Kuwait to the southeast, Jordan to the southwest, and Syria to the west.",
+   "wiki": "https://en.wikipedia.org/wiki/Iraq",
+   "population": 43500000,
+   "population_year": "2026",
+   "area": 437072,
+   "capital": [
+    "Baghdad"
+   ],
+   "languages": [
+    "Arabic",
+    "Kurdish"
+   ],
+   "currencies": [
+    "Iraqi dinar"
+   ],
+   "state": "Nizar Amidi",
+   "state_title": "President",
+   "government": "Ali al-Zaidi",
+   "government_title": "Prime Minister"
+  },
+  "Ireland": {
+   "description": "Ireland (Irish: Éire [ˈeːɾʲə] ), also known as the Republic of Ireland (Poblacht na hÉireann), is a country in Northwestern Europe. It consists of 26 of the 32 counties of the island of Ireland, with a population of about 5.5 million.",
+   "wiki": "https://en.wikipedia.org/wiki/Republic_of_Ireland",
+   "population": 5149139,
+   "population_year": "2022",
+   "area": 69797,
+   "capital": [
+    "Dublin"
+   ],
+   "languages": [
+    "English",
+    "Irish"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Catherine Connolly",
+   "state_title": "President",
+   "government": "Micheál Martin",
+   "government_title": "Taoiseach"
+  },
+  "Isle of Man": {
+   "description": "The Isle of Man, also known simply as Man or Mann, is a self-governing British Crown Dependency in the Irish Sea, between Great Britain and Ireland. As head of state, Charles III holds the title Lord of Mann and is represented by a Lieutenant Governor.",
+   "wiki": "https://en.wikipedia.org/wiki/Isle_of_Man",
+   "population": 84523,
+   "population_year": "2024",
+   "area": 572,
+   "capital": [
+    "Douglas"
+   ],
+   "languages": [
+    "English",
+    "Manx"
+   ],
+   "currencies": [
+    "Manx pound"
+   ]
+  },
+  "Israel": {
+   "description": "Israel, officially the State of Israel, is a country in the Southern Levant region of West Asia. It is bordered by Lebanon to the north, Syria to the northeast, Jordan to the east, and Egypt to the southwest.",
+   "wiki": "https://en.wikipedia.org/wiki/Israel",
+   "population": 9840000,
+   "population_year": "2023",
+   "area": 20770,
+   "capital": [
+    "Jerusalem"
+   ],
+   "languages": [
+    "Hebrew"
+   ],
+   "currencies": [
+    "new shekel"
+   ],
+   "state": "Isaac Herzog",
+   "state_title": "President",
+   "government": "Gadi Eisenkot",
+   "government_title": "Prime Minister"
+  },
+  "Italy": {
+   "description": "Italy, officially the Italian Republic, is a country in Southern and Western Europe. It consists of a peninsula, which extends into the Mediterranean Sea, with the Alps on its northern land border, as well as nearly 800 islands, notably Sicily and Sardinia.",
+   "wiki": "https://en.wikipedia.org/wiki/Italy",
+   "population": 58850717,
+   "population_year": "2023",
+   "area": 302068,
+   "capital": [
+    "Rome"
+   ],
+   "languages": [
+    "Italian"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Sergio Mattarella",
+   "state_title": "President",
+   "government": "Giorgia Meloni",
+   "government_title": "Prime Minister"
+  },
+  "Ivory Coast": {
+   "description": "Ivory Coast or Côte d'Ivoire, officially the Republic of Côte d'Ivoire, is a country on the southern coast of West Africa. Its capital city Yamoussoukro, is located in the centre of the country, while its largest city and economic centre is the port city of Abidjan.",
+   "wiki": "https://en.wikipedia.org/wiki/Ivory_Coast",
+   "population": 31165654,
+   "population_year": "2023",
+   "area": 322463,
+   "capital": [
+    "Yamoussoukro"
+   ],
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "West African CFA franc"
+   ],
+   "state": "Alassane Ouattara",
+   "state_title": "President",
+   "government": "Robert Beugré Mambé",
+   "government_title": "Prime Minister"
+  },
+  "Jamaica": {
+   "description": "Jamaica is an island country in the Caribbean, covering 10,991 square kilometres (4,244 sq mi). It is the third-largest island in the Greater Antilles and the Caribbean, after Cuba and Hispaniola.",
+   "wiki": "https://en.wikipedia.org/wiki/Jamaica",
+   "population": 2734093,
+   "population_year": "2019",
+   "area": 10992,
+   "capital": [
+    "Kingston"
+   ],
+   "languages": [
+    "English",
+    "Jamaican Patois"
+   ],
+   "currencies": [
+    "Jamaican dollar"
+   ],
+   "state": "Charles III",
+   "state_title": "King",
+   "government": "Andrew Holness",
+   "government_title": "Prime Minister"
+  },
+  "Japan": {
+   "description": "Japan is an island country in East Asia. Located in the Pacific Ocean off the northeast coast of the Asian mainland, it is bordered to the west by the Sea of Japan, the Sea of Okhotsk in the north, and the East China Sea in the south.",
+   "wiki": "https://en.wikipedia.org/wiki/Japan",
+   "population": 123802000,
+   "population_year": "2024",
+   "area": 377974,
+   "capital": [
+    "Tokyo"
+   ],
+   "languages": [
+    "Japanese"
+   ],
+   "currencies": [
+    "yen"
+   ],
+   "state": "Naruhito",
+   "state_title": "Emperor",
+   "government": "Sanae Takaichi",
+   "government_title": "Prime Minister"
+  },
+  "Jersey": {
+   "description": "Jersey, officially the Bailiwick of Jersey, is an autonomous and self-governing British Crown Dependency in Northwestern Europe 14 miles (23 km) off the Cotentin Peninsula of north-west France. At 45 square miles (120 km2), the main island, Jersey, is the largest of the Channel Islands.",
+   "wiki": "https://en.wikipedia.org/wiki/Jersey",
+   "population": 103267,
+   "population_year": "2021",
+   "area": 118,
+   "capital": [
+    "Saint Helier"
+   ],
+   "languages": [
+    "English",
+    "Jersey Legal French",
+    "Jèrriais"
+   ],
+   "currencies": [
+    "Jersey pound",
+    "pound sterling"
+   ]
+  },
+  "Jordan": {
+   "description": "Jordan, officially the Hashemite Kingdom of Jordan, is a country in the Southern Levant region of West Asia. Jordan is bordered by Syria to the north, Iraq to the east, Saudi Arabia to the south, and both Israel and Palestine (West Bank) to the west.",
+   "wiki": "https://en.wikipedia.org/wiki/Jordan",
+   "population": 11300000,
+   "population_year": "2026",
+   "area": 89341,
+   "capital": [
+    "Amman"
+   ],
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "Jordanian dinar"
+   ],
+   "state": "Abdullah II",
+   "state_title": "King",
+   "government": "Jafar Hassan",
+   "government_title": "Prime Minister"
+  },
+  "Kazakhstan": {
+   "description": "Kazakhstan, officially the Republic of Kazakhstan, is a landlocked country situated primarily in Central Asia, with a portion of its territory extending into Eastern Europe.",
+   "wiki": "https://en.wikipedia.org/wiki/Kazakhstan",
+   "population": 20139914,
+   "population_year": "2024",
+   "area": 2724910,
+   "capital": [
+    "Astana"
+   ],
+   "languages": [
+    "Kazakh",
+    "Russian"
+   ],
+   "currencies": [
+    "Kazakhstani tenge"
+   ],
+   "state": "Kassym-Jomart Tokayev",
+   "state_title": "President",
+   "government": "Oljas Bektenov",
+   "government_title": "Prime Minister"
+  },
+  "Kenya": {
+   "description": "Kenya, officially the Republic of Kenya, is a country located in East Africa. With an estimated population of more than 54.2 million as of mid-2026, it is the 26th-most populous country in the world and the seventh-most populous in Africa. Kenya's capital and largest city is Nairobi.",
+   "wiki": "https://en.wikipedia.org/wiki/Kenya",
+   "population": 47564296,
+   "population_year": "2019",
+   "area": 581309,
+   "capital": [
+    "Nairobi"
+   ],
+   "languages": [
+    "English",
+    "Swahili"
+   ],
+   "currencies": [
+    "Kenyan shilling"
+   ],
+   "state": "William Ruto",
+   "state_title": "President",
+   "government": "William Ruto",
+   "government_title": "President"
+  },
+  "Kiribati": {
+   "description": "Kiribati, officially the Republic of Kiribati, is an island country in Oceania. It consists of 33 atolls and coral islands dispersed across the central Pacific Ocean, from Banaba and the Gilbert Islands in Micronesia to most of the Phoenix and Line Islands in Polynesia.",
+   "wiki": "https://en.wikipedia.org/wiki/Kiribati",
+   "population": 134518,
+   "population_year": "2024",
+   "area": 811,
+   "capital": [
+    "South Tarawa"
+   ],
+   "languages": [
+    "English",
+    "Gilbertese"
+   ],
+   "currencies": [
+    "Australian dollar",
+    "Kiribati dollar"
+   ],
+   "state": "Taneti Maamau",
+   "state_title": "President",
+   "government": "Taneti Maamau",
+   "government_title": "President"
+  },
+  "Kuwait": {
+   "description": "Kuwait, officially the State of Kuwait, is a country in West Asia. With a coastline of approximately 500 km (311 mi), it is situated at the head of the Persian Gulf in the northeastern edge of the Arabian Peninsula, bordering Iraq to the north and Saudi Arabia to the south.",
+   "wiki": "https://en.wikipedia.org/wiki/Kuwait",
+   "population": 4300000,
+   "population_year": "2026",
+   "area": 17818,
+   "capital": [
+    "Kuwait City"
+   ],
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "Kuwaiti dinar"
+   ],
+   "state": "Mishal Al-Ahmad Al-Jaber Al-Sabah",
+   "state_title": "Emir",
+   "government": "Ahmad Al-Abdullah Al-Sabah",
+   "government_title": "Prime Minister"
+  },
+  "Kyrgyzstan": {
+   "description": "Kyrgyzstan, officially the Kyrgyz Republic, and formerly known as Kirghizia, is a landlocked country located in Central Asia, lying in the Tian Shan and Pamir mountain ranges. It is bordered by Kazakhstan to the north, Uzbekistan to the west, Tajikistan to the south, and China to the east and southeast.",
+   "wiki": "https://en.wikipedia.org/wiki/Kyrgyzstan",
+   "population": 7281800,
+   "population_year": "2025",
+   "area": 199951,
+   "capital": [
+    "Bishkek"
+   ],
+   "languages": [
+    "Kyrgyz"
+   ],
+   "currencies": [
+    "Kyrgyz som"
+   ],
+   "state": "Sadyr Japarov",
+   "state_title": "President",
+   "government": "Sadyr Japarov",
+   "government_title": "President"
+  },
+  "Laos": {
+   "description": "Laos, officially the Lao People's Democratic Republic (LPDR), is a country in Mainland Southeast Asia; it is the only landlocked country in Southeast Asia. It is bordered by Myanmar and China to the northwest, Vietnam to the east, Cambodia to the southeast, and Thailand to the west and southwest.",
+   "wiki": "https://en.wikipedia.org/wiki/Laos",
+   "population": 6858160,
+   "population_year": "2017",
+   "area": 236800,
+   "capital": [
+    "Vientiane"
+   ],
+   "languages": [
+    "Lao"
+   ],
+   "currencies": [
+    "Lao kip"
+   ],
+   "state": "Thongloun Sisoulith",
+   "state_title": "General Secretary of the People's Revolutionary Party",
+   "government": "Thongloun Sisoulith",
+   "government_title": "General Secretary of the People's Revolutionary Party"
+  },
+  "Latvia": {
+   "description": "Latvia, officially the Republic of Latvia, is a country in the Baltic region of northern Europe. It is one of the three Baltic states, along with Estonia to the north and Lithuania to the south. It borders Russia to the east and Belarus to the southeast and shares a maritime border with Sweden to the west.",
+   "wiki": "https://en.wikipedia.org/wiki/Latvia",
+   "population": 1845096,
+   "population_year": "2026",
+   "area": 64594,
+   "capital": [
+    "Riga"
+   ],
+   "languages": [
+    "Latvian"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Edgars Rinkēvičs",
+   "state_title": "President",
+   "government": "Andris Kulbergs",
+   "government_title": "Prime Minister"
+  },
+  "Lebanon": {
+   "description": "Lebanon, officially the Lebanese Republic, is a country in the Levant region of West Asia.",
+   "wiki": "https://en.wikipedia.org/wiki/Lebanon",
+   "population": 5300000,
+   "population_year": "2026",
+   "area": 10452,
+   "capital": [
+    "Beirut"
+   ],
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "Lebanese pound"
+   ],
+   "state": "Joseph Aoun",
+   "state_title": "President",
+   "government": "Nawaf Salam",
+   "government_title": "Prime Minister"
+  },
+  "Lesotho": {
+   "description": "Lesotho ( lih-SOO-too; Sotho pronunciation: [lɪˈsʊːtʰʊ]), officially the Kingdom of Lesotho, is a landlocked country in Southern Africa. Surrounded by South Africa, it is the largest of the three sovereign, non-exclave enclaves in the world.",
+   "wiki": "https://en.wikipedia.org/wiki/Lesotho",
+   "population": 2233339,
+   "population_year": "2017",
+   "area": 30355,
+   "capital": [
+    "Maseru"
+   ],
+   "languages": [
+    "English",
+    "Sesotho"
+   ],
+   "currencies": [
+    "loti",
+    "rand"
+   ],
+   "state": "Letsie III",
+   "state_title": "King",
+   "government": "Sam Matekane",
+   "government_title": "Prime Minister"
+  },
+  "Liberia": {
+   "description": "Liberia, officially the Republic of Liberia, is a country on the West African coast. It is bordered by Sierra Leone to its northwest, Guinea to its north, Ivory Coast to its east, and the Atlantic Ocean to its south and southwest.",
+   "wiki": "https://en.wikipedia.org/wiki/Liberia",
+   "population": 5214030,
+   "population_year": "2021",
+   "area": 111369,
+   "capital": [
+    "Monrovia"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Liberian dollar"
+   ],
+   "state": "Joseph Boakai",
+   "state_title": "President",
+   "government": "Joseph Boakai",
+   "government_title": "President"
+  },
+  "Libya": {
+   "description": "Libya, officially the State of Libya, is a country in the Maghreb region of North Africa. It borders the Mediterranean Sea to the north, Egypt to the east, Sudan to the southeast, Chad to the south, Niger to the southwest, Algeria to the west, and Tunisia to the northwest.",
+   "wiki": "https://en.wikipedia.org/wiki/Libya",
+   "population": 9328631,
+   "population_year": "2026",
+   "area": 1759540,
+   "capital": [
+    "Tripoli"
+   ],
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "Libyan dinar"
+   ],
+   "state": "Mohamed al-Menfi",
+   "state_title": "Presidential Council",
+   "government": "Abdul Hamid Dbeibeh",
+   "government_title": "Prime Minister"
+  },
+  "Liechtenstein": {
+   "description": "Liechtenstein ( , LIK-tən-stine; German pronunciation: [ˈlɪçtn̩ʃtaɪn] ; Alemannic German: Liachtaschta), officially the Principality of Liechtenstein (Fürstentum Liechtenstein [ˈfʏʁstn̩tuːm ˈlɪçtn̩ʃtaɪn] ), is a doubly landlocked country in the Central European Alps.",
+   "wiki": "https://en.wikipedia.org/wiki/Liechtenstein",
+   "population": 38020,
+   "population_year": "2019",
+   "area": 160,
+   "capital": [
+    "Vaduz"
+   ],
+   "languages": [
+    "German"
+   ],
+   "currencies": [
+    "Swiss franc"
+   ],
+   "state": "Hans-Adam II",
+   "state_title": "Prince",
+   "government": "Brigitte Haas",
+   "government_title": "Prime Minister"
+  },
+  "Lithuania": {
+   "description": "Lithuania, officially the Republic of Lithuania, is a country in the Baltic region of Europe.",
+   "wiki": "https://en.wikipedia.org/wiki/Lithuania",
+   "population": 2860002,
+   "population_year": "2023",
+   "area": 65300,
+   "capital": [
+    "Vilnius"
+   ],
+   "languages": [
+    "Lithuanian"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Gitanas Nausėda",
+   "state_title": "President",
+   "government": "Mindaugas Sinkevičius",
+   "government_title": "Prime Minister"
+  },
+  "Luxembourg": {
+   "description": "Luxembourg, officially the Grand Duchy of Luxembourg, is a small landlocked country in Western Europe. It is bordered by Belgium to the west and north, Germany to the east, and France to the south.",
+   "wiki": "https://en.wikipedia.org/wiki/Luxembourg",
+   "population": 690959,
+   "population_year": "2026",
+   "area": 2593,
+   "capital": [
+    "Luxembourg"
+   ],
+   "languages": [
+    "French",
+    "German",
+    "Luxembourgish"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Guillaume V",
+   "state_title": "Grand Duke",
+   "government": "Luc Frieden",
+   "government_title": "Prime Minister"
+  },
+  "Macao S.A.R": {
+   "description": "Macau or Macao is a special administrative region of China. It consists of the Macau Peninsula, the islands of Taipa and Coloane, the Cotai reclamation zone between Taipa and Coloane, and several smaller islets. It borders Zhuhai to the north and west, and it lies west of Hong Kong, separated by the Pearl River estuary.",
+   "wiki": "https://en.wikipedia.org/wiki/Macau",
+   "population": 682100,
+   "population_year": "2021",
+   "area": 118,
+   "capital": [],
+   "languages": [
+    "Cantonese",
+    "Portuguese",
+    "Standard Chinese"
+   ],
+   "currencies": [
+    "Hong Kong dollar",
+    "Macanese pataca"
+   ]
+  },
+  "Madagascar": {
+   "description": "Madagascar, officially the Republic of Madagascar, is an island country in the Indian Ocean that includes the island of Madagascar and numerous smaller peripheral islands.",
+   "wiki": "https://en.wikipedia.org/wiki/Madagascar",
+   "population": 31964956,
+   "population_year": "2024",
+   "area": 587295,
+   "capital": [
+    "Antananarivo"
+   ],
+   "languages": [
+    "French",
+    "Malagasy"
+   ],
+   "currencies": [
+    "ariary"
+   ],
+   "state": "Michael Randrianirina",
+   "state_title": "Council of the Presidency for the Re-Foundation of the Republic",
+   "government": "Michael Randrianirina",
+   "government_title": "Council of the Presidency for the Re-Foundation of the Republic"
+  },
+  "Malawi": {
+   "description": "Malawi, officially the Republic of Malawi, is a landlocked country in Southeast Africa. It is bordered by Zambia to the west, Tanzania to the north and northeast, and Mozambique to the east, south, and southwest. Malawi spans over 118,484 km2 (45,747 sq mi) and has a population of 22,224,282 (as of July 2025).",
+   "wiki": "https://en.wikipedia.org/wiki/Malawi",
+   "population": 17563749,
+   "population_year": "2018",
+   "area": 118484,
+   "capital": [
+    "Lilongwe"
+   ],
+   "languages": [
+    "Chewa",
+    "English",
+    "Tumbuka"
+   ],
+   "currencies": [
+    "Malawian kwacha"
+   ],
+   "state": "Peter Mutharika",
+   "state_title": "President",
+   "government": "Peter Mutharika",
+   "government_title": "President"
+  },
+  "Malaysia": {
+   "description": "Malaysia is a country in Southeast Asia. It is a federal constitutional monarchy that consists of 13 states and three federal territories, separated by the South China Sea into two regions: Peninsular Malaysia on Mainland Southeast Asia and East Malaysia on the island of Borneo.",
+   "wiki": "https://en.wikipedia.org/wiki/Malaysia",
+   "population": 34231700,
+   "population_year": "2025",
+   "area": 330803,
+   "capital": [
+    "Kuala Lumpur"
+   ],
+   "languages": [
+    "Malay"
+   ],
+   "currencies": [
+    "Malaysian ringgit"
+   ],
+   "state": "Ibrahim Iskandar",
+   "state_title": "King",
+   "government": "Anwar Ibrahim",
+   "government_title": "Prime Minister"
+  },
+  "Maldives": {
+   "description": "The Maldives, officially the Republic of Maldives, and historically known as the Maldive Islands, is an archipelagic country in South Asia, located in the Indian Ocean, near the southeastern boundary of the Arabian Sea.",
+   "wiki": "https://en.wikipedia.org/wiki/Maldives",
+   "population": 436330,
+   "population_year": "2017",
+   "area": 298,
+   "capital": [
+    "Malé"
+   ],
+   "languages": [
+    "Maldivian"
+   ],
+   "currencies": [
+    "Maldivian rufiyaa"
+   ],
+   "state": "Mohamed Muizzu",
+   "state_title": "President",
+   "government": "Mohamed Muizzu",
+   "government_title": "President"
+  },
+  "Mali": {
+   "description": "Mali, officially the Republic of Mali, is a landlocked country in West Africa. It is the eighth-largest country in Africa and the 23rd largest country in the world, with an area of 1,240,192 square kilometres (478,841 sq mi).",
+   "wiki": "https://en.wikipedia.org/wiki/Mali",
+   "population": 22395489,
+   "population_year": "2022",
+   "area": 1241231,
+   "capital": [
+    "Bamako"
+   ],
+   "languages": [
+    "Bambara",
+    "Bobo",
+    "Bozo",
+    "Dogon",
+    "Fula",
+    "Hassaniya Arabic"
+   ],
+   "currencies": [
+    "West African CFA franc"
+   ],
+   "state": "Assimi Goita",
+   "state_title": "President",
+   "government": "Assimi Goita",
+   "government_title": "President"
+  },
+  "Malta": {
+   "description": "Malta, officially the Republic of Malta, is an island country located in the central Mediterranean Sea. It consists of a number of islands, of which Malta and Gozo are the two main ones, lying south of Italy, east of Tunisia, and north of Libya. Valletta is the country's capital.",
+   "wiki": "https://en.wikipedia.org/wiki/Malta",
+   "population": 553214,
+   "population_year": "2023",
+   "area": 316,
+   "capital": [
+    "Valletta"
+   ],
+   "languages": [
+    "English",
+    "Maltese"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Myriam Spiteri Debono",
+   "state_title": "President",
+   "government": "Robert Abela",
+   "government_title": "Prime Minister"
+  },
+  "Marshall Islands": {
+   "description": "The Marshall Islands, officially the Republic of the Marshall Islands, is an archipelagic country in Oceania. The sovereign state lies west of the International Date Line and north of the equator in the Micronesia region of the Northwestern Pacific Ocean.",
+   "wiki": "https://en.wikipedia.org/wiki/Marshall_Islands",
+   "population": 54366,
+   "population_year": "2023",
+   "area": 181,
+   "capital": [
+    "Majuro"
+   ],
+   "languages": [
+    "English",
+    "Marshallese"
+   ],
+   "currencies": [
+    "SOV",
+    "United States dollar"
+   ],
+   "state": "Hilda Heine",
+   "state_title": "President",
+   "government": "Hilda Heine",
+   "government_title": "President"
+  },
+  "Mauritania": {
+   "description": "Mauritania, officially the Islamic Republic of Mauritania, is a country in the Maghreb region of West Africa. It is bordered by the Atlantic Ocean to the west, Western Sahara to the north and northwest, Algeria to the northeast, Mali to the east and southeast, and Senegal to the southwest.",
+   "wiki": "https://en.wikipedia.org/wiki/Mauritania",
+   "population": 4900000,
+   "population_year": "2026",
+   "area": 1030700,
+   "capital": [
+    "Nouakchott"
+   ],
+   "languages": [
+    "Arabic",
+    "French"
+   ],
+   "currencies": [
+    "Mauritanian ouguiya"
+   ],
+   "state": "Mohamed Ould Ghazouani",
+   "state_title": "President",
+   "government": "Mokhtar Ould Djay",
+   "government_title": "Prime Minister"
+  },
+  "Mauritius": {
+   "description": "Mauritius, officially the Republic of Mauritius, is an island country in the Indian Ocean, located about 1,100 nautical miles (2,000 km; 1,300 mi) off the southeastern coast of Africa, east of Madagascar.",
+   "wiki": "https://en.wikipedia.org/wiki/Mauritius",
+   "population": 1264613,
+   "population_year": "2017",
+   "area": 2040,
+   "capital": [
+    "Port Louis"
+   ],
+   "languages": [
+    "English",
+    "French"
+   ],
+   "currencies": [
+    "Mauritian rupee"
+   ],
+   "state": "Dharam Gokhool",
+   "state_title": "President",
+   "government": "Navin Ramgoolam",
+   "government_title": "Prime Minister"
+  },
+  "Mexico": {
+   "description": "Mexico, officially the United Mexican States, is a country in North America.",
+   "wiki": "https://en.wikipedia.org/wiki/Mexico",
+   "population": 132274416,
+   "population_year": "2024",
+   "area": 1960647,
+   "capital": [
+    "Mexico City"
+   ],
+   "languages": [
+    "Nahuatl",
+    "Spanish",
+    "Yucatec Maya"
+   ],
+   "currencies": [
+    "peso"
+   ],
+   "state": "Claudia Sheinbaum",
+   "state_title": "President",
+   "government": "Claudia Sheinbaum",
+   "government_title": "President"
+  },
+  "Moldova": {
+   "description": "Moldova, officially the Republic of Moldova, is a landlocked country in Eastern Europe, with an area of 33,843 km2 (13,067 sq mi) and a population of 2.38 million. Moldova is bordered by Romania to the west and Ukraine to the north, east, and south.",
+   "wiki": "https://en.wikipedia.org/wiki/Moldova",
+   "population": 2409207,
+   "population_year": "2024",
+   "area": 33844,
+   "capital": [
+    "Chișinău"
+   ],
+   "languages": [
+    "Romanian"
+   ],
+   "currencies": [
+    "Moldovan leu"
+   ],
+   "state": "Maia Sandu",
+   "state_title": "President",
+   "government": "Vasile Tofan",
+   "government_title": "Prime Minister"
+  },
+  "Monaco": {
+   "description": "Monaco, officially the Principality of Monaco, is a sovereign city-state and microstate in Western Europe. Situated on the French Riviera, it is a semi-enclave bordered by France to the north, east, and west, with the Mediterranean Sea to the south; the Italian region of Liguria is about 15 km (9.3 mi) east.",
+   "wiki": "https://en.wikipedia.org/wiki/Monaco",
+   "population": 38857,
+   "population_year": "2025",
+   "area": 2,
+   "capital": [
+    "Monaco"
+   ],
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Albert II",
+   "state_title": "Sovereign Prince",
+   "government": "Christophe Mirmand",
+   "government_title": "Minister of State"
+  },
+  "Mongolia": {
+   "description": "Mongolia is a landlocked country in East Asia.",
+   "wiki": "https://en.wikipedia.org/wiki/Mongolia",
+   "population": 3409939,
+   "population_year": "2021",
+   "area": 1564116,
+   "capital": [
+    "Ulaanbaatar"
+   ],
+   "languages": [
+    "Mongolian"
+   ],
+   "currencies": [
+    "Mongolian tögrög"
+   ],
+   "state": "Sandagiin Byambatsogt",
+   "state_title": "Acting President",
+   "government": "Nyam-Osoryn Uchral",
+   "government_title": "Prime Minister"
+  },
+  "Montenegro": {
+   "description": "Montenegro is a country in Southeastern Europe, on the Balkan Peninsula. Its 25 municipalities have a total population of 633,158 people in an area of 13,883 km2 (5,360 sq mi).",
+   "wiki": "https://en.wikipedia.org/wiki/Montenegro",
+   "population": 617213,
+   "population_year": "2022",
+   "area": 13883,
+   "capital": [
+    "Podgorica"
+   ],
+   "languages": [
+    "Montenegrin"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Jakov Milatović",
+   "state_title": "President",
+   "government": "Milojko Spajić",
+   "government_title": "Prime Minister"
+  },
+  "Montserrat": {
+   "description": "Montserrat ( MONT-sə-RAT, locally ) is a British Overseas Territory in the Caribbean. It is part of the Leeward Islands, the northern portion of the Lesser Antilles chain of the West Indies. Montserrat is about 16 km (10 mi) long and 11 km (7 mi) wide, with roughly 40 km (25 mi) of coastline.",
+   "wiki": "https://en.wikipedia.org/wiki/Montserrat",
+   "population": 5440,
+   "population_year": "2023",
+   "area": 102,
+   "capital": [
+    "Brades",
+    "Plymouth"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Eastern Caribbean dollar"
+   ]
+  },
+  "Morocco": {
+   "description": "Morocco, officially the Kingdom of Morocco, is a country in North Africa.",
+   "wiki": "https://en.wikipedia.org/wiki/Morocco",
+   "population": 38300000,
+   "population_year": "2026",
+   "area": 446550,
+   "capital": [
+    "Rabat"
+   ],
+   "languages": [
+    "Arabic",
+    "Standard Moroccan Tamazight"
+   ],
+   "currencies": [
+    "Moroccan dirham"
+   ],
+   "state": "Mohammed VI",
+   "state_title": "King",
+   "government": "Fatima Ezzahra El Mansouri",
+   "government_title": "Prime Minister"
+  },
+  "Mozambique": {
+   "description": "Mozambique, officially the Republic of Mozambique, is a country in Southeast Africa bordered by the Indian Ocean to the east, Tanzania to the north, Malawi and Zambia to the northwest, Zimbabwe to the west, and Eswatini and South Africa to the south and southwest.",
+   "wiki": "https://en.wikipedia.org/wiki/Mozambique",
+   "population": 29668834,
+   "population_year": "2017",
+   "area": 801590,
+   "capital": [
+    "Maputo"
+   ],
+   "languages": [
+    "Portuguese"
+   ],
+   "currencies": [
+    "Mozambican metical"
+   ],
+   "state": "Daniel Chapo",
+   "state_title": "President",
+   "government": "Daniel Chapo",
+   "government_title": "President"
+  },
+  "Myanmar": {
+   "description": "Myanmar, officially the Republic of the Union of Myanmar and also referred to as Burma (the official English name until 1989), is a country in northwest Southeast Asia. It is the largest country by area in Mainland Southeast Asia and had a population of about 51 million at the time of 2024 census.",
+   "wiki": "https://en.wikipedia.org/wiki/Myanmar",
+   "population": 53370609,
+   "population_year": "2017",
+   "area": 676577,
+   "capital": [
+    "Naypyidaw"
+   ],
+   "languages": [
+    "Burmese"
+   ],
+   "currencies": [
+    "kyat"
+   ],
+   "state": "Min Aung Hlaing",
+   "state_title": "President",
+   "government": "Min Aung Hlaing",
+   "government_title": "President"
+  },
+  "Namibia": {
+   "description": "Namibia, officially the Republic of Namibia, is a country in Southern Africa.",
+   "wiki": "https://en.wikipedia.org/wiki/Namibia",
+   "population": 2533794,
+   "population_year": "2017",
+   "area": 825615,
+   "capital": [
+    "Windhoek"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Namibian dollar",
+    "rand"
+   ],
+   "state": "Netumbo Nandi-Ndaitwah",
+   "state_title": "President",
+   "government": "Netumbo Nandi-Ndaitwah",
+   "government_title": "President"
+  },
+  "Nauru": {
+   "description": "Nauru or Naoero () officially the Republic of Naoero (), is an island country in Oceania, in the South Pacific Ocean. It lies within the Micronesia region; its nearest neighbour, about 300 kilometres (190 mi) to the east, is Banaba, part of Kiribati. Yaren is its de facto capital.",
+   "wiki": "https://en.wikipedia.org/wiki/Nauru",
+   "population": 13650,
+   "population_year": "2017",
+   "area": 21,
+   "capital": [
+    "Yaren District"
+   ],
+   "languages": [
+    "English",
+    "Nauruan"
+   ],
+   "currencies": [
+    "Australian dollar"
+   ],
+   "state": "David Adeang",
+   "state_title": "President",
+   "government": "David Adeang",
+   "government_title": "President"
+  },
+  "Nepal": {
+   "description": "Nepal is a landlocked country in South Asia. It is mainly situated in the Himalayas, but also includes parts of the Indo-Gangetic Plain.",
+   "wiki": "https://en.wikipedia.org/wiki/Nepal",
+   "population": 29164578,
+   "population_year": "2021",
+   "area": 147181,
+   "capital": [
+    "Kathmandu"
+   ],
+   "languages": [
+    "Nepali"
+   ],
+   "currencies": [
+    "Nepalese rupee"
+   ],
+   "state": "Ram Chandra Paudel",
+   "state_title": "President",
+   "government": "Balen Shah",
+   "government_title": "Prime Minister"
+  },
+  "Netherlands": {
+   "description": "The Netherlands, also informally known as Holland, is a country in Northwestern Europe, with overseas territories in the Caribbean. It is the largest of the four constituent countries of the Kingdom of the Netherlands. The Netherlands consists of twelve provinces and three overseas special municipalities.",
+   "wiki": "https://en.wikipedia.org/wiki/Netherlands",
+   "population": 17942942,
+   "population_year": "2024",
+   "area": 37378,
+   "capital": [
+    "Amsterdam"
+   ],
+   "languages": [
+    "Dutch"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Willem-Alexander",
+   "state_title": "King",
+   "government": "Rob Jetten",
+   "government_title": "Prime Minister"
+  },
+  "New Caledonia": {
+   "description": "New Caledonia is a French territory consisting of a group of islands in the southwest Pacific Ocean, 220 km (140 mi) southwest of Vanuatu and 1,210 km (750 mi) east of Australia.",
+   "wiki": "https://en.wikipedia.org/wiki/New_Caledonia",
+   "population": 278500,
+   "population_year": "2017",
+   "area": 18576,
+   "capital": [
+    "Nouméa"
+   ],
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "CFP Franc"
+   ]
+  },
+  "New Zealand": {
+   "description": "New Zealand (NZ; Māori: Aotearoa, pronounced [aɔˈtɛaɾɔa] ) is an island country in the southwestern Pacific Ocean. It comprises two main landmasses—the North Island (Te Ika-a-Māui) and the South Island (Te Waipounamu)—and over 700 smaller islands.",
+   "wiki": "https://en.wikipedia.org/wiki/New_Zealand",
+   "population": 5307800,
+   "population_year": "2024",
+   "area": 268021,
+   "capital": [
+    "Wellington"
+   ],
+   "languages": [
+    "English",
+    "Māori",
+    "New Zealand Sign Language"
+   ],
+   "currencies": [
+    "New Zealand dollar"
+   ],
+   "state": "Charles III",
+   "state_title": "King",
+   "government": "Christopher Luxon",
+   "government_title": "Prime Minister"
+  },
+  "Nicaragua": {
+   "description": "Nicaragua, officially the Republic of Nicaragua, is a country in Central America, comprising 130,370 square kilometers (50,340 sq mi). With a population of 7,097,329 as of 2026, it is the third-most populous country in Central America after Guatemala and Honduras, and the largest by area in all of Central America.",
+   "wiki": "https://en.wikipedia.org/wiki/Nicaragua",
+   "population": 7005764,
+   "population_year": "2025",
+   "area": 120340,
+   "capital": [
+    "Managua"
+   ],
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "Nicaraguan córdoba"
+   ],
+   "state": "Daniel Ortega",
+   "state_title": "Co-Presidents",
+   "government": "Daniel Ortega",
+   "government_title": "Co-Presidents"
+  },
+  "Niger": {
+   "description": "Niger, officially the Republic of the Niger, is a landlocked country in West Africa. It is a unitary state bordered by Libya to the northeast, Chad to the east, Nigeria to the south, Benin and Burkina Faso to the southwest, Mali to the west and Algeria to the northwest.",
+   "wiki": "https://en.wikipedia.org/wiki/Niger",
+   "population": 21477348,
+   "population_year": "2017",
+   "area": 1267000,
+   "capital": [
+    "Niamey"
+   ],
+   "languages": [
+    "Hausa"
+   ],
+   "currencies": [
+    "West African CFA franc"
+   ],
+   "state": "Abdourahamane Tiani",
+   "state_title": "National Council for the Safeguard of the Homeland",
+   "government": "Abdourahamane Tiani",
+   "government_title": "National Council for the Safeguard of the Homeland"
+  },
+  "Nigeria": {
+   "description": "Nigeria, officially the Federal Republic of Nigeria, is a country in West Africa between the Sahel to the north and the Gulf of Guinea in the Atlantic Ocean to the south. It covers an area of 923,769 square kilometres (356,669 mi2).",
+   "wiki": "https://en.wikipedia.org/wiki/Nigeria",
+   "population": 211400708,
+   "population_year": "2021",
+   "area": 923768,
+   "capital": [
+    "Abuja"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "naira"
+   ],
+   "state": "Bola Tinubu",
+   "state_title": "President",
+   "government": "Bola Tinubu",
+   "government_title": "President"
+  },
+  "Niue": {
+   "description": "Niue is a self-governing island country in the South Pacific Ocean, in Polynesia, part of Oceania. Like the neighbouring Cook Islands, it is in free association with New Zealand. Its population is predominantly Polynesian.",
+   "wiki": "https://en.wikipedia.org/wiki/Niue",
+   "population": 1821,
+   "population_year": "2025",
+   "area": 260,
+   "capital": [
+    "Alofi"
+   ],
+   "languages": [
+    "English",
+    "Niuean"
+   ],
+   "currencies": [
+    "New Zealand dollar",
+    "Niue dollar"
+   ],
+   "state": "Charles III",
+   "state_title": "King",
+   "government": "Dalton Tagelagi",
+   "government_title": "Prime Minister"
+  },
+  "Norfolk Island": {
+   "description": "Norfolk Island (, NOR-fək or locally , NOR-fohk; Norf'k Ailen) is an external territory of Australia located in the Pacific Ocean between New Zealand and New Caledonia, 1,412 kilometres (877 mi) directly east of Australia's Evans Head and about 900 kilometres (560 mi) from Lord Howe Island.",
+   "wiki": "https://en.wikipedia.org/wiki/Norfolk_Island",
+   "population": 1748,
+   "population_year": "2016",
+   "area": 35,
+   "capital": [
+    "Kingston"
+   ],
+   "languages": [
+    "English",
+    "Norfuk"
+   ],
+   "currencies": [
+    "Australian dollar"
+   ]
+  },
+  "North Korea": {
+   "description": "North Korea, officially the Democratic People's Republic of Korea (DPRK), is a country in East Asia.",
+   "wiki": "https://en.wikipedia.org/wiki/North_Korea",
+   "population": 26418204,
+   "population_year": "2023",
+   "area": 120540,
+   "capital": [
+    "Pyongyang"
+   ],
+   "languages": [
+    "Korean",
+    "North Korean standard language"
+   ],
+   "currencies": [
+    "North Korean won"
+   ],
+   "state": "Kim Jong Un",
+   "state_title": "General Secretary of the Workers' Party",
+   "government": "Kim Jong Un",
+   "government_title": "General Secretary of the Workers' Party"
+  },
+  "North Macedonia": {
+   "description": "North Macedonia, officially the Republic of North Macedonia, is a landlocked country in Southeastern Europe. It shares borders with Greece to the south, Albania to the west, Bulgaria to the east, Kosovo to the northwest and Serbia to the north.",
+   "wiki": "https://en.wikipedia.org/wiki/North_Macedonia",
+   "population": 1836713,
+   "population_year": "2021",
+   "area": 25713,
+   "capital": [
+    "Skopje"
+   ],
+   "languages": [
+    "Albanian",
+    "Macedonian"
+   ],
+   "currencies": [
+    "Macedonian denar"
+   ],
+   "state": "Gordana Siljanovska-Davkova",
+   "state_title": "President",
+   "government": "Hristijan Mickoski",
+   "government_title": "Prime Minister"
+  },
+  "Northern Mariana Islands": {
+   "description": "The Northern Mariana Islands, officially the Commonwealth of the Northern Mariana Islands (CNMI), is an unincorporated territory and commonwealth of the United States consisting of the 14 northern islands of the Mariana Archipelago in the northwestern Pacific Ocean. The southernmost, Guam, is a separate U.S. territory.",
+   "wiki": "https://en.wikipedia.org/wiki/Northern_Mariana_Islands",
+   "population": 51475,
+   "population_year": "2022",
+   "area": 464,
+   "capital": [
+    "Saipan"
+   ],
+   "languages": [
+    "Carolinian",
+    "Chamorro",
+    "English"
+   ],
+   "currencies": [
+    "United States dollar"
+   ]
+  },
+  "Norway": {
+   "description": "Norway, officially the Kingdom of Norway, is a Nordic country comprising the western and northernmost parts of the Scandinavian Peninsula in Northern Europe, the remote Arctic island Jan Mayen and the archipelago of Svalbard.",
+   "wiki": "https://en.wikipedia.org/wiki/Norway",
+   "population": 5627400,
+   "population_year": "2026",
+   "area": 385207,
+   "capital": [
+    "Oslo"
+   ],
+   "languages": [
+    "Bokmål",
+    "Nynorsk",
+    "Sámi"
+   ],
+   "currencies": [
+    "Norwegian krone"
+   ],
+   "state": "Haakon VIII",
+   "state_title": "King",
+   "government": "Jonas Gahr Støre",
+   "government_title": "Prime Minister"
+  },
+  "Oman": {
+   "description": "Oman, officially the Sultanate of Oman, is a country in the southeastern Arabian Peninsula in West Asia. It shares land borders with Saudi Arabia, the United Arab Emirates, and Yemen, and maritime borders with Iran and Pakistan.",
+   "wiki": "https://en.wikipedia.org/wiki/Oman",
+   "population": 5100000,
+   "population_year": "2026",
+   "area": 309500,
+   "capital": [
+    "Muscat"
+   ],
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "Omani rial"
+   ],
+   "state": "Haitham bin Tariq",
+   "state_title": "Sultan"
+  },
+  "Pakistan": {
+   "description": "Pakistan, officially the Islamic Republic of Pakistan, is a country in South Asia. It is the fifth-most populous country, with a population of over 241.5 million, having the second-largest Muslim population in the world as of 2023.",
+   "wiki": "https://en.wikipedia.org/wiki/Pakistan",
+   "population": 255219554,
+   "population_year": "2025",
+   "area": 881913,
+   "capital": [
+    "Islamabad"
+   ],
+   "languages": [
+    "English",
+    "Urdu"
+   ],
+   "currencies": [
+    "Pakistani rupee"
+   ],
+   "state": "Asif Ali Zardari",
+   "state_title": "President",
+   "government": "Shehbaz Sharif",
+   "government_title": "Prime Minister"
+  },
+  "Palau": {
+   "description": "Palau, officially the Republic of Palau, is an island country located in the Micronesia subregion of Oceania in the western Pacific Ocean.",
+   "wiki": "https://en.wikipedia.org/wiki/Palau",
+   "population": 21729,
+   "population_year": "2017",
+   "area": 466,
+   "capital": [
+    "Ngerulmud"
+   ],
+   "languages": [
+    "English",
+    "Japanese",
+    "Palauan"
+   ],
+   "currencies": [
+    "United States dollar"
+   ],
+   "state": "Surangel Whipps Jr.",
+   "state_title": "President",
+   "government": "Surangel Whipps Jr.",
+   "government_title": "President"
+  },
+  "Palestine": {
+   "description": "Palestine, officially the State of Palestine, is a country in the Southern Levant region of West Asia. Situated between the Mediterranean Sea and Jordan River, it comprises the territories of the West Bank and the Gaza Strip, both of which are under occupation by Israel.",
+   "wiki": "https://en.wikipedia.org/wiki/Palestine",
+   "population": 5400000,
+   "population_year": "2026",
+   "area": 6020,
+   "capital": [
+    "East Jerusalem",
+    "Ramallah"
+   ],
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "new shekel"
+   ],
+   "state": "Mahmoud Abbas",
+   "state_title": "President",
+   "government": "Mohammad Mustafa",
+   "government_title": "Prime Minister"
+  },
+  "Panama": {
+   "description": "Panama, officially the Republic of Panama, is a country located at the southern end of Central America in North America, bordering South America. It is bordered by Costa Rica to the west, Colombia to the southeast, the Caribbean Sea to the north, and the Pacific Ocean to the south.",
+   "wiki": "https://en.wikipedia.org/wiki/Panama",
+   "population": 4570133,
+   "population_year": "2025",
+   "area": 74177,
+   "capital": [
+    "Panama City"
+   ],
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "Panamanian balboa",
+    "United States dollar"
+   ],
+   "state": "José Raúl Mulino",
+   "state_title": "President",
+   "government": "José Raúl Mulino",
+   "government_title": "President"
+  },
+  "Papua New Guinea": {
+   "description": "Papua New Guinea (PNG), officially the Independent State of Papua New Guinea, is an island nation in Oceania that comprises the eastern half of the island of New Guinea and offshore islands in Melanesia, a region of the southwestern Pacific Ocean north of Australia.",
+   "wiki": "https://en.wikipedia.org/wiki/Papua_New_Guinea",
+   "population": 8935000,
+   "population_year": "2020",
+   "area": 462840,
+   "capital": [
+    "Port Moresby"
+   ],
+   "languages": [
+    "English",
+    "Hiri Motu",
+    "Papua New Guinean Sign Language",
+    "Tok Pisin"
+   ],
+   "currencies": [
+    "kina"
+   ],
+   "state": "Charles III",
+   "state_title": "King",
+   "government": "James Marape",
+   "government_title": "Prime Minister"
+  },
+  "Paraguay": {
+   "description": "Paraguay, officially the Republic of Paraguay, is a landlocked country located in the central region of South America. It borders Bolivia to the northwest and north, Brazil to the northeast and east, and Argentina to the southeast, south, and west.",
+   "wiki": "https://en.wikipedia.org/wiki/Paraguay",
+   "population": 6811297,
+   "population_year": "2017",
+   "area": 406756,
+   "capital": [
+    "Asunción"
+   ],
+   "languages": [
+    "Guarani",
+    "Spanish"
+   ],
+   "currencies": [
+    "Paraguayan guaraní"
+   ],
+   "state": "Pedro Alliana",
+   "state_title": "President",
+   "government": "Pedro Alliana",
+   "government_title": "President"
+  },
+  "Peru": {
+   "description": "Peru, officially the Republic of Peru, is a country in western South America. It is bordered to the north by Ecuador and Colombia, to the east by Brazil, to the southeast by Bolivia, to the south by Chile, and to the south and west by the Pacific Ocean.",
+   "wiki": "https://en.wikipedia.org/wiki/Peru",
+   "population": 34157732,
+   "population_year": "2025",
+   "area": 1285216,
+   "capital": [
+    "Lima"
+   ],
+   "languages": [
+    "Aymara",
+    "Quechua",
+    "Spanish"
+   ],
+   "currencies": [
+    "Nuevo sol"
+   ],
+   "state": "Keiko Fujimori",
+   "state_title": "President",
+   "government": "Keiko Fujimori",
+   "government_title": "President"
+  },
+  "Philippines": {
+   "description": "The Philippines, officially the Republic of the Philippines, is an archipelagic country in Southeast Asia. Located in the western Pacific Ocean, it consists of about 7,641 islands, with a total area of about 300,000 square kilometers (120,000 sq mi).",
+   "wiki": "https://en.wikipedia.org/wiki/Philippines",
+   "population": 112729484,
+   "population_year": "2024",
+   "area": 343448,
+   "capital": [
+    "Manila"
+   ],
+   "languages": [
+    "English",
+    "Filipino",
+    "Taglish"
+   ],
+   "currencies": [
+    "Philippine peso"
+   ],
+   "state": "Bongbong Marcos",
+   "state_title": "President",
+   "government": "Bongbong Marcos",
+   "government_title": "President"
+  },
+  "Pitcairn Islands": {
+   "description": "The Pitcairn Islands ( PIT-kairn; Pitkern: Pitkern Ailen), officially Pitcairn, Henderson, Ducie and Oeno Islands, are a group of four volcanic islands in the southern Pacific Ocean that form the sole British Overseas Territory in the Pacific Ocean.",
+   "wiki": "https://en.wikipedia.org/wiki/Pitcairn_Islands",
+   "population": 47,
+   "population_year": "2021",
+   "area": 46,
+   "capital": [
+    "Adamstown"
+   ],
+   "languages": [
+    "English",
+    "Pitkern"
+   ],
+   "currencies": [
+    "New Zealand dollar",
+    "Pitcairn Islands dollar"
+   ]
+  },
+  "Poland": {
+   "description": "Poland, officially the Republic of Poland, is a country in Central Europe.",
+   "wiki": "https://en.wikipedia.org/wiki/Poland",
+   "population": 37563071,
+   "population_year": "2024",
+   "area": 312683,
+   "capital": [
+    "Warsaw"
+   ],
+   "languages": [
+    "Polish"
+   ],
+   "currencies": [
+    "złoty"
+   ],
+   "state": "Karol Nawrocki",
+   "state_title": "President",
+   "government": "Donald Tusk",
+   "government_title": "Prime Minister"
+  },
+  "Portugal": {
+   "description": "Portugal, officially the Portuguese Republic, is a country in Southwestern Europe. Mainland Portugal is located on the southwestern portion of the Iberian Peninsula, and bordered by Spain to the north and east. Portugal also includes the archipelagos of Madeira and the Azores in the Atlantic Ocean.",
+   "wiki": "https://en.wikipedia.org/wiki/Portugal",
+   "population": 10347892,
+   "population_year": "2021",
+   "area": 92225,
+   "capital": [
+    "Lisbon"
+   ],
+   "languages": [
+    "Portuguese"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "António José Seguro",
+   "state_title": "President",
+   "government": "Luís Montenegro",
+   "government_title": "Prime Minister"
+  },
+  "Puerto Rico": {
+   "description": "Puerto Rico (abbreviated PR), officially the Commonwealth of Puerto Rico, is a self-governing Caribbean archipelago organized as an unincorporated territory of the United States under the designation of commonwealth.",
+   "wiki": "https://en.wikipedia.org/wiki/Puerto_Rico",
+   "population": 3285874,
+   "population_year": "2020",
+   "area": 9104,
+   "capital": [
+    "San Juan"
+   ],
+   "languages": [
+    "English",
+    "Spanish"
+   ],
+   "currencies": [
+    "United States dollar"
+   ]
+  },
+  "Qatar": {
+   "description": "Qatar, officially the State of Qatar, is a country in West Asia. It occupies the Qatar Peninsula on the northeastern coast of the Arabian Peninsula in the Middle East; it shares its sole land border with Saudi Arabia to the south, with the rest of its territory surrounded by the Persian Gulf.",
+   "wiki": "https://en.wikipedia.org/wiki/Qatar",
+   "population": 2639211,
+   "population_year": "2017",
+   "area": 11437,
+   "capital": [
+    "Doha"
+   ],
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "Qatari riyal"
+   ],
+   "state": "Tamim bin Hamad Al Thani",
+   "state_title": "Emir",
+   "government": "Mohammed bin Abdulrahman bin Jassim Al Thani",
+   "government_title": "Prime Minister"
+  },
+  "Republic of Serbia": {
+   "description": "Serbia, officially the Republic of Serbia, is a landlocked country in Southeastern and Central Europe.",
+   "wiki": "https://en.wikipedia.org/wiki/Serbia",
+   "population": 6605168,
+   "population_year": "2024",
+   "area": 88499,
+   "capital": [
+    "Belgrade"
+   ],
+   "languages": [
+    "Serbian"
+   ],
+   "currencies": [
+    "Serbian dinar"
+   ],
+   "state": "Aleksandar Čupić",
+   "state_title": "Acting President",
+   "government": "Đuro Macut",
+   "government_title": "Prime Minister"
+  },
+  "Republic of the Congo": {
+   "description": "The Republic of the Congo, also commonly known as Congo-Brazzaville or simply Congo, is a country located on the western coast of Central Africa to the west of the Congo River.",
+   "wiki": "https://en.wikipedia.org/wiki/Republic_of_the_Congo",
+   "population": 6278845,
+   "population_year": "2024",
+   "area": 342000,
+   "capital": [
+    "Brazzaville"
+   ],
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "Central African CFA franc"
+   ],
+   "state": "Denis Sassou Nguesso",
+   "state_title": "President",
+   "government": "Anatole Collinet Makosso",
+   "government_title": "Prime Minister"
+  },
+  "Romania": {
+   "description": "Romania is a country in Central and Southeastern Europe. It lies on the lower course of the Danube, north of the Balkan Peninsula, and on the northwestern shore of the Black Sea.",
+   "wiki": "https://en.wikipedia.org/wiki/Romania",
+   "population": 19053815,
+   "population_year": "2022",
+   "area": 238397,
+   "capital": [
+    "Bucharest"
+   ],
+   "languages": [
+    "Romanian"
+   ],
+   "currencies": [
+    "Romanian leu"
+   ],
+   "state": "Nicușor Dan",
+   "state_title": "President",
+   "government": "Luca Niculescu",
+   "government_title": "Prime Minister"
+  },
+  "Russia": {
+   "description": "Russia, or the Russian Federation, is a country in Eastern Europe and North Asia. It is the largest country in the world, spanning eleven time zones and sharing land borders with fourteen countries.",
+   "wiki": "https://en.wikipedia.org/wiki/Russia",
+   "population": 146119928,
+   "population_year": "2025",
+   "area": 17098246,
+   "capital": [
+    "Moscow"
+   ],
+   "languages": [
+    "Russian"
+   ],
+   "currencies": [
+    "Russian ruble"
+   ],
+   "state": "Vladimir Putin",
+   "state_title": "President",
+   "government": "Mikhail Mishustin",
+   "government_title": "Prime Minister"
+  },
+  "Rwanda": {
+   "description": "Rwanda, officially the Republic of Rwanda, is a landlocked country in East Africa. Its geography is dominated by mountains in the west and savanna in the southeast.",
+   "wiki": "https://en.wikipedia.org/wiki/Rwanda",
+   "population": 14569341,
+   "population_year": "2025",
+   "area": 26338,
+   "capital": [
+    "Kigali"
+   ],
+   "languages": [
+    "English",
+    "French",
+    "Kinyarwanda",
+    "Swahili"
+   ],
+   "currencies": [
+    "Rwandan franc"
+   ],
+   "state": "Paul Kagame",
+   "state_title": "President",
+   "government": "Justin Nsengiyumva",
+   "government_title": "Prime Minister"
+  },
+  "Saint Barthelemy": {
+   "description": "Saint Barthélemy, officially the Territorial Collectivity of Saint Barthélemy, also known as St. Barts and St. Barths (English) or St. Barth (French), is an overseas collectivity of France in the Caribbean. The island lies about 30 kilometres (19 mi) southeast of the island of Saint Martin.",
+   "wiki": "https://en.wikipedia.org/wiki/Saint_Barth%C3%A9lemy",
+   "population": 10124,
+   "population_year": "2018",
+   "area": 25,
+   "capital": [
+    "Gustavia"
+   ],
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "euro"
+   ]
+  },
+  "Saint Helena": {
+   "description": "Saint Helena, Ascension and Tristan da Cunha is a British Overseas Territory located in the South Atlantic and consisting of the island of Saint Helena, Ascension Island, and the archipelago of Tristan da Cunha (including Gough Island).",
+   "wiki": "https://en.wikipedia.org/wiki/Saint_Helena%2C_Ascension_and_Tristan_da_Cunha",
+   "population": 5633,
+   "population_year": "2016",
+   "area": 394,
+   "capital": [
+    "Jamestown"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Saint Helena pound",
+    "pound sterling"
+   ]
+  },
+  "Saint Kitts and Nevis": {
+   "description": "Saint Kitts and Nevis (SKN), officially the Federation of Saint Kitts and Nevis, is an island country located in the Caribbean consisting of the two islands of Saint Kitts and Nevis, in the Leeward Islands chain of the Lesser Antilles.",
+   "wiki": "https://en.wikipedia.org/wiki/Saint_Kitts_and_Nevis",
+   "population": 46922,
+   "population_year": "2025",
+   "area": 272,
+   "capital": [
+    "Basseterre"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Eastern Caribbean dollar"
+   ],
+   "state": "Charles III",
+   "state_title": "King",
+   "government": "Terrance Drew",
+   "government_title": "Prime Minister"
+  },
+  "Saint Lucia": {
+   "description": "Saint Lucia (also written as St. Lucia) is an island country in the eastern and southern Caribbean. Part of the Windward Islands of the Lesser Antilles, it is located north/northeast of the island of Saint Vincent, northwest of Barbados and south of Martinique.",
+   "wiki": "https://en.wikipedia.org/wiki/Saint_Lucia",
+   "population": 167591,
+   "population_year": "2023",
+   "area": 617,
+   "capital": [
+    "Castries"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Eastern Caribbean dollar"
+   ],
+   "state": "Charles III",
+   "state_title": "King",
+   "government": "Philip J. Pierre",
+   "government_title": "Prime Minister"
+  },
+  "Saint Martin": {
+   "description": "The Collectivity of Saint Martin (French: Collectivité de Saint-Martin), commonly known as simply Saint Martin (Saint-Martin, [sɛ̃ maʁtɛ̃] ; also written as St. Martin), is an overseas collectivity of France in the West Indies in the Caribbean, on the northern half of the island of Saint Martin, as well as some smaller adjacent islands.",
+   "wiki": "https://en.wikipedia.org/wiki/Collectivity_of_Saint_Martin",
+   "population": 32358,
+   "population_year": "2020",
+   "area": 56,
+   "capital": [
+    "Marigot"
+   ],
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "euro"
+   ]
+  },
+  "Saint Pierre and Miquelon": {
+   "description": "Saint Pierre and Miquelon (, MEEK-ə-lon), officially the Territorial Collectivity of Saint Pierre and Miquelon (French: Collectivité territoriale de Saint-Pierre-et-Miquelon; pronounced [sɛ̃.pjɛ.ʁ‿e.mi.klɔ̃], Basque: Saint-Pierre eta Mikelune), is a self-governing territorial overseas collectivity of France in the northwestern Atlantic Ocean, located off the Canadian island of Newfoundland.",
+   "wiki": "https://en.wikipedia.org/wiki/Saint_Pierre_and_Miquelon",
+   "population": 5974,
+   "population_year": "2019",
+   "area": 242,
+   "capital": [
+    "Saint-Pierre"
+   ],
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "euro"
+   ]
+  },
+  "Saint Vincent and the Grenadines": {
+   "description": "Saint Vincent and the Grenadines, sometimes known simply as Saint Vincent, is an archipelagic country in the eastern Caribbean. It is located in the southeast Windward Islands of the Lesser Antilles, which lie in the West Indies, at the southern end of the eastern border between the Caribbean Sea and the Atlantic Ocean.",
+   "wiki": "https://en.wikipedia.org/wiki/Saint_Vincent_and_the_Grenadines",
+   "population": 100804,
+   "population_year": "2023",
+   "area": 389,
+   "capital": [
+    "Kingstown"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Eastern Caribbean dollar"
+   ],
+   "state": "Charles III",
+   "state_title": "King",
+   "government": "Godwin Friday",
+   "government_title": "Prime Minister"
+  },
+  "Samoa": {
+   "description": "Samoa, officially the Independent State of Samoa, is an island country in Polynesia, a part of Oceania, which is in the South Pacific Ocean.",
+   "wiki": "https://en.wikipedia.org/wiki/Samoa",
+   "population": 200010,
+   "population_year": "2021",
+   "area": 2842,
+   "capital": [
+    "Apia"
+   ],
+   "languages": [
+    "English",
+    "Samoan"
+   ],
+   "currencies": [
+    "Samoan tālā"
+   ],
+   "state": "Tuimalealiʻifano Vaʻaletoʻa Sualauvi II",
+   "state_title": "O le Ao o le Malo",
+   "government": "Laʻauli Leuatea Schmidt",
+   "government_title": "Prime Minister"
+  },
+  "San Marino": {
+   "description": "San Marino, officially the Republic of San Marino, is a landlocked country in Southern Europe, completely surrounded by Italy. Located on the northeastern slopes of the Apennine Mountains, it is the larger of two microstates within the Italian Peninsula, the other being Vatican City.",
+   "wiki": "https://en.wikipedia.org/wiki/San_Marino",
+   "population": 34167,
+   "population_year": "2026",
+   "area": 61,
+   "capital": [
+    "San Marino"
+   ],
+   "languages": [
+    "Italian"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Gerardo Giovagnoli",
+   "state_title": "Captains Regent"
+  },
+  "Saudi Arabia": {
+   "description": "Saudi Arabia, officially the Kingdom of Saudi Arabia (KSA), is the largest country in West Asia and covers most of the Arabian Peninsula. Spanning 2,149,690 square kilometers (830,000 square miles), it is the fifth-largest country in Asia and the twelfth-largest in the world.",
+   "wiki": "https://en.wikipedia.org/wiki/Saudi_Arabia",
+   "population": 33000000,
+   "population_year": "2018",
+   "area": 2250000,
+   "capital": [
+    "Riyadh"
+   ],
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "Saudi riyal"
+   ],
+   "state": "Mohammed bin Salman",
+   "state_title": "Crown Prince",
+   "government": "Mohammed bin Salman",
+   "government_title": "Crown Prince"
+  },
+  "Senegal": {
+   "description": "Senegal, officially the Republic of Senegal, is the westernmost country of mainland West Africa, situated along the Atlantic Ocean coast. It borders Mauritania to the north, Mali to the east, Guinea to the southeast and Guinea-Bissau to the southwest.",
+   "wiki": "https://en.wikipedia.org/wiki/Senegal",
+   "population": 18100000,
+   "population_year": "2026",
+   "area": 196722,
+   "capital": [
+    "Dakar"
+   ],
+   "languages": [
+    "Badyara",
+    "Balanta",
+    "French",
+    "Wolof"
+   ],
+   "currencies": [
+    "West African CFA franc"
+   ],
+   "state": "Bassirou Diomaye Faye",
+   "state_title": "President",
+   "government": "Ahmadou Al Aminou Lo",
+   "government_title": "Prime Minister"
+  },
+  "Seychelles": {
+   "description": "Seychelles ( , ; French: [sɛʃɛl] or [seʃɛl]), officially the Republic of Seychelles (French: République des Seychelles; Seychellois Creole: Repiblik Sesel), is an archipelagic country consisting of 115 islands in the Indian Ocean.",
+   "wiki": "https://en.wikipedia.org/wiki/Seychelles",
+   "population": 119773,
+   "population_year": "2023",
+   "area": 459,
+   "capital": [
+    "Victoria"
+   ],
+   "languages": [
+    "English",
+    "French",
+    "Seychellois Creole"
+   ],
+   "currencies": [
+    "Seychellois rupee"
+   ],
+   "state": "Patrick Herminie",
+   "state_title": "President",
+   "government": "Patrick Herminie",
+   "government_title": "President"
+  },
+  "Sierra Leone": {
+   "description": "Sierra Leone, officially the Republic of Sierra Leone, is a country on the west coast of West Africa. It is bordered to the southeast by Liberia and to the north by Guinea. Sierra Leone's land area is 73,252 km2 (28,283 sq mi). It has a tropical climate and environments ranging from savannahs to rainforests.",
+   "wiki": "https://en.wikipedia.org/wiki/Sierra_Leone",
+   "population": 7557212,
+   "population_year": "2017",
+   "area": 71740,
+   "capital": [
+    "Freetown"
+   ],
+   "languages": [
+    "English",
+    "Krio"
+   ],
+   "currencies": [
+    "leone"
+   ],
+   "state": "Julius Maada Bio",
+   "state_title": "President",
+   "government": "Julius Maada Bio",
+   "government_title": "President"
+  },
+  "Singapore": {
+   "description": "Singapore, officially the Republic of Singapore, is an island country and city-state in Southeast Asia. Its territory comprises a main island, over 60 satellite islands and islets, and one outlying islet.",
+   "wiki": "https://en.wikipedia.org/wiki/Singapore",
+   "population": 5866139,
+   "population_year": "2021",
+   "area": 719,
+   "capital": [
+    "Singapore"
+   ],
+   "languages": [
+    "English",
+    "Malay",
+    "Standard Chinese",
+    "Tamil"
+   ],
+   "currencies": [
+    "Singapore dollar"
+   ],
+   "state": "Tharman Shanmugaratnam",
+   "state_title": "President",
+   "government": "Lawrence Wong",
+   "government_title": "Prime Minister"
+  },
+  "Sint Maarten": {
+   "description": "Sint Maarten, officially the Country of Sint Maarten, is a constituent country of the Kingdom of the Netherlands located in the Caribbean region of North America.",
+   "wiki": "https://en.wikipedia.org/wiki/Sint_Maarten",
+   "population": 43847,
+   "population_year": "2020",
+   "area": 34,
+   "capital": [
+    "Philipsburg"
+   ],
+   "languages": [
+    "Dutch",
+    "English"
+   ],
+   "currencies": [
+    "Caribbean guilder"
+   ]
+  },
+  "Slovakia": {
+   "description": "Slovakia, officially the Slovak Republic, is a landlocked country in Central Europe. It is bordered by Poland to the north, Ukraine to the east, Hungary to the south, Austria to the west, and the Czech Republic to the northwest.",
+   "wiki": "https://en.wikipedia.org/wiki/Slovakia",
+   "population": 5409407,
+   "population_year": "2025",
+   "area": 49034,
+   "capital": [
+    "Bratislava"
+   ],
+   "languages": [
+    "Slovak"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Peter Pellegrini",
+   "state_title": "President",
+   "government": "Robert Fico",
+   "government_title": "Prime Minister"
+  },
+  "Slovenia": {
+   "description": "Slovenia, officially the Republic of Slovenia, is a country in Central Europe. It borders Italy to its west, Austria to its north, Hungary to its northeast, and Croatia to its south and southeast; its southwestern boundary consists of a 46.6-kilometre (29.0 mi) coastline on the Adriatic Sea.",
+   "wiki": "https://en.wikipedia.org/wiki/Slovenia",
+   "population": 2116972,
+   "population_year": "2022",
+   "area": 20271,
+   "capital": [
+    "Ljubljana"
+   ],
+   "languages": [
+    "Slovene"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Nataša Pirc Musar",
+   "state_title": "President",
+   "government": "Janez Janša",
+   "government_title": "Prime Minister"
+  },
+  "Solomon Islands": {
+   "description": "Solomon Islands is an archipelagic country consisting of six major islands and over 1,000 smaller islands in Melanesia, Oceania, to the north-east of Australia.",
+   "wiki": "https://en.wikipedia.org/wiki/Solomon_Islands",
+   "population": 611343,
+   "population_year": "2017",
+   "area": 28400,
+   "capital": [
+    "Honiara"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Solomon Islands dollar"
+   ],
+   "state": "Charles III",
+   "state_title": "King",
+   "government": "Matthew Wale",
+   "government_title": "Prime Minister"
+  },
+  "Somalia": {
+   "description": "Somalia, officially the Federal Republic of Somalia, is the easternmost country in continental Africa. Stretching across the Horn of Africa, it borders Ethiopia to the west, Djibouti to the northwest, Kenya to the southwest, the Gulf of Aden to the north, and the Indian Ocean to the east.",
+   "wiki": "https://en.wikipedia.org/wiki/Somalia",
+   "population": 18100000,
+   "population_year": "2026",
+   "area": 637657,
+   "capital": [
+    "Mogadishu"
+   ],
+   "languages": [
+    "Arabic",
+    "Somali"
+   ],
+   "currencies": [
+    "Somali shilling"
+   ],
+   "state": "Hassan Sheikh Mohamud",
+   "state_title": "President",
+   "government": "Hamza Abdi Barre",
+   "government_title": "Prime Minister"
+  },
+  "South Africa": {
+   "description": "South Africa, officially the Republic of South Africa (RSA) and colloquially known as Mzansi (), is the southernmost country in Africa.",
+   "wiki": "https://en.wikipedia.org/wiki/South_Africa",
+   "population": 62027503,
+   "population_year": "2022",
+   "area": 1220813,
+   "capital": [
+    "Bloemfontein",
+    "Cape Town",
+    "Pretoria"
+   ],
+   "languages": [
+    "Afrikaans",
+    "English",
+    "Northern Sotho",
+    "Sesotho",
+    "South African Sign Language",
+    "Southern Ndebele"
+   ],
+   "currencies": [
+    "rand"
+   ],
+   "state": "Cyril Ramaphosa",
+   "state_title": "President",
+   "government": "Cyril Ramaphosa",
+   "government_title": "President"
+  },
+  "South Korea": {
+   "description": "South Korea, officially the Republic of Korea (ROK), is a country in East Asia. It extends over the southern half of the Korean Peninsula and includes the adjacent islands. It borders North Korea to its north along the Korean Demilitarized Zone, with the Yellow Sea to the west and the Sea of Japan to the east.",
+   "wiki": "https://en.wikipedia.org/wiki/South_Korea",
+   "population": 51628117,
+   "population_year": "2022",
+   "area": 100295,
+   "capital": [
+    "Seoul"
+   ],
+   "languages": [
+    "Korean",
+    "Korean Sign Language"
+   ],
+   "currencies": [
+    "won"
+   ],
+   "state": "Lee Jae Myung",
+   "state_title": "President",
+   "government": "Lee Jae Myung",
+   "government_title": "President"
+  },
+  "South Sudan": {
+   "description": "South Sudan (), officially the Republic of South Sudan (RoSS), is a landlocked country in East Africa. It is bordered by Sudan to the north, Ethiopia to the east, Kenya to the southeast, Uganda to the south, the Democratic Republic of the Congo to the southwest, and the Central African Republic to the west.",
+   "wiki": "https://en.wikipedia.org/wiki/South_Sudan",
+   "population": 12575714,
+   "population_year": "2017",
+   "area": 644329,
+   "capital": [
+    "Juba"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "South Sudanese pound"
+   ],
+   "state": "Salva Kiir",
+   "state_title": "President",
+   "government": "Salva Kiir",
+   "government_title": "President"
+  },
+  "Spain": {
+   "description": "Spain, officially the Kingdom of Spain, is a country in Southern and Western Europe with territories in North Africa.",
+   "wiki": "https://en.wikipedia.org/wiki/Spain",
+   "population": 48592909,
+   "population_year": "2024",
+   "area": 505990,
+   "capital": [
+    "Madrid"
+   ],
+   "languages": [
+    "Spanish"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Felipe VI",
+   "state_title": "King",
+   "government": "Pedro Sánchez",
+   "government_title": "Prime Minister"
+  },
+  "Sri Lanka": {
+   "description": "Sri Lanka, officially the Democratic Socialist Republic of Sri Lanka, formerly known as Ceylon, is an island country in South Asia. It is located in the Indian Ocean, southwest of the Bay of Bengal, and is separated from India by the Gulf of Mannar and the Palk Strait.",
+   "wiki": "https://en.wikipedia.org/wiki/Sri_Lanka",
+   "population": 22037000,
+   "population_year": "2023",
+   "area": 65610,
+   "capital": [
+    "Colombo",
+    "Sri Jayawardenepura Kotte"
+   ],
+   "languages": [
+    "Sinhala",
+    "Tamil"
+   ],
+   "currencies": [
+    "Sri Lankan rupee"
+   ],
+   "state": "Anura Kumara Dissanayake",
+   "state_title": "President",
+   "government": "Anura Kumara Dissanayake",
+   "government_title": "President"
+  },
+  "Sudan": {
+   "description": "Sudan, officially the Republic of the Sudan, is a country in Northeast Africa. It borders the Central African Republic to the southwest, Chad to the west, Libya to the northwest, Egypt to the north, the Red Sea to the east, Eritrea and Ethiopia to the southeast, and South Sudan to the south.",
+   "wiki": "https://en.wikipedia.org/wiki/Sudan",
+   "population": 48945000,
+   "population_year": "2025",
+   "area": 1878000,
+   "capital": [
+    "Khartoum"
+   ],
+   "languages": [
+    "Arabic",
+    "English"
+   ],
+   "currencies": [
+    "Sudanese pound"
+   ],
+   "government": "Kamil Idris",
+   "government_title": "Prime Minister"
+  },
+  "Suriname": {
+   "description": "Suriname, officially the Republic of Suriname, is a country in northern South America, also considered part of the Caribbean region. Situated slightly north of the equator, over 95% of its territory is covered by rainforest, the second-highest proportion of forest cover in the world.",
+   "wiki": "https://en.wikipedia.org/wiki/Suriname",
+   "population": 563402,
+   "population_year": "2017",
+   "area": 163270,
+   "capital": [
+    "Paramaribo"
+   ],
+   "languages": [
+    "Dutch"
+   ],
+   "currencies": [
+    "Surinamese dollar"
+   ],
+   "state": "Jennifer Geerlings-Simons",
+   "state_title": "President",
+   "government": "Jennifer Geerlings-Simons",
+   "government_title": "President"
+  },
+  "Sweden": {
+   "description": "Sweden, formally the Kingdom of Sweden, is a Nordic country located on the Scandinavian Peninsula in Northern Europe. It borders Norway to the west and north, Finland to the east, and shares a maritime border with Denmark to the south.",
+   "wiki": "https://en.wikipedia.org/wiki/Sweden",
+   "population": 10609460,
+   "population_year": "2025",
+   "area": 447425,
+   "capital": [
+    "Stockholm"
+   ],
+   "languages": [
+    "Swedish"
+   ],
+   "currencies": [
+    "Swedish krona"
+   ],
+   "state": "Carl XVI Gustaf",
+   "state_title": "King",
+   "government": "Ulf Kristersson",
+   "government_title": "Prime Minister"
+  },
+  "Switzerland": {
+   "description": "Switzerland, officially the Swiss Confederation, is a landlocked country located at the intersection of Central, Western, and Southern Europe. It is bordered by Germany to the north, France to the west, Austria and Liechtenstein to the east, and Italy to the south.",
+   "wiki": "https://en.wikipedia.org/wiki/Switzerland",
+   "population": 9104063,
+   "population_year": "2025",
+   "area": 41291,
+   "capital": [
+    "Bern"
+   ],
+   "languages": [
+    "French",
+    "German",
+    "Italian",
+    "Romansh"
+   ],
+   "currencies": [
+    "Swiss franc"
+   ]
+  },
+  "Syria": {
+   "description": "Syria, officially the Syrian Arab Republic, is a country in West Asia, located in the Eastern Mediterranean and the Levant. It borders the Mediterranean Sea to the west, Turkey to the north and northwest, Iraq to the east and southeast, Jordan to the south, and Israel and Lebanon to the southwest.",
+   "wiki": "https://en.wikipedia.org/wiki/Syria",
+   "population": 23000000,
+   "population_year": "2026",
+   "area": 185180,
+   "capital": [
+    "Damascus"
+   ],
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "Syrian pound"
+   ],
+   "state": "Ahmed al-Sharaa",
+   "state_title": "President",
+   "government": "Ahmed al-Sharaa",
+   "government_title": "President"
+  },
+  "São Tomé and Principe": {
+   "description": "São Tomé and Príncipe, officially the Democratic Republic of Sao Tome and Principe, is an island country in the Gulf of Guinea, off the western equatorial coast of Central Africa.",
+   "wiki": "https://en.wikipedia.org/wiki/S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+   "population": 204327,
+   "population_year": "2017",
+   "area": 1001,
+   "capital": [
+    "São Tomé"
+   ],
+   "languages": [
+    "Portuguese"
+   ],
+   "currencies": [
+    "São Tomé and Príncipe dobra"
+   ],
+   "state": "Carlos Vila Nova",
+   "state_title": "President",
+   "government": "Américo Ramos",
+   "government_title": "Prime Minister"
+  },
+  "Taiwan": {
+   "description": "Taiwan, officially the Republic of China (ROC), is a country in East Asia.",
+   "wiki": "https://en.wikipedia.org/wiki/Taiwan",
+   "population": 23262544,
+   "population_year": "2026",
+   "area": 36197,
+   "capital": [
+    "Taipei"
+   ],
+   "languages": [
+    "Amis",
+    "Atayal",
+    "Bunun",
+    "Kanakanavu",
+    "Kavalan",
+    "Kinmen dialect"
+   ],
+   "currencies": [
+    "New Taiwan dollar"
+   ],
+   "state": "Lai Ching-te",
+   "state_title": "President",
+   "government": "Cho Jung-tai",
+   "government_title": "Premier"
+  },
+  "Tajikistan": {
+   "description": "Tajikistan, officially the Republic of Tajikistan, is a landlocked country in Central Asia. Tajikistan borders Afghanistan to the south, Uzbekistan to the west, Kyrgyzstan to the north, and China to the east; it is narrowly separated from Pakistan by Afghanistan's Wakhan Corridor.",
+   "wiki": "https://en.wikipedia.org/wiki/Tajikistan",
+   "population": 9504000,
+   "population_year": "2021",
+   "area": 143100,
+   "capital": [
+    "Dushanbe"
+   ],
+   "languages": [
+    "Tajik"
+   ],
+   "currencies": [
+    "Tajikistani somoni"
+   ],
+   "state": "Emomali Rahmon",
+   "state_title": "President",
+   "government": "Qohir Rasulzoda",
+   "government_title": "Prime Minister"
+  },
+  "Thailand": {
+   "description": "Thailand, officially the Kingdom of Thailand, and formerly known as Siam, is a country located in Mainland Southeast Asia. It shares land borders with Myanmar to the west and northwest, Laos to the east and northeast, Cambodia to the southeast, and Malaysia to the south.",
+   "wiki": "https://en.wikipedia.org/wiki/Thailand",
+   "population": 66188503,
+   "population_year": "2017",
+   "area": 513120,
+   "capital": [
+    "Bangkok"
+   ],
+   "languages": [
+    "Thai"
+   ],
+   "currencies": [
+    "baht"
+   ],
+   "state": "Vajiralongkorn",
+   "state_title": "King",
+   "government": "Anutin Charnvirakul",
+   "government_title": "Prime Minister"
+  },
+  "The Bahamas": {
+   "description": "The Bahamas, officially the Commonwealth of The Bahamas, is an archipelagic country in the Caribbean located within the Lucayan Archipelago in the Atlantic Ocean.",
+   "wiki": "https://en.wikipedia.org/wiki/The_Bahamas",
+   "population": 399440,
+   "population_year": "2023",
+   "area": 13878,
+   "capital": [
+    "Nassau"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Bahamian dollar"
+   ],
+   "state": "Charles III",
+   "state_title": "King",
+   "government": "Philip Davis",
+   "government_title": "Prime Minister"
+  },
+  "Togo": {
+   "description": "Togo, officially the Togolese Republic, is a country in West Africa. It is bordered by Ghana to the west, Benin to the east and Burkina Faso to the north. It extends north from the Gulf of Guinea (where its capital Lomé is located) to the Burkina Faso–Togo border.",
+   "wiki": "https://en.wikipedia.org/wiki/Togo",
+   "population": 12400000,
+   "population_year": "2026",
+   "area": 56785,
+   "capital": [
+    "Lomé"
+   ],
+   "languages": [
+    "French"
+   ],
+   "currencies": [
+    "West African CFA franc"
+   ],
+   "state": "Jean-Lucien Savi de Tové",
+   "state_title": "President",
+   "government": "Faure Gnassingbé",
+   "government_title": "Prime Minister"
+  },
+  "Tonga": {
+   "description": "Tonga, officially the Kingdom of Tonga, is an island country in Polynesia, part of Oceania. The country has 171 islands, of which 45 are inhabited. Its total surface area is about 750 km2 (290 sq mi), scattered over 700,000 km2 (270,000 sq mi) in the southern Pacific Ocean.",
+   "wiki": "https://en.wikipedia.org/wiki/Tonga",
+   "population": 105697,
+   "population_year": "2020",
+   "area": 749,
+   "capital": [
+    "Nukuʻalofa"
+   ],
+   "languages": [
+    "English",
+    "Tongan"
+   ],
+   "currencies": [
+    "Tongan paʻanga"
+   ],
+   "state": "Tupou VI",
+   "state_title": "King",
+   "government": "Fatafehi Fakafānua",
+   "government_title": "Prime Minister"
+  },
+  "Trinidad and Tobago": {
+   "description": "Trinidad and Tobago, officially the Republic of Trinidad and Tobago, is the southernmost archipelagic country in the Caribbean, comprising the main islands of Trinidad and Tobago, along with several smaller islets. The capital city is Port of Spain, while its largest and most populous municipality is Chaguanas.",
+   "wiki": "https://en.wikipedia.org/wiki/Trinidad_and_Tobago",
+   "population": 1369125,
+   "population_year": "2017",
+   "area": 5128,
+   "capital": [
+    "Port of Spain"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Trinidad and Tobago dollar"
+   ],
+   "state": "Christine Kangaloo",
+   "state_title": "President",
+   "government": "Kamla Persad-Bissessar",
+   "government_title": "Prime Minister"
+  },
+  "Tunisia": {
+   "description": "Tunisia, officially the Republic of Tunisia, is a country in the Maghreb region of North Africa. It is bordered by Algeria to the west and southwest, Libya to the southeast, and the Mediterranean Sea to the north and east.",
+   "wiki": "https://en.wikipedia.org/wiki/Tunisia",
+   "population": 37100000,
+   "population_year": "2026",
+   "area": 163610,
+   "capital": [
+    "Tunis"
+   ],
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "Tunisian dinar"
+   ],
+   "state": "Kais Saied",
+   "state_title": "President",
+   "government": "Sara Zaafarani",
+   "government_title": "Prime Minister"
+  },
+  "Turkey": {
+   "description": "Turkey, officially the Republic of Türkiye, is a country mainly located in Anatolia in West Asia, with a smaller part called East Thrace in Southeast Europe.",
+   "wiki": "https://en.wikipedia.org/wiki/Turkey",
+   "population": 85372377,
+   "population_year": "2023",
+   "area": 783562,
+   "capital": [
+    "Ankara"
+   ],
+   "languages": [
+    "Turkish"
+   ],
+   "currencies": [
+    "Turkish lira"
+   ],
+   "state": "Recep Tayyip Erdoğan",
+   "state_title": "President",
+   "government": "Recep Tayyip Erdoğan",
+   "government_title": "President"
+  },
+  "Turkmenistan": {
+   "description": "Turkmenistan, historically also known as Turkmenia, is a landlocked country in Central Asia, bordered by Kazakhstan and Uzbekistan to the north, Afghanistan to the southeast, Iran to the south and southwest, and the Caspian Sea to the west. It is one of six independent Turkic states.",
+   "wiki": "https://en.wikipedia.org/wiki/Turkmenistan",
+   "population": 6117933,
+   "population_year": "2021",
+   "area": 491210,
+   "capital": [
+    "Ashgabat"
+   ],
+   "languages": [
+    "Turkmen"
+   ],
+   "currencies": [
+    "Turkmenistan new manat"
+   ],
+   "state": "Gurbanguly Berdimuhamedow",
+   "state_title": "People's Council",
+   "government": "Gurbanguly Berdimuhamedow",
+   "government_title": "People's Council"
+  },
+  "Turks and Caicos Islands": {
+   "description": "Turks and Caicos Islands ( and ) is a British Overseas Territory consisting of the larger Caicos Islands and smaller Turks Islands, two groups of tropical islands in the Lucayan Archipelago of the Atlantic Ocean and northern West Indies. They are known primarily for tourism and as an offshore financial centre.",
+   "wiki": "https://en.wikipedia.org/wiki/Turks_and_Caicos_Islands",
+   "population": 44542,
+   "population_year": "2020",
+   "area": 417,
+   "capital": [
+    "Cockburn Town"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "United States dollar"
+   ]
+  },
+  "Tuvalu": {
+   "description": "Tuvalu ( too-VAH-loo) is an archipelagic country in the Polynesian sub-region of Oceania in the Pacific Ocean, about midway between Hawaii and Australia.",
+   "wiki": "https://en.wikipedia.org/wiki/Tuvalu",
+   "population": 10643,
+   "population_year": "2022",
+   "area": 26,
+   "capital": [
+    "Funafuti"
+   ],
+   "languages": [
+    "English",
+    "Tuvaluan"
+   ],
+   "currencies": [
+    "Australian dollar",
+    "Tuvaluan dollar"
+   ],
+   "state": "Charles III",
+   "state_title": "King",
+   "government": "Feleti Teo",
+   "government_title": "Prime Minister"
+  },
+  "Uganda": {
+   "description": "Uganda, officially the Republic of Uganda, and historically known as the Pearl of Africa is a landlocked country in East Africa. It is bordered to the east by Kenya, to the north by South Sudan, to the west by the Democratic Republic of the Congo, to the south-west by Rwanda, and to the south by Tanzania.",
+   "wiki": "https://en.wikipedia.org/wiki/Uganda",
+   "population": 47123531,
+   "population_year": "2021",
+   "area": 241038,
+   "capital": [
+    "Kampala"
+   ],
+   "languages": [
+    "English",
+    "Swahili"
+   ],
+   "currencies": [
+    "Ugandan shilling"
+   ],
+   "state": "Yoweri Museveni",
+   "state_title": "President",
+   "government": "Yoweri Museveni",
+   "government_title": "President"
+  },
+  "Ukraine": {
+   "description": "Ukraine is a country in Eastern Europe. It is the second-largest country in Europe after Russia, which borders it to the east and northeast.",
+   "wiki": "https://en.wikipedia.org/wiki/Ukraine",
+   "population": 41167335,
+   "population_year": "2022",
+   "area": 603550,
+   "capital": [
+    "Kyiv"
+   ],
+   "languages": [
+    "Ukrainian"
+   ],
+   "currencies": [
+    "hryvnia"
+   ],
+   "state": "Volodymyr Zelenskyy",
+   "state_title": "President",
+   "government": "Serhii Koretskyi",
+   "government_title": "Prime Minister"
+  },
+  "United Arab Emirates": {
+   "description": "The United Arab Emirates (UAE), also known simply as the Emirates, is a country in West Asia, situated at the eastern end of the Arabian Peninsula. It is a federal semi-constitutional monarchy made up of seven emirates, with Abu Dhabi serving as its national capital.",
+   "wiki": "https://en.wikipedia.org/wiki/United_Arab_Emirates",
+   "population": 10100000,
+   "population_year": "2026",
+   "area": 83600,
+   "capital": [
+    "Abu Dhabi"
+   ],
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "United Arab Emirates dirham"
+   ],
+   "state": "Mohamed bin Zayed Al Nahyan",
+   "state_title": "President",
+   "government": "Mohammed bin Rashid Al Maktoum",
+   "government_title": "Prime Minister"
+  },
+  "United Kingdom": {
+   "description": "The United Kingdom of Great Britain and Northern Ireland, commonly known as the United Kingdom (UK) or Britain, is an island country in Northwestern Europe, off the coast of the continental mainland. It comprises England, Scotland, Wales and Northern Ireland, with a population of over 69 million in 2025.",
+   "wiki": "https://en.wikipedia.org/wiki/United_Kingdom",
+   "population": 67326569,
+   "population_year": "2021",
+   "area": 242495,
+   "capital": [
+    "London"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "pound sterling"
+   ],
+   "state": "Charles III",
+   "state_title": "King",
+   "government": "Andy Burnham",
+   "government_title": "Prime Minister"
+  },
+  "United Republic of Tanzania": {
+   "description": "Tanzania, officially the United Republic of Tanzania, is a country in East Africa within the African Great Lakes region.",
+   "wiki": "https://en.wikipedia.org/wiki/Tanzania",
+   "population": 61741120,
+   "population_year": "2022",
+   "area": 947303,
+   "capital": [
+    "Dodoma"
+   ],
+   "languages": [
+    "English",
+    "Swahili"
+   ],
+   "currencies": [
+    "Tanzanian shilling"
+   ],
+   "state": "Samia Suluhu Hassan",
+   "state_title": "President",
+   "government": "Samia Suluhu Hassan",
+   "government_title": "President"
+  },
+  "United States Minor Outlying Islands": {
+   "description": "The United States Minor Outlying Islands is a statistical designation applying to the minor outlying islands and groups of islands that comprise eight United States insular areas and territories in the Pacific Ocean (Baker Island, Howland Island, Jarvis Island, Johnston Atoll, Kingman Reef, Midway Atoll, Palmyra Atoll, and Wake Island) and one in the Caribbean Sea (Navassa Island).",
+   "wiki": "https://en.wikipedia.org/wiki/United_States_Minor_Outlying_Islands",
+   "population": 190,
+   "population_year": "2010",
+   "area": 34,
+   "capital": [],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "United States dollar"
+   ]
+  },
+  "United States Virgin Islands": {
+   "description": "The United States Virgin Islands, officially the Virgin Islands of the United States, is a Caribbean unincorporated territory of the United States. The islands are geographically part of the Virgin Islands archipelago and are located in the Leeward Islands of the Lesser Antilles. The islands have a tropical climate.",
+   "wiki": "https://en.wikipedia.org/wiki/United_States_Virgin_Islands",
+   "population": 104917,
+   "population_year": "2023",
+   "area": 346,
+   "capital": [
+    "Charlotte Amalie"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "United States dollar"
+   ]
+  },
+  "United States of America": {
+   "description": "The United States of America (USA), also known as the United States (U.S.) or America, is a country primarily located in North America.",
+   "wiki": "https://en.wikipedia.org/wiki/United_States",
+   "population": 340110988,
+   "population_year": "2024",
+   "area": 9833517,
+   "capital": [
+    "Washington, D.C."
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "United States dollar"
+   ],
+   "state": "Donald Trump",
+   "state_title": "President",
+   "government": "Donald Trump",
+   "government_title": "President"
+  },
+  "Uruguay": {
+   "description": "Uruguay, officially the Oriental Republic of Uruguay, is a country in southeastern South America. It shares borders with Argentina to its west and southwest and Brazil to its north and northeast, while bordering the Río de la Plata to the south and the Atlantic Ocean to the southeast.",
+   "wiki": "https://en.wikipedia.org/wiki/Uruguay",
+   "population": 3444263,
+   "population_year": "2023",
+   "area": 176215,
+   "capital": [
+    "Montevideo"
+   ],
+   "languages": [],
+   "currencies": [
+    "Uruguayan peso"
+   ],
+   "state": "Yamandú Orsi",
+   "state_title": "President",
+   "government": "Yamandú Orsi",
+   "government_title": "President"
+  },
+  "Uzbekistan": {
+   "description": "Uzbekistan, officially the Republic of Uzbekistan, is a doubly landlocked country in Central Asia. It is bordered by Kazakhstan to the north, Kyrgyzstan to the northeast, Tajikistan to the southeast, Afghanistan to the south, and Turkmenistan to the south-west.",
+   "wiki": "https://en.wikipedia.org/wiki/Uzbekistan",
+   "population": 34915100,
+   "population_year": "2021",
+   "area": 448978,
+   "capital": [
+    "Tashkent"
+   ],
+   "languages": [
+    "Karakalpak",
+    "Uzbek"
+   ],
+   "currencies": [
+    "Uzbek som"
+   ],
+   "state": "Shavkat Mirziyoyev",
+   "state_title": "President",
+   "government": "Abdulla Aripov",
+   "government_title": "Prime Minister"
+  },
+  "Vanuatu": {
+   "description": "Vanuatu, officially the Republic of Vanuatu (French: République de Vanuatu; Bislama: Ripablik blong Vanuatu), is an archipelagic country in the Melanesia region of Oceania located in the South Pacific Ocean.",
+   "wiki": "https://en.wikipedia.org/wiki/Vanuatu",
+   "population": 300019,
+   "population_year": "2020",
+   "area": 12190,
+   "capital": [
+    "Port Vila"
+   ],
+   "languages": [
+    "Bislama",
+    "English",
+    "French"
+   ],
+   "currencies": [
+    "Vanuatu vatus"
+   ],
+   "state": "Nikenike Vurobaravu",
+   "state_title": "President",
+   "government": "Jotham Napat",
+   "government_title": "Prime Minister"
+  },
+  "Vatican": {
+   "description": "Vatican City, officially the Vatican City State, is a landlocked sovereign city-state in Southern Europe. Ruled by the pope, it is an enclave within the city of Rome, Italy, and serves as the administrative centre of the Catholic Church.",
+   "wiki": "https://en.wikipedia.org/wiki/Vatican_City",
+   "population": 949,
+   "population_year": "2024",
+   "area": 0,
+   "capital": [
+    "Vatican City"
+   ],
+   "languages": [
+    "Italian",
+    "Latin"
+   ],
+   "currencies": [
+    "euro"
+   ],
+   "state": "Leo XIV",
+   "state_title": "Pope",
+   "government": "Raffaella Petrini",
+   "government_title": "President of the Governorate"
+  },
+  "Venezuela": {
+   "description": "Venezuela, officially the Bolivarian Republic of Venezuela, is a country on the northern coast of South America, consisting of a continental landmass and various islands and islets in the Caribbean Sea. It comprises an area of 912,050 km2 (352,140 sq mi), with a population estimated at 31.8 million in 2025.",
+   "wiki": "https://en.wikipedia.org/wiki/Venezuela",
+   "population": 31250306,
+   "population_year": "2024",
+   "area": 912050,
+   "capital": [
+    "Caracas"
+   ],
+   "languages": [
+    "Spanish",
+    "Venezuelan Sign Language"
+   ],
+   "currencies": [
+    "sovereign bolivar"
+   ],
+   "state": "Delcy Rodríguez",
+   "state_title": "Acting President",
+   "government": "Delcy Rodríguez",
+   "government_title": "Acting President"
+  },
+  "Vietnam": {
+   "description": "Vietnam, officially the Socialist Republic of Viet Nam (SRV), is a country at the eastern edge of Mainland Southeast Asia. With an area of about 331,000 square kilometres and a population of over 102 million, it is the world's 16th-most populous country.",
+   "wiki": "https://en.wikipedia.org/wiki/Vietnam",
+   "population": 96208984,
+   "population_year": "2019",
+   "area": 331690,
+   "capital": [
+    "Hanoi"
+   ],
+   "languages": [
+    "Vietnamese"
+   ],
+   "currencies": [
+    "Vietnamese đồng"
+   ],
+   "state": "Tô Lâm",
+   "state_title": "General Secretary of the Communist Party",
+   "government": "Tô Lâm",
+   "government_title": "General Secretary of the Communist Party"
+  },
+  "Wallis and Futuna": {
+   "description": "Wallis and Futuna, officially the Territory of the Wallis and Futuna Islands ( ), is a French island collectivity in the South Pacific, situated between Tuvalu to the northwest, Fiji to the southwest, Tonga to the southeast, Samoa to the east, and Tokelau to the northeast.",
+   "wiki": "https://en.wikipedia.org/wiki/Wallis_and_Futuna",
+   "population": 11558,
+   "population_year": "2018",
+   "area": 142,
+   "capital": [
+    "Mata-Utu"
+   ],
+   "languages": [
+    "French",
+    "Futunan",
+    "Wallisian"
+   ],
+   "currencies": [
+    "CFP Franc"
+   ]
+  },
+  "Yemen": {
+   "description": "Yemen, officially the Republic of Yemen, is a country in West Asia. Located in southern Arabia, the country includes the Socotra Archipelago and borders Saudi Arabia to the north, Oman to the northeast, the Arabian Sea to the east, the Gulf of Aden to the south, and the Red Sea to the west.",
+   "wiki": "https://en.wikipedia.org/wiki/Yemen",
+   "population": 34400000,
+   "population_year": "2026",
+   "area": 455503,
+   "capital": [
+    "Aden",
+    "Sanaa"
+   ],
+   "languages": [
+    "Arabic"
+   ],
+   "currencies": [
+    "Yemeni rial"
+   ],
+   "state": "Rashad al-Alimi",
+   "state_title": "President of the Presidential Leadership Council",
+   "government": "Shaya al-Zindani",
+   "government_title": "Prime Minister"
+  },
+  "Zambia": {
+   "description": "Zambia (), officially the Republic of Zambia, is a landlocked country in Southern Africa.",
+   "wiki": "https://en.wikipedia.org/wiki/Zambia",
+   "population": 19610769,
+   "population_year": "2022",
+   "area": 752618,
+   "capital": [
+    "Lusaka"
+   ],
+   "languages": [
+    "English"
+   ],
+   "currencies": [
+    "Zambian Kwacha"
+   ],
+   "state": "Hakainde Hichilema",
+   "state_title": "President",
+   "government": "Hakainde Hichilema",
+   "government_title": "President"
+  },
+  "Zimbabwe": {
+   "description": "Zimbabwe, officially the Republic of Zimbabwe, is a landlocked country in Southeast Africa, between the Zambezi and Limpopo River, bordered by South Africa to the south, Botswana to the southwest, Zambia to the north, and Mozambique to the east. The capital and largest city is Harare, and the second largest is Bulawayo.",
+   "wiki": "https://en.wikipedia.org/wiki/Zimbabwe",
+   "population": 15178979,
+   "population_year": "2022",
+   "area": 390757,
+   "capital": [
+    "Harare"
+   ],
+   "languages": [
+    "Barwe",
+    "Chewa",
+    "English",
+    "Kalanga",
+    "Khoisan",
+    "Nambya"
+   ],
+   "currencies": [
+    "Australian dollar",
+    "Indian rupee",
+    "United States dollar",
+    "Zimbabwe ZiG",
+    "Zimbabwean dollar",
+    "euro"
+   ],
+   "state": "Emmerson Mnangagwa",
+   "state_title": "President"
+  },
+  "eSwatini": {
+   "description": "Eswatini, formally the Kingdom of Eswatini (historically called KaNgwane), also known by its former official names Swaziland and the Kingdom of Swaziland, is a landlocked country in Southern Africa. It is bordered by South Africa on all sides except the east, where it shares a border with Mozambique.",
+   "wiki": "https://en.wikipedia.org/wiki/Eswatini",
+   "population": 1230506,
+   "population_year": "2023",
+   "area": 17364,
+   "capital": [
+    "Lobamba",
+    "Mbabane"
+   ],
+   "languages": [
+    "English",
+    "Swazi"
+   ],
+   "currencies": [
+    "lilangeni"
+   ],
+   "state": "Mswati III",
+   "state_title": "King",
+   "government": "Russell Dlamini",
+   "government_title": "Prime Minister"
+  }
+ }
+}

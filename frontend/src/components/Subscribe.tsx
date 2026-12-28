@@ -19,11 +19,11 @@ const placeKinds = [
   ['city', 'A city'],
 ]
 
-function Subscribe() {
+function Subscribe({ country = '' }: { country?: string }) {
   const [email, setEmail] = useState('')
   const [topics, setTopics] = useState<string[]>([])
-  const [placeType, setPlaceType] = useState('world')
-  const [place, setPlace] = useState('')
+  const [placeType, setPlaceType] = useState(country ? 'country' : 'world')
+  const [place, setPlace] = useState(country)
   const [message, setMessage] = useState('')
   const [busy, setBusy] = useState(false)
 
