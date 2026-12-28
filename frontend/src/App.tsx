@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import Advertise from './components/Advertise'
 import Brief from './components/Brief'
+import CountryProfile from './components/CountryProfile'
 import Footer from './components/Footer'
 import IndiaMap, { stateNames } from './components/IndiaMap'
 import Insights from './components/Insights'
@@ -52,6 +53,7 @@ function App() {
   const [watched, setWatched] = useStored<string[]>('watched', [])
   const [theme, setTheme] = useStored<'dark' | 'light'>('theme', 'dark')
   const [showSaved, setShowSaved] = useState(false)
+  const [emailCountry, setEmailCountry] = useState('')
   const [alert, setAlert] = useState<Article>()
   const [wordAlert, setWordAlert] = useState<Alert>()
   const [showDisasters, setShowDisasters] = useStored('showDisasters', false)
@@ -359,7 +361,7 @@ function App() {
                     {watched.includes(selectedCountry.name) ? '✓ Following' : '+ Follow'}
                   </button>
                 )}
-                {data && (
+                {data && (india || !selectedCountry) && (
                   <p className="result-count">
                     {data.total} {data.total === 1 ? 'story' : 'stories'}
                   </p>
@@ -371,13 +373,29 @@ function App() {
                       : 'Could not load the news. Check that the backend is running.'}
                   </p>
                 ) : (
-                  <div className={loading ? 'news-scroll is-loading' : 'news-scroll'}>
-                    {selectedCountry && (
-                      <Brief
-                        key={selectedCountry.name}
-                        place={selectedCountry.name}
-                        kind={india ? 'state' : 'country'}
-                      />
+                  <div
+                    key={selectedCountry?.name}
+                    className={loading ? 'news-scroll is-loading' : 'news-scroll'}
+                  >
+                    {selectedCountry && !india && (
+                      <>
+                        <CountryProfile
+                          name={selectedCountry.name}
+                          onEmail={() => {
+                            setEmailCountry(selectedCountry.name)
+                            // After the form has been filled in.
+                            setTimeout(() =>
+                              document.getElementById('subscribe')?.scrollIntoView(),
+                            )
+                          }}
+                        />
+                        <p className="result-count">
+                          {data.total} {data.total === 1 ? 'story' : 'stories'}
+                        </p>
+                      </>
+                    )}
+                    {selectedCountry && india && (
+                      <Brief key={selectedCountry.name} place={selectedCountry.name} kind="state" />
                     )}
                     {data.total === 0 && (
                       <p className="panel-copy">Nothing matches. Try removing a filter.</p>
@@ -409,7 +427,7 @@ function App() {
             }}
           />
         )}
-        <Subscribe />
+        <Subscribe key={`email-${emailCountry}`} country={emailCountry} />
         <Advertise />
         <Footer sources={headlines?.sources ?? []} onReplay={() => setIntro(true)} />
         {!intro && (

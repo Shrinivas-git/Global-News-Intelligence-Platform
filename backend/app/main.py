@@ -13,7 +13,7 @@ from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel, Field
 
-from . import ai, mailer, places, store, subscribers
+from . import ai, facts, mailer, places, store, subscribers
 from .categories import CATEGORIES
 from .dedupe import group
 from .disasters import get_disasters
@@ -87,12 +87,23 @@ async def _ai_loop() -> None:
         await asyncio.sleep(60)
 
 
+async def _facts_loop() -> None:
+    """Check once a day whether the saved country facts need fetching again."""
+    while True:
+        try:
+            await asyncio.to_thread(facts.refresh_if_old)
+        except Exception as error:  # the saved copy stays in use
+            logger.warning("Could not refresh country facts: %s", type(error).__name__)
+        await asyncio.sleep(86400)
+
+
 @asynccontextmanager
 async def lifespan(_: FastAPI):
     tasks = [
         asyncio.create_task(_digest_loop()),
         asyncio.create_task(_warm_loop()),
         asyncio.create_task(_ai_loop()),
+        asyncio.create_task(_facts_loop()),
     ]
     yield
     for task in tasks:
@@ -398,6 +409,36 @@ def brief(
                 reverse=True,
             ),
         ),
+    }
+
+
+PROTEST = re.compile(
+    r"\b(?:protests?|protesters?|demonstrators?|demonstrations?|riots?)\b", re.IGNORECASE
+)
+
+
+@app.get("/api/country")
+def country_profile(name: str = Query(max_length=60)) -> dict:
+    """Saved facts about a country, with counts from the last week's stories."""
+    if name not in COUNTRY_NAMES and name not in facts.NAMES:
+        raise HTTPException(422, "Unknown country")
+    saved = facts.load()
+    try:
+        stories = group(filter_articles(_articles(), name, hours=168))
+    except HTTPException:  # the facts are still worth showing
+        stories = None
+    return {
+        "facts": saved["countries"].get(name),
+        "updated": saved["updated"],
+        "counts": stories
+        if stories is None
+        else {
+            "stories": len(stories),
+            "protests": sum(
+                bool(PROTEST.search(f"{a['title']} {a['summary']}")) for a in stories
+            ),
+            "conflict": sum(category_of(a) == "War & Conflict" for a in stories),
+        },
     }
 
 
