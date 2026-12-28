@@ -3,6 +3,7 @@
 import calendar
 import logging
 import re
+import threading
 import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -55,7 +56,7 @@ def parse_feed(source: str, content: bytes) -> list[dict]:
 
 def _fetch(source: str, url: str) -> list[dict] | None:
     try:
-        request = urllib.request.Request(url, headers={"User-Agent": "news-tracker/0.1"})
+        request = urllib.request.Request(url, headers={"User-Agent": "orbivect/0.1"})
         with urllib.request.urlopen(request, timeout=10) as response:
             return parse_feed(source, response.read())
     except Exception:  # one broken feed must not take down the others
@@ -63,7 +64,16 @@ def _fetch(source: str, url: str) -> list[dict] | None:
         return None
 
 
+_lock = threading.Lock()
+
+
 def get_articles() -> list[dict] | None:
+    # One request fetches the feeds; the others wait and use the result.
+    with _lock:
+        return _get_articles()
+
+
+def _get_articles() -> list[dict] | None:
     """All articles, newest first, or None if every feed failed."""
     global _cache
     if _cache and time.monotonic() - _cache[0] < CACHE_SECONDS:

@@ -153,7 +153,8 @@ function Intro({ onDone }: { onDone: () => void }) {
     <div className={leaving ? 'intro intro-leaving' : 'intro'}>
       <canvas ref={canvasRef} aria-hidden="true" />
       <div className="intro-title">
-        {'GLOBAL NEWS TRACKER'.split('').map((letter, index) => (
+        <img className="intro-logo" src="/favicon.svg" alt="" />
+        {'ORBIVECT'.split('').map((letter, index) => (
           <span key={index} style={{ animationDelay: `${1 + index * 0.06}s` }}>
             {letter === ' ' ? '\u00a0' : letter}
           </span>

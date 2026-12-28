@@ -23,6 +23,7 @@ function NewsList({ articles, saved, onToggleSave }: NewsListProps) {
         return (
           <li key={article.url} style={{ animationDelay: `${Math.min(index, 12) * 45}ms` }}>
             <em style={{ color: categoryColors[article.category] }}>{article.category}</em>
+            {article.trade && <mark className="trade-tag">Trade</mark>}
             <a className="headline" href={article.url} target="_blank" rel="noreferrer">
               {article.title}
             </a>

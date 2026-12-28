@@ -83,6 +83,15 @@ function Toolbar({ filters, counts, sources, onChange, onCountry }: ToolbarProps
       </div>
 
       <div className="chips">
+        <button
+          type="button"
+          className={filters.trade ? 'chip chip-on' : 'chip'}
+          style={{ '--chip': '#f7be50' } as React.CSSProperties}
+          aria-pressed={filters.trade}
+          onClick={() => onChange({ trade: !filters.trade })}
+        >
+          🚢 Trade only
+        </button>
         {['', ...Object.keys(categoryColors)].map((name) => (
           <button
             key={name}

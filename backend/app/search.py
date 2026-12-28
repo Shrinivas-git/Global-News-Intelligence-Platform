@@ -1,11 +1,13 @@
 """Filter and sort articles. Used by the API and by the email digest."""
 
 import json
+import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from .categories import classify
 from .countries import mentions
+from .trade import is_trade
 
 COUNTRY_NAMES: list[str] = json.loads(
     (Path(__file__).parent / "country_names.json").read_text(encoding="utf-8")
@@ -33,13 +35,15 @@ def filter_articles(
     q: str = "",
     hours: int = 0,
     source: str = "",
+    trade: bool = False,
 ) -> list[dict]:
     since = (
         (datetime.now(timezone.utc) - timedelta(hours=hours)).isoformat()
         if hours
         else ""
     )
-    words = q.lower().split()
+    # A word must start a word: "rice" finds "rice", not "price".
+    words = [re.compile(rf"(?<!\w){re.escape(w)}") for w in q.lower().split()]
 
     def keep(article: dict) -> bool:
         if since and (article["published"] or "") < since:
@@ -50,8 +54,10 @@ def filter_articles(
             return False
         if words:
             text = f"{article['title']} {article['summary']}".lower()
-            if not all(word in text for word in words):
+            if not all(word.search(text) for word in words):
                 return False
+        if trade and not is_trade(article["title"], article["summary"]):
+            return False
         return not country or country in countries_of(article)
 
     return [article for article in articles if keep(article)]

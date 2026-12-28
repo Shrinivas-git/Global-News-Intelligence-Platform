@@ -4,6 +4,10 @@ import os
 import smtplib
 import ssl
 from email.message import EmailMessage
+from email.utils import formataddr
+from pathlib import Path
+
+LOGO = Path(__file__).parent / "logo.png"
 
 
 def is_configured() -> bool:
@@ -14,12 +18,19 @@ def app_url() -> str:
     return (os.environ.get("APP_URL") or "http://localhost:5173").rstrip("/")
 
 
-def send(to: str, subject: str, body: str) -> None:
+def send(to: str, subject: str, body: str, html: str = "") -> None:
     message = EmailMessage()
-    message["From"] = os.environ.get("SMTP_FROM") or os.environ["SMTP_USER"]
+    address = os.environ.get("SMTP_FROM") or os.environ["SMTP_USER"]
+    message["From"] = formataddr(("Orbivect", address))
     message["To"] = to
     message["Subject"] = subject
     message.set_content(body)
+    if html:
+        message.add_alternative(html, subtype="html")
+        # The logo travels inside the email, so it shows without a public website.
+        message.get_payload()[1].add_related(
+            LOGO.read_bytes(), "image", "png", cid="<logo>"
+        )
 
     port = int(os.environ.get("SMTP_PORT") or 587)
     with smtplib.SMTP(os.environ["SMTP_HOST"], port, timeout=20) as server:

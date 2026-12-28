@@ -1,8 +1,7 @@
-# Global News Intelligence Platform
+# Orbivect
 
-> **Status: Active Development — Project just started, ongoing build**
-
-A full-stack AI-powered news intelligence platform that visualizes real-time global events on an interactive world map. Click any country to receive an AI-curated news feed, category-filtered intelligence briefs, and analytics dashboards.
+Live world news on an interactive map. Click a country to read its headlines,
+filter by topic, follow trade news and see recent disasters.
 
 ---
 
@@ -110,7 +109,8 @@ Graceful Degradation: NewsAPI → GDELT → RSS → mock seed data
 Search, category, time and source filters, sorting, a live headline bar, an
 animated opening, and a free daily email by topic. Also: a week of history,
 grouped duplicate stories, country briefs, charts, saved and followed items,
-big-story alerts and a light mode. For email, fill in the
+big-story alerts and a light mode. A trade tag and filter, keyword alerts, and
+a disaster layer (USGS earthquakes, NASA EONET storms, floods and volcanoes). For email, fill in the
 `SMTP_` settings in `.env`.
 
 ## Setup
@@ -165,7 +165,7 @@ The database, cache and AI services are not yet connected.
 
 ## Owner
 
-**Shrinivas Sondur** — MCA Final Year Portfolio Project
+**Shrinivas Sondur**
 
 ---
 

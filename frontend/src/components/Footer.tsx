@@ -2,7 +2,8 @@ function Footer({ sources, onReplay }: { sources: string[]; onReplay: () => void
   return (
     <footer className="footer">
       <div>
-        <h3>Global News Tracker</h3>
+        <img src="/favicon.svg" alt="" width="36" height="36" />
+        <h3>Orbivect</h3>
         <p>Live headlines from around the world, on one map.</p>
         <button type="button" onClick={onReplay}>
           Replay opening animation
@@ -23,7 +24,7 @@ function Footer({ sources, onReplay }: { sources: string[]; onReplay: () => void
         <p>
           Headlines and articles belong to their publishers. We link to the
           original. Countries and categories are picked automatically and can be
-          wrong. Map data: Natural Earth.
+          wrong. Map data: Natural Earth. Disaster data: USGS and NASA EONET.
         </p>
       </div>
       <div>
@@ -34,7 +35,7 @@ function Footer({ sources, onReplay }: { sources: string[]; onReplay: () => void
           browser.
         </p>
       </div>
-      <p className="footer-line">© {new Date().getFullYear()} Global News Tracker</p>
+      <p className="footer-line">© {new Date().getFullYear()} Orbivect</p>
     </footer>
   )
 }

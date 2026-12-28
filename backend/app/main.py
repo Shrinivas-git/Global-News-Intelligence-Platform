@@ -1,6 +1,7 @@
 import asyncio
 import logging
 import re
+import threading
 import time
 from collections import Counter, defaultdict
 from contextlib import asynccontextmanager
@@ -14,6 +15,7 @@ from pydantic import BaseModel, Field
 from . import mailer, store, subscribers
 from .categories import CATEGORIES
 from .dedupe import group
+from .disasters import get_disasters
 from .news import get_articles
 from .search import (
     COUNTRY_NAMES,
@@ -22,6 +24,7 @@ from .search import (
     filter_articles,
     sort_articles,
 )
+from .trade import is_trade
 
 logger = logging.getLogger(__name__)
 
@@ -42,17 +45,36 @@ async def _digest_loop() -> None:
         await asyncio.sleep(900)
 
 
+def _warm() -> None:
+    get_disasters()
+    _articles()
+
+
+async def _warm_loop() -> None:
+    """Fetch in advance, so that visitors do not wait for the feeds."""
+    while True:
+        try:
+            await asyncio.to_thread(_warm)
+        except Exception as error:  # try again next time
+            logger.warning("Could not fetch in advance: %s", error)
+        await asyncio.sleep(60)
+
+
 @asynccontextmanager
 async def lifespan(_: FastAPI):
-    task = asyncio.create_task(_digest_loop())
+    tasks = [asyncio.create_task(_digest_loop()), asyncio.create_task(_warm_loop())]
     yield
-    task.cancel()
+    for task in tasks:
+        task.cancel()
 
 
-app = FastAPI(title="Global News Tracker", lifespan=lifespan)
+app = FastAPI(title="Orbivect", lifespan=lifespan)
 
 
 _history: tuple[list[dict], list[dict]] | None = None
+
+
+_history_lock = threading.Lock()
 
 
 def _articles() -> list[dict]:
@@ -62,14 +84,19 @@ def _articles() -> list[dict]:
     if live is None:
         raise HTTPException(502, "Could not reach the news feeds")
     # Rebuild only when the feeds were fetched again.
-    if _history is None or _history[0] is not live:
-        try:
-            merged = store.with_history(live)
-        except Exception:  # the site still works without history
-            logger.exception("Could not use the news database")
-            merged = live
-        _history = (live, sort_articles(merged, "newest"))
-    return _history[1]
+    with _history_lock:
+        if _history is None or _history[0] is not live:
+            try:
+                merged = store.with_history(live)
+            except Exception:  # the site still works without history
+                logger.exception("Could not use the news database")
+                merged = live
+            # Work these out once. Grouping copies articles, so later would be lost.
+            for article in merged:
+                category_of(article)
+                countries_of(article)
+            _history = (live, sort_articles(merged, "newest"))
+        return _history[1]
 
 
 @app.get("/health")
@@ -84,24 +111,33 @@ def news(
     q: str = Query("", max_length=100),
     hours: int = Query(0, ge=0, le=720),
     source: str = Query("", max_length=80),
+    trade: bool = False,
     sort: str = Query("newest", pattern="^(newest|oldest|source)$"),
     limit: int = Query(30, ge=1, le=100),
 ) -> dict:
     everything = _articles()
     chosen = [category] if category else None
     matches = sort_articles(
-        group(filter_articles(everything, country, chosen, q, hours, source)), sort
+        group(filter_articles(everything, country, chosen, q, hours, source, trade)),
+        sort,
     )
     # Category counts ignore the category filter, so every button shows its total.
     totals = Counter(
         category_of(a)
-        for a in group(filter_articles(everything, country, None, q, hours, source))
+        for a in group(
+            filter_articles(everything, country, None, q, hours, source, trade)
+        )
     )
     fields = ("title", "url", "source", "published")
     return {
         "total": len(matches),
         "articles": [
-            {**{k: a[k] for k in fields}, "category": category_of(a), "also": a["also"]}
+            {
+                **{k: a[k] for k in fields},
+                "category": category_of(a),
+                "also": a["also"],
+                "trade": is_trade(a["title"], a["summary"]),
+            }
             for a in matches[:limit]
         ],
         "categories": {name: totals[name] for name in CATEGORIES},
@@ -115,10 +151,11 @@ def activity(
     q: str = Query("", max_length=100),
     hours: int = Query(0, ge=0, le=720),
     source: str = Query("", max_length=80),
+    trade: bool = False,
 ) -> dict:
     """How many current headlines mention each country."""
     matches = filter_articles(
-        _articles(), "", [category] if category else None, q, hours, source
+        _articles(), "", [category] if category else None, q, hours, source, trade
     )
     return {"counts": Counter(n for a in group(matches) for n in countries_of(a))}
 
@@ -167,7 +204,7 @@ def _page(message: str, action: str = "", token: str = "") -> HTMLResponse:
         else '<a href="/">Back to the news map</a>'
     )
     return HTMLResponse(
-        "<!doctype html><meta charset=utf-8><title>News updates</title>"
+        "<!doctype html><meta charset=utf-8><title>Orbivect news updates</title>"
         "<body style='font-family:system-ui;background:#07111f;color:#dce7f4;"
         f"text-align:center;padding:20vh 20px'><h2>{escape(message)}</h2>{form}"
     )
@@ -222,3 +259,11 @@ def stats() -> dict:
         "countries": [{"name": n, "count": c} for n, c in countries.most_common(8)],
         "categories": [{"name": n, "count": c} for n, c in topics.most_common()],
     }
+
+
+@app.get("/api/disasters")
+def disasters() -> dict:
+    events = get_disasters()
+    if events is None:
+        raise HTTPException(502, "Could not reach the disaster feeds")
+    return {"events": events}

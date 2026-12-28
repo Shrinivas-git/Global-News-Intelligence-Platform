@@ -10,7 +10,7 @@ import sqlite3
 import time
 from contextlib import contextmanager
 
-from . import mailer
+from . import email_template, mailer
 from .search import filter_articles, sort_articles
 
 DIGEST_SECONDS = 24 * 3600
@@ -50,10 +50,11 @@ def request_subscription(email: str, topics: list[str], country: str) -> None:
         )
     mailer.send(
         email,
-        "Confirm your news updates",
-        f"Someone asked for daily news updates for this address.\n\n"
+        "Confirm your Orbivect news updates",
+        f"Someone asked for daily Orbivect news updates for this address.\n\n"
         f"Confirm: {mailer.app_url()}/api/confirm?token={token}\n\n"
         f"If it was not you, ignore this email.",
+        email_template.confirmation(f"{mailer.app_url()}/api/confirm?token={token}"),
     )
 
 
@@ -97,15 +98,20 @@ def send_due_digests(articles: list[dict]) -> int:
                 hours=24,
             ),
             "newest",
-        )[:10]
+        )[:5]
         if not matches:
             continue
         lines = [f"- {a['title']} ({a['source']})\n  {a['url']}" for a in matches]
         mailer.send(
             row["email"],
-            "Your daily news update",
+            "Your daily Orbivect news update",
             "\n\n".join(lines)
             + f"\n\nUnsubscribe: {mailer.app_url()}/api/unsubscribe?token={row['token']}",
+            email_template.digest(
+                matches,
+                mailer.app_url(),
+                f"{mailer.app_url()}/api/unsubscribe?token={row['token']}",
+            ),
         )
         with _db() as db:
             db.execute(

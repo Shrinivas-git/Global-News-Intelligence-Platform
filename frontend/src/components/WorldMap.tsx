@@ -4,9 +4,12 @@ import {
   CircleMarker,
   GeoJSON,
   MapContainer,
+  Popup,
   Tooltip,
 } from 'react-leaflet'
 import type { SelectedCountry } from '../App'
+import { disasterColors } from '../disasters'
+import type { Disaster } from '../disasters'
 import { activityColor, countries, mainlandBounds } from '../mapData'
 import type { CountryFeature } from '../mapData'
 
@@ -14,6 +17,7 @@ interface WorldMapProps {
   selectedCountry: SelectedCountry | null
   /** Headlines per country name. */
   counts: Record<string, number>
+  disasters: Disaster[]
   onCountrySelect: (country: SelectedCountry) => void
 }
 
@@ -29,7 +33,7 @@ function getCountryStyle(activity: number, selected: boolean): PathOptions {
 // Zoomed out further on phones, so that the whole world fits.
 const worldZoom = window.innerWidth < 600 ? 0.5 : 2
 
-function WorldMap({ selectedCountry, counts, onCountrySelect }: WorldMapProps) {
+function WorldMap({ selectedCountry, counts, disasters, onCountrySelect }: WorldMapProps) {
   // Colours are relative to the busiest country, from 0 to 100.
   const busiest = Math.max(1, ...Object.values(counts))
   const activityOf = (name: string) => ((counts[name] ?? 0) / busiest) * 100
@@ -151,6 +155,30 @@ function WorldMap({ selectedCountry, counts, onCountrySelect }: WorldMapProps) {
             <br />
             {marker.count} headlines
           </Tooltip>
+        </CircleMarker>
+      ))}
+      {disasters.map((event) => (
+        <CircleMarker
+          key={`${event.url}-${event.latitude}-${event.longitude}`}
+          center={[event.latitude, event.longitude]}
+          radius={event.strength ? Math.max(3, (event.strength - 3) * 2.2) : 7}
+          pathOptions={{
+            color: disasterColors[event.kind],
+            fillColor: disasterColors[event.kind],
+            fillOpacity: 0.45,
+            weight: 1.5,
+          }}
+        >
+          <Tooltip>{event.title}</Tooltip>
+          <Popup>
+            <strong>{event.title}</strong>
+            <br />
+            {new Date(event.time).toLocaleString()}
+            <br />
+            <a href={event.url} target="_blank" rel="noreferrer">
+              Official details
+            </a>
+          </Popup>
         </CircleMarker>
       ))}
     </MapContainer>

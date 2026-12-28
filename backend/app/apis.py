@@ -92,7 +92,7 @@ def fetch_service(service: str) -> list[dict]:
 
     try:
         request = urllib.request.Request(
-            url, headers={header: key, "User-Agent": "news-tracker/0.1"}
+            url, headers={header: key, "User-Agent": "orbivect/0.1"}
         )
         with urllib.request.urlopen(request, timeout=10) as response:
             articles = parse_items(service, json.load(response)[field])

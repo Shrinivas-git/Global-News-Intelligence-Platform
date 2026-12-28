@@ -3,6 +3,7 @@ export interface Article {
   url: string
   source: string
   category: string
+  trade?: boolean
   published: string | null
   also: { source: string; url: string }[]
 }
@@ -20,4 +21,5 @@ export interface Filters {
   hours: number
   source: string
   sort: 'newest' | 'oldest' | 'source'
+  trade: boolean
 }
