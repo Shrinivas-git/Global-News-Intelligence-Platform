@@ -508,3 +508,54 @@ body:has(.popup[open]) { overflow: hidden; }
 .footer a { color: #55d6c9; }
 [data-theme='light'] .subscribe textarea { color: #1f2d3d; background: #fff; }
 @media (max-width: 600px) { .advertise .subscribe-row input, .subscribe textarea { flex: none; width: 100%; font-size: 16px; } }
+
+.profile-ranks h3 { margin: 4px 0 6px; font-size: 0.9rem; }
+.profile-ranks ul { margin: 0 0 8px; padding: 0; list-style: none; }
+.profile-ranks li button { display: grid; grid-template-columns: 46px minmax(0, 1fr) auto; gap: 8px; width: 100%; padding: 6px 0; border: 0; border-bottom: 1px solid #1d3347; color: inherit; background: none; font: inherit; font-size: 0.82rem; text-align: left; cursor: pointer; }
+.profile-ranks li button:hover span { color: #55d6c9; }
+.profile-ranks strong { color: #55d6c9; }
+.profile-ranks em { color: #758b9d; font-style: normal; }
+.compare-pickers { display: grid; grid-template-columns: repeat(2, minmax(0, 320px)); gap: 14px; margin-bottom: 14px; }
+.compare-pickers select { width: 100%; }
+.rankings .rank-head h2 { margin: 0; }
+.compare-pickers label { display: grid; gap: 4px; color: #758b9d; font-size: 0.75rem; }
+.compare-pickers select { max-width: 100%; padding: 8px 10px; border: 1px solid #24415a; border-radius: 8px; color: #e8f1f8; background: #0f2234; font: inherit; font-size: 0.9rem; }
+.compare table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.compare th, .compare td { padding: 8px 6px; border-bottom: 1px solid #1d3347; text-align: left; vertical-align: top; overflow-wrap: anywhere; font-size: 0.85rem; }
+.compare tbody th[scope='row'] { font-weight: 400; }
+.compare th a { color: inherit; text-decoration: none; }
+.compare th a:hover { color: #55d6c9; }
+.compare td small { display: block; color: #758b9d; font-size: 0.7rem; }
+.compare-category { padding-top: 18px !important; color: #55d6c9; text-transform: uppercase; letter-spacing: 0.05em; }
+.compare-none { color: #758b9d; }
+[data-theme='light'] .compare-pickers select { border-color: #c5d2e0; color: #1f2d3d; background: #fff; }
+[data-theme='light'] .follow { color: #0b7468; }
+.rank-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 16px 0 8px; }
+.rankings .rank-head h3 { margin: 0; }
+.rank-head .share { flex: none; }
+.profile-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.profile-actions .follow { margin: 0; padding: 4px 11px; font-size: 0.75rem; }
+@media (max-width: 520px) { .compare th, .compare td { padding-inline: 3px; font-size: 0.76rem; } }
+.share { position: relative; }
+.share svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.share-main { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border: 1px solid transparent; border-radius: 999px; color: #06231f; background: #55d6c9; font-size: 0.75rem; font-weight: 600; cursor: pointer; transition: transform 0.15s; }
+.share-main svg { width: 14px; height: 14px; }
+.share-menu { position: absolute; z-index: 30; top: calc(100% + 8px); right: 0; display: grid; grid-template-columns: repeat(4, 40px); gap: 26px 10px; padding: 14px 14px 24px; border: 1px solid #24415a; border-radius: 16px; background: #0f2234; box-shadow: 0 14px 34px rgba(0, 0, 0, 0.45); }
+.share-menu :is(a, button) { position: relative; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 1px solid #33516a; border-radius: 50%; color: #e8f1f8; background: transparent; cursor: pointer; transition: transform 0.15s, background 0.2s; animation: fan 0.28s cubic-bezier(0.2, 0.9, 0.3, 1.4) both; }
+.share-menu > :nth-child(2) { animation-delay: 0.03s; }
+.share-menu > :nth-child(3) { animation-delay: 0.06s; }
+.share-menu > :nth-child(4) { animation-delay: 0.09s; }
+.share-menu > :nth-child(5) { animation-delay: 0.12s; }
+.share-menu > :nth-child(6) { animation-delay: 0.15s; }
+.share-menu > :nth-child(7) { animation-delay: 0.18s; }
+.share-menu > :nth-child(8) { animation-delay: 0.21s; }
+.share-main:hover, .share-menu :is(a, button):hover { transform: translateY(-2px); }
+.share-main:active, .share-menu :is(a, button):active { transform: scale(0.92); }
+.share-menu :is(a, button)::after { content: attr(data-tip); position: absolute; top: calc(100% + 4px); left: 50%; transform: translateX(-50%); color: #afbecd; font-size: 0.6rem; white-space: nowrap; pointer-events: none; }
+.share-menu .share-copied { border-color: #1f9d66; color: #fff; background: #1f9d66; }
+@keyframes fan { from { opacity: 0; transform: translateY(-10px) scale(0.5); } }
+@media (prefers-reduced-motion: reduce) { .share-menu :is(a, button) { animation: none; } }
+[data-theme='light'] .share-menu { border-color: #d5dee8; background: #fff; box-shadow: 0 14px 34px rgba(15, 27, 42, 0.16); }
+[data-theme='light'] .share-menu :is(a, button) { border-color: #c5d2e0; color: #1f2d3d; }
+[data-theme='light'] .share-menu .share-copied { border-color: #1f9d66; color: #fff; }
+[data-theme='light'] .share-menu :is(a, button)::after { color: #35495e; }

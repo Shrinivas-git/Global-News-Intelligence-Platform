@@ -2,7 +2,9 @@ import { useEffect, useState } from 'react'
 import type { Disaster } from '../disasters'
 import { eventsIn } from '../inCountry'
 import Brief from './Brief'
+import CountryRanks from './CountryRanks'
 import CountUp from './CountUp'
+import Share from './Share'
 
 interface Facts {
   description: string
@@ -50,7 +52,15 @@ function rows(facts: Facts) {
 }
 
 // Give it key={name}, so a new selection starts empty.
-function CountryProfile({ name, onEmail }: { name: string; onEmail: () => void }) {
+function CountryProfile({
+  name,
+  onEmail,
+  onOpen,
+}: {
+  name: string
+  onEmail: () => void
+  onOpen: (address: string) => void
+}) {
   const [profile, setProfile] = useState<Profile>()
   const [events, setEvents] = useState<Disaster[]>()
   const [failed, setFailed] = useState(false)
@@ -78,9 +88,12 @@ function CountryProfile({ name, onEmail }: { name: string; onEmail: () => void }
 
   return (
     <section className="profile">
-      <button type="button" className="follow" onClick={onEmail}>
-        ✉ Email me this country’s news
-      </button>
+      <div className="profile-actions">
+        <button type="button" className="follow" onClick={onEmail}>
+          ✉ Email me this country’s news
+        </button>
+        <Share />
+      </div>
 
       {!profile && (
         <p className="panel-copy">{failed ? 'Could not load the profile.' : 'Loading…'}</p>
@@ -117,6 +130,8 @@ function CountryProfile({ name, onEmail }: { name: string; onEmail: () => void }
           ))}
         </dl>
       )}
+
+      <CountryRanks name={name} onOpen={onOpen} />
 
       <Brief place={name} kind="country" />
 
