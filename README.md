@@ -111,6 +111,7 @@ animated opening, and a free daily email by topic. Also: a week of history,
 grouped duplicate stories, country briefs, charts, saved and followed items,
 big-story alerts and a light mode. A trade tag and filter, keyword alerts, and
 a disaster layer (USGS earthquakes, NASA EONET storms, floods and volcanoes).
+AI topic sorting and summaries through Groq when `GROQ_API_KEY` is set.
 An India map by state, fed by The Hindu, Indian Express and NDTV (state
 boundaries: DataMeet India, CC BY 4.0). For email, fill in the
 `SMTP_` settings in `.env`.

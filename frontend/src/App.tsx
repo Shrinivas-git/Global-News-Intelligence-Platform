@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
+import Advertise from './components/Advertise'
 import Brief from './components/Brief'
 import Footer from './components/Footer'
 import IndiaMap, { stateNames } from './components/IndiaMap'
@@ -371,8 +372,12 @@ function App() {
                   </p>
                 ) : (
                   <div className={loading ? 'news-scroll is-loading' : 'news-scroll'}>
-                    {selectedCountry && !india && (
-                      <Brief key={selectedCountry.name} country={selectedCountry.name} />
+                    {selectedCountry && (
+                      <Brief
+                        key={selectedCountry.name}
+                        place={selectedCountry.name}
+                        kind={india ? 'state' : 'country'}
+                      />
                     )}
                     {data.total === 0 && (
                       <p className="panel-copy">Nothing matches. Try removing a filter.</p>
@@ -405,6 +410,7 @@ function App() {
           />
         )}
         <Subscribe />
+        <Advertise />
         <Footer sources={headlines?.sources ?? []} onReplay={() => setIntro(true)} />
         {!intro && (
           <div className="toasts">
