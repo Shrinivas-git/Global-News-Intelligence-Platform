@@ -1,15 +1,29 @@
-function Footer({ sources, onReplay }: { sources: string[]; onReplay: () => void }) {
+interface FooterProps {
+  sources: string[]
+  onSubscribe: () => void
+  onAdvertise: () => void
+}
+
+function Footer({ sources, onSubscribe, onAdvertise }: FooterProps) {
   return (
     <footer className="footer">
       <div>
         <img src="/favicon.svg" alt="" width="36" height="36" />
         <h3>Orbivect</h3>
         <p>Live headlines from around the world, on one map.</p>
-        <p>
-          <a href="#advertise">Ads and promotions: contact us</a>
-        </p>
-        <button type="button" onClick={onReplay}>
-          Replay opening animation
+      </div>
+      <div>
+        <h3>Daily email</h3>
+        <p>Free news on the topics and places you pick.</p>
+        <button type="button" className="footer-button" onClick={onSubscribe}>
+          Subscribe
+        </button>
+      </div>
+      <div>
+        <h3>Advertise</h3>
+        <p>Ads and promotions: reach our readers.</p>
+        <button type="button" className="footer-button" onClick={onAdvertise}>
+          Contact us
         </button>
       </div>
       <div>
