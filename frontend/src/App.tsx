@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { flushSync } from 'react-dom'
 import Advertise from './components/Advertise'
 import Brief from './components/Brief'
+import Compare from './components/Compare'
 import CountryProfile from './components/CountryProfile'
 import Footer from './components/Footer'
 import IndiaMap, { stateNames } from './components/IndiaMap'
@@ -17,7 +18,7 @@ import Toolbar from './components/Toolbar'
 import WorldMap from './components/WorldMap'
 import { disasterColors } from './disasters'
 import type { Disaster } from './disasters'
-import { legendGradient } from './mapData'
+import { countries, legendGradient } from './mapData'
 import { reducedMotion } from './motion'
 import { useStored } from './storage'
 import type { Article, Filters, NewsResponse } from './types'
@@ -36,6 +37,14 @@ function savedFilters(): Filters {
   }
 }
 
+// A shared link such as /?country=India opens that country.
+function linkedCountry(): SelectedCountry | null {
+  const name = new URLSearchParams(window.location.search).get('country')
+  return countries.features.some((country) => country.properties.name === name)
+    ? { name: name! }
+    : null
+}
+
 async function getJson<T>(url: string, signal: AbortSignal) {
   const response = await fetch(url, { signal })
   if (!response.ok) throw new Error(`HTTP ${response.status}`)
@@ -47,7 +56,7 @@ function App() {
   const [filters, setFilters] = useState(savedFilters)
   const [view, setView] = useStored<'world' | 'india'>('view', 'world')
   const india = view === 'india'
-  const [selectedCountry, setSelectedCountry] = useState<SelectedCountry | null>(null)
+  const [selectedCountry, setSelectedCountry] = useState(linkedCountry)
   const [counts, setCounts] = useState<Record<string, number>>({})
   const [news, setNews] = useState<{ key: string; data?: NewsResponse }>({ key: '' })
   const [headlines, setHeadlines] = useState<NewsResponse>()
@@ -58,7 +67,10 @@ function App() {
   const [theme, setTheme] = useStored<'dark' | 'light'>('theme', 'dark')
   const [showSaved, setShowSaved] = useState(false)
   const [path, setPath] = useState(window.location.pathname)
-  const onRankings = path.replace(/\/$/, '') === '/rankings'
+  const page = path.replace(/\/$/, '')
+  const onRankings = page === '/rankings'
+  const onCompare = page === '/compare'
+  const onHome = !onRankings && !onCompare
   const [emailCountry, setEmailCountry] = useState('')
   const [popup, setPopup] = useState<'subscribe' | 'advertise'>()
   const openEmail = (country = '') => {
@@ -111,20 +123,30 @@ function App() {
     return () => controller.abort()
   }, [tick])
 
-  // Two pages, without reloading, so the opening animation does not replay.
+  // A linked country is on the world map, whichever map was last used.
+  useEffect(() => {
+    if (linkedCountry()) setView('world')
+  }, [setView])
+
+  // Pages change without reloading, so the opening animation does not replay.
   useEffect(() => {
     const back = () => setPath(window.location.pathname)
     window.addEventListener('popstate', back)
     return () => window.removeEventListener('popstate', back)
   }, [])
+  // Rankings and Compare set their own address and title.
+  const linked = !india ? selectedCountry?.name : undefined
   useEffect(() => {
-    document.title = onRankings ? 'Country and sports rankings · Orbivect' : 'Orbivect'
-  }, [onRankings])
+    if (!onHome) return
+    const query = linked ? `?${new URLSearchParams({ country: linked })}` : ''
+    window.history.replaceState(null, '', `/${query}`)
+    document.title = linked ? `${linked} news and facts · Orbivect` : 'Orbivect'
+  }, [onHome, linked])
   // The new page opens as a circle from where the visitor clicked.
-  const goTo = (next: '/' | '/rankings', from?: { clientX: number; clientY: number }) => {
-    if (next !== path) window.history.pushState(null, '', next)
+  const goTo = (next: string, from?: { clientX: number; clientY: number }) => {
+    window.history.pushState(null, '', next)
     const show = () => {
-      flushSync(() => setPath(next))
+      flushSync(() => setPath(next.split('?')[0]))
       window.scrollTo({ top: 0 })
     }
     if (!document.startViewTransition || reducedMotion()) return show()
@@ -133,7 +155,7 @@ function App() {
     style.setProperty('--wipe-y', `${from?.clientY ?? window.innerHeight / 2}px`)
     document.startViewTransition(show)
   }
-  const follow = (event: React.MouseEvent, next: '/' | '/rankings') => {
+  const follow = (event: React.MouseEvent, next: string) => {
     // Leave "open in a new tab" clicks to the browser.
     if (event.ctrlKey || event.metaKey || event.shiftKey) return
     event.preventDefault()
@@ -233,7 +255,7 @@ function App() {
             </div>
           </div>
           <div className="header-actions">
-            {onRankings && (
+            {!onHome && (
               <a className="status-chip" href="/" onClick={(event) => follow(event, '/')}>
                 ← Back to the news
               </a>
@@ -248,7 +270,12 @@ function App() {
             <button type="button" className="status-chip" onClick={() => openEmail()}>
               Get email updates
             </button>
-            {!onRankings && (
+            {!onCompare && (
+              <a className="status-chip" href="/compare" onClick={(event) => follow(event, '/compare')}>
+                ⇄ Compare
+              </a>
+            )}
+            {onHome && (
               <>
                 <button
                   type="button"
@@ -274,7 +301,9 @@ function App() {
           </div>
         </header>
 
-        {onRankings ? (
+        {onCompare ? (
+          <Compare onOpen={goTo} />
+        ) : onRankings ? (
           <Rankings
             onCountry={(name) => {
               openCountry(name)
@@ -448,6 +477,7 @@ function App() {
                             <CountryProfile
                               name={selectedCountry.name}
                               onEmail={() => openEmail(selectedCountry.name)}
+                              onOpen={goTo}
                             />
                             <p className="result-count">
                               {data.total} {data.total === 1 ? 'story' : 'stories'}

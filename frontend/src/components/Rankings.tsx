@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'react'
+import { format } from '../format'
 import { countries } from '../mapData'
+import Share from './Share'
 
 interface Summary {
   id: string
@@ -65,24 +67,6 @@ function arrange(list: Summary[]) {
 }
 
 const onMap = new Set(countries.features.map((country) => country.properties.name))
-const short = new Intl.NumberFormat('en', { notation: 'compact', maximumFractionDigits: 2 })
-const plain = new Intl.NumberFormat('en', { maximumFractionDigits: 1 })
-
-function format(value: number | string, unit: string) {
-  if (typeof value === 'string') return value
-  if (unit === 'money') return `$${short.format(value)}`
-  if (unit === 'number') return short.format(value)
-  if (unit === 'percent') return `${plain.format(value)}%`
-  if (unit === 'years') return `${plain.format(value)} years`
-  if (unit === 'km2') return `${short.format(value)} km²`
-  if (unit === 'tonnes') return `${short.format(value)} tonnes`
-  if (unit === 'co2') return `${plain.format(value)} t`
-  if (unit === 'km') return `${plain.format(value)} km`
-  if (unit === 'index') return value.toFixed(3)
-  if (unit === 'mach') return `Mach ${plain.format(value)}`
-  return plain.format(value)
-}
-
 // The number inside a value, for the length of its bar. Text has none.
 function amount(value: number | string) {
   if (typeof value === 'number') return Math.max(0, value)
@@ -121,7 +105,10 @@ function Table({ id, onCountry }: { id: string; onCountry: (name: string) => voi
 
   return (
     <>
-      <h3>{ranking.title}</h3>
+      <div className="rank-head">
+        <h3>{ranking.title}</h3>
+        <Share />
+      </div>
       {ranking.ours && (
         <p className="rank-ours">
           <strong>Orbivect’s view.</strong> Our own ranking, not an official one. {ranking.method}
@@ -198,17 +185,40 @@ function Table({ id, onCountry }: { id: string; onCountry: (name: string) => voi
 function Rankings({ onCountry }: { onCountry: (name: string) => void }) {
   const [list, setList] = useState<Summary[]>([])
   const [category, setCategory] = useState('Economy')
-  const [chosen, setChosen] = useState('gdp')
+  // A shared link names the list to open.
+  const [chosen, setChosen] = useState(
+    () => new URLSearchParams(window.location.search).get('list') ?? 'gdp',
+  )
   const [sport, setSport] = useState('Cricket')
   const [group, setGroup] = useState('Test')
 
   useEffect(() => {
     const controller = new AbortController()
     getJson<{ rankings: Summary[] }>('/api/rankings', controller.signal)
-      .then((data) => setList(arrange(data.rankings)))
+      .then((data) => {
+        const all = arrange(data.rankings)
+        const wanted = new URLSearchParams(window.location.search).get('list')
+        const found = all.find((item) => item.id === wanted)
+        if (found) {
+          setCategory(found.category)
+          if (found.category === 'Sports') {
+            setSport(found.sport!)
+            setGroup(found.group!)
+          }
+        } else setChosen('gdp')
+        setList(all)
+      })
       .catch(() => {})
     return () => controller.abort()
   }, [])
+
+  // The address follows the list on screen, so it can be shared.
+  const title = list.find((item) => item.id === chosen)?.title
+  useEffect(() => {
+    if (!title) return
+    window.history.replaceState(null, '', `/rankings?list=${chosen}`)
+    document.title = `${title} · Orbivect`
+  }, [chosen, title])
 
   if (!list.length) return null
   const categories = [...new Set(list.map((item) => item.category))]

@@ -454,6 +454,30 @@ def country_profile(name: str = Query(max_length=60)) -> dict:
     }
 
 
+# Lists of cities, not countries. A city may share a country's name.
+CITY_LISTS = {"cities", "dense-cities"}
+
+
+@app.get("/api/country-ranks")
+def country_ranks(name: str = Query(max_length=60)) -> dict:
+    """Where a country stands in each official list it appears in."""
+    ranks = []
+    for item in rankings.everything():
+        if item["ours"] or item["category"] == "Sports" or item["id"] in CITY_LISTS:
+            continue
+        for place, row in enumerate(item["rows"], 1):
+            if row["name"] == name:
+                ranks.append({
+                    **{k: item[k] for k in ("id", "category", "title", "unit")},
+                    "place": place,
+                    "of": len(item["rows"]),
+                    "value": row["value"],
+                    "year": row.get("year"),
+                })
+                break
+    return {"ranks": ranks}
+
+
 @app.get("/api/rankings")
 def ranking_list() -> dict:
     listed = []

@@ -62,3 +62,14 @@ def test_totals_multiply_the_rate_by_population():
     years = {"doctors": {"A": "2020", "B": "2020"}, "nurses": {}, "beds": {}}
     doctors = rankings.totals(data, years)[0]
     assert doctors["rows"] == [{"name": "A", "value": 3000, "year": "2020"}]
+
+
+def test_country_ranks_give_the_place_in_each_list(monkeypatch):
+    def made(id_, names, ours=False):
+        rows = [{"name": n, "value": 1} for n in names]
+        return rankings._ranking(id_, "Economy", id_, "number", "x", rows, ours=ours)
+
+    lists = [made("gdp", ["A", "India"]), made("ours", ["India"], True), made("cities", ["India"])]
+    monkeypatch.setattr(rankings, "everything", lambda: lists)
+    ranks = TestClient(main.app).get("/api/country-ranks?name=India").json()["ranks"]
+    assert [(r["id"], r["place"], r["of"]) for r in ranks] == [("gdp", 2, 2)]
