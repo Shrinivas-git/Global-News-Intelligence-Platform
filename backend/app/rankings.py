@@ -16,7 +16,7 @@ import urllib.parse
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import arsenal
+from . import arsenal, colleges
 from .facts import _find_countries, _get, _query, save
 
 logger = logging.getLogger(__name__)
@@ -49,10 +49,27 @@ FIGURES = [
     ("hunger", "Agriculture & food", "Most hunger (share undernourished)", "SN.ITK.DEFC.ZS", "percent", False),
     ("health", "Health & education", "Most spent on health (share of GDP)", "SH.XPD.CHEX.GD.ZS", "percent", False),
     ("literacy", "Health & education", "Highest adult literacy", "SE.ADT.LITR.ZS", "percent", False),
+    ("doctors", "Health & education", "Most doctors per 1,000 people", "SH.MED.PHYS.ZS", "number", False),
+    ("nurses", "Health & education", "Most nurses and midwives per 1,000 people", "SH.MED.NUMW.P3", "number", False),
+    ("beds", "Health & education", "Most hospital beds per 1,000 people", "SH.MED.BEDS.ZS", "number", False),
+    ("college", "Health & education", "Highest college enrolment", "SE.TER.ENRR", "percent", False),
+    ("researchers", "Health & education", "Most researchers per million people", "SP.POP.SCIE.RD.P6", "number", False),
+    ("research-spend", "Health & education", "Most spent on research (share of GDP)", "GB.XPD.RSDV.GD.ZS", "percent", False),
     ("internet", "Technology", "Most people online", "IT.NET.USER.ZS", "percent", False),
     ("forest", "Environment", "Most forest cover", "AG.LND.FRST.ZS", "percent", False),
     ("co2", "Environment", "Most CO2 per person", "EN.GHG.CO2.PC.CE.AR5", "co2", False),
 ]
+
+# id, title, the per-1,000 list it is worked out from
+TOTALS = [
+    ("doctors-total", "Most doctors (estimated total)", "doctors"),
+    ("nurses-total", "Most nurses and midwives (estimated total)", "nurses"),
+    ("beds-total", "Most hospital beds (estimated total)", "beds"),
+]
+# College enrolment can pass 100% because older and foreign students are counted.
+NOTES = {
+    "college": "Students of any age as a share of the college-age group, so it can pass 100%.",
+}
 
 # Team codes used on the Wikipedia result pages.
 TEAMS = {
@@ -165,17 +182,34 @@ def _codes(countries: dict, prop: str) -> dict[str, str]:
     return {r["code"]: ids[r["item"].rsplit("/", 1)[1]] for r in rows}
 
 
+def totals(data: dict, years: dict) -> list[dict]:
+    """About how many there are: the rate per 1,000 times the population."""
+    rankings = []
+    for id_, title, rate in TOTALS:
+        people = data["population"]
+        values = {n: round(v * people[n] / 1000, -2) for n, v in data[rate].items() if n in people}
+        rankings.append(_ranking(
+            id_, "Health & education", title, "number", "World Bank",
+            _table(values, years[rate]),
+            "Our estimate: the World Bank rate per 1,000 people times the latest population. "
+            "The year shown is the year of the rate.",
+        ))
+    return rankings
+
+
 def build() -> dict:
     countries = _find_countries()
     names = _codes(countries, "P298")  # three-letter country code
     rankings = []
-    data = {}
+    data, dates = {}, {}
     for id_, category, title, code, unit, lowest in FIGURES:
         values, years = _indicator(code, names)
-        data[id_] = values
+        data[id_], dates[id_] = values, years
         rankings.append(
-            _ranking(id_, category, title, unit, "World Bank", _table(values, years, lowest))
+            _ranking(id_, category, title, unit, "World Bank", _table(values, years, lowest),
+                     NOTES.get(id_, ""))
         )
+    rankings += totals(data, dates)
 
     # Sports.
     now = datetime.now(timezone.utc).year
@@ -212,6 +246,7 @@ def build() -> dict:
                  "England's results count for the United Kingdom.", ours=True)
     )
     rankings += arsenal.build()
+    rankings += colleges.build()
     return {"updated": datetime.now(timezone.utc).date().isoformat(), "rankings": rankings}
 
 
