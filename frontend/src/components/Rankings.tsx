@@ -35,6 +35,12 @@ function format(value: number | string, unit: string) {
   return plain.format(value)
 }
 
+// The number inside a value, for the length of its bar. Text has none.
+function amount(value: number | string) {
+  if (typeof value === 'number') return Math.max(0, value)
+  return Number(/\d*\.?\d+/.exec(value.replaceAll(',', ''))?.[0] ?? 0)
+}
+
 async function getJson<T>(url: string, signal: AbortSignal) {
   const response = await fetch(url, { signal })
   if (!response.ok) throw new Error(`HTTP ${response.status}`)
@@ -58,6 +64,8 @@ function Table({ id, onCountry }: { id: string; onCountry: (name: string) => voi
   if (!ranking)
     return <p className="panel-copy">{failed ? 'Could not load this ranking.' : 'Loading…'}</p>
 
+  const largest = Math.max(0, ...ranking.rows.map((row) => amount(row.value)))
+
   // India is always shown, with its true place.
   const rows = ranking.rows
     .map((row, index) => ({ ...row, place: row.place ?? index + 1 }))
@@ -75,6 +83,7 @@ function Table({ id, onCountry }: { id: string; onCountry: (name: string) => voi
         {rows.map((row) => (
           <li
             key={`${row.place}-${row.name}`}
+            style={{ '--share': largest ? amount(row.value) / largest : 0 } as React.CSSProperties}
             className={
               row.name === 'India' || /\bIndia\b/.test(row.detail ?? '') ? 'rank-india' : undefined
             }

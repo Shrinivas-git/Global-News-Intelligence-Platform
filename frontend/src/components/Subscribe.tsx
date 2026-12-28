@@ -26,6 +26,7 @@ function Subscribe({ country = '' }: { country?: string }) {
   const [place, setPlace] = useState(country)
   const [message, setMessage] = useState('')
   const [busy, setBusy] = useState(false)
+  const [sent, setSent] = useState(0) // each success flies a new plane
 
   const submit = async (event: React.FormEvent) => {
     event.preventDefault()
@@ -44,6 +45,7 @@ function Subscribe({ country = '' }: { country?: string }) {
         }),
       })
       const body = await response.json()
+      if (response.ok) setSent((count) => count + 1)
       setMessage(
         response.ok
           ? body.message
@@ -132,6 +134,12 @@ function Subscribe({ country = '' }: { country?: string }) {
           <button type="submit" disabled={busy}>
             {busy ? 'Sending…' : 'Subscribe'}
           </button>
+          {sent > 0 && (
+            <svg key={sent} className="paper-plane" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M22 2 2 10l8 3.5L13.5 22 22 2Z" />
+              <path d="M22 2 10 13.500" />
+            </svg>
+          )}
         </div>
         <p className="subscribe-note" role="status">
           {message || 'We email you a link to confirm. Unsubscribe any time.'}

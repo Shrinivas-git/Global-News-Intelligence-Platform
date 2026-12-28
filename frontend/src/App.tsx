@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
+import { flushSync } from 'react-dom'
 import Advertise from './components/Advertise'
 import Brief from './components/Brief'
 import CountryProfile from './components/CountryProfile'
@@ -17,6 +18,7 @@ import WorldMap from './components/WorldMap'
 import { disasterColors } from './disasters'
 import type { Disaster } from './disasters'
 import { legendGradient } from './mapData'
+import { reducedMotion } from './motion'
 import { useStored } from './storage'
 import type { Article, Filters, NewsResponse } from './types'
 
@@ -118,17 +120,24 @@ function App() {
   useEffect(() => {
     document.title = onRankings ? 'Country and sports rankings · Orbivect' : 'Orbivect'
   }, [onRankings])
-  const goTo = (next: '/' | '/rankings') => {
+  // The new page opens as a circle from where the visitor clicked.
+  const goTo = (next: '/' | '/rankings', from?: { clientX: number; clientY: number }) => {
     if (next !== path) window.history.pushState(null, '', next)
-    setPath(next)
-    // After the new page is drawn.
-    setTimeout(() => window.scrollTo({ top: 0 }))
+    const show = () => {
+      flushSync(() => setPath(next))
+      window.scrollTo({ top: 0 })
+    }
+    if (!document.startViewTransition || reducedMotion()) return show()
+    const { style } = document.documentElement
+    style.setProperty('--wipe-x', `${from?.clientX ?? window.innerWidth / 2}px`)
+    style.setProperty('--wipe-y', `${from?.clientY ?? window.innerHeight / 2}px`)
+    document.startViewTransition(show)
   }
   const follow = (event: React.MouseEvent, next: '/' | '/rankings') => {
     // Leave "open in a new tab" clicks to the browser.
     if (event.ctrlKey || event.metaKey || event.shiftKey) return
     event.preventDefault()
-    goTo(next)
+    goTo(next, event)
   }
 
   const finishIntro = useCallback(() => setIntro(false), [])
@@ -378,6 +387,7 @@ function App() {
                   <span>Less news</span>
                   <div className="legend-gradient" style={{ background: legendGradient }} />
                   <span>More news</span>
+              {!india && <span className="sonar-key">◎ News in the last hour</span>}
                 </div>
               </div>
 

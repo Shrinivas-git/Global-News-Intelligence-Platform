@@ -11,6 +11,7 @@ import type { SelectedCountry } from '../App'
 import { disasterColors } from '../disasters'
 import type { Disaster } from '../disasters'
 import { activityColor, countries, mainlandBounds } from '../mapData'
+import Sonar from './Sonar'
 import type { CountryFeature } from '../mapData'
 
 interface WorldMapProps {
@@ -137,6 +138,7 @@ function WorldMap({ selectedCountry, counts, disasters, onCountrySelect }: World
         }}
       />
 
+      <Sonar />
       {topCountries.map((marker) => (
         <CircleMarker
           key={marker.name}
