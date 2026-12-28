@@ -1,8 +1,7 @@
-# Global News Intelligence Platform
+# Orbivect
 
-> **Status: Active Development — Project just started, ongoing build**
-
-A full-stack AI-powered news intelligence platform that visualizes real-time global events on an interactive world map. Click any country to receive an AI-curated news feed, category-filtered intelligence briefs, and analytics dashboards.
+Live world news on an interactive map. Click a country to read its headlines,
+filter by topic, follow trade news and see recent disasters.
 
 ---
 
@@ -22,12 +21,14 @@ A full-stack AI-powered news intelligence platform that visualizes real-time glo
 
 | Layer | Technology |
 |-------|-----------|
-| Frontend | React 18 + TypeScript, Zustand, React-Leaflet, Recharts |
-| Backend | FastAPI (Python 3.11), APScheduler |
-| Database | PostgreSQL 15, Redis 7 |
-| AI / ML | PyTorch, DistilBERT (classifier), BART-large-CNN (summarizer) |
-| News Sources | NewsAPI.org, GDELT Project API, RSS Feeds (BBC / Al Jazeera / Reuters) |
-| Testing | pytest + Hypothesis (backend), Vitest + fast-check (frontend) |
+| Frontend (Current) | React 19, TypeScript, Vite 8, Leaflet / React-Leaflet (`countries-ind.json` India POV boundaries) |
+| Frontend (Planned) | Zustand, Recharts, multi-layer controls & `EventDrawer` |
+| Backend (Current) | FastAPI (Python 3.11+), `feedparser`, `httpx`, `pytest` |
+| Backend (Target) | PostgreSQL 16 + `pgvector`, Redis 7, background ingestion worker |
+| AI / Intelligence (Target) | `pgvector` semantic event clustering + fast structured LLM extraction (cached per cluster, rule-based fallback) |
+| News & OSINT Sources (Commercial-Safe) | GDELT 2.0, NewsCatcher API, GDACS, USGS, NASA EONET/FIRMS, ReliefWeb, U.S. Federal Register, India PIB/RBI/DGFT, RSS metadata fallback |
+
+> See [docs/PRD.md](./docs/PRD.md) for the commercial positioning, legal compliance rules, and pricing model, and [docs/tasks/README.md](./docs/tasks/README.md) for the numbered task roadmap (`TASK-007`–`TASK-018`).
 
 ---
 
@@ -103,9 +104,39 @@ Graceful Degradation: NewsAPI → GDELT → RSS → mock seed data
 
 ---
 
-## Setup (Coming Soon)
+## Features
 
-> Full setup instructions will be added as the project progresses.
+Search, category, time and source filters, sorting, a live headline bar, an
+animated opening, and a free daily email by topic. Also: a week of history,
+grouped duplicate stories, country briefs, charts, saved and followed items,
+big-story alerts and a light mode. A trade tag and filter, keyword alerts, and
+a disaster layer (USGS earthquakes, NASA EONET storms, floods and volcanoes).
+An India map by state, fed by The Hindu, Indian Express and NDTV (state
+boundaries: DataMeet India, CC BY 4.0). For email, fill in the
+`SMTP_` settings in `.env`.
+
+## Setup
+
+Optional: copy `.env.example` to `.env` and add your news API keys.
+
+Start the backend (needs Docker):
+
+```bash
+docker compose up -d --build
+```
+
+Then start the frontend:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+The interactive map currently uses Natural Earth country boundaries (India point of view) and
+current headline counts. Headlines come from RSS feeds: BBC, Al Jazeera, The Guardian, DW,
+France 24, NPR, UN News and The Hindu.
+The database, cache and AI services are not yet connected.
 
 **Prerequisites (planned):**
 - Node.js 18+, Python 3.11+
@@ -117,24 +148,26 @@ Graceful Degradation: NewsAPI → GDELT → RSS → mock seed data
 
 ## Roadmap
 
-- [ ] Project scaffolding (frontend + backend structure)
-- [ ] World map with GeoJSON country boundaries
-- [ ] FastAPI backend with PostgreSQL + Redis
-- [ ] News ingestion pipeline (NewsAPI + GDELT + RSS)
-- [ ] DistilBERT classification pipeline
-- [ ] Country side panel + news cards
-- [ ] BART summarization service
-- [ ] Analytics dashboard
-- [ ] Search functionality
-- [ ] User preferences persistence
-- [ ] Docker Compose deployment setup
-- [ ] Full test suite (unit + property-based)
+- [x] `TASK-001`–`TASK-005` — Repo setup, React/Leaflet world map (`countries-ind.json`), live RSS feed & map colouring
+- [ ] `TASK-006` — Additional RSS sources *(active branch: `task-006-more-sources`)*
+- [x] `TASK-007` — PRD, legal sourcing rules, and commercial roadmap (`docs/PRD.md`, `docs/tasks/`)
+- [ ] `TASK-008` — Docker Compose with PostgreSQL 16 (`pgvector`), Redis 7, worker, and typed config
+- [ ] `TASK-009` — SQLAlchemy models, Alembic migrations, and `blocked_domains` kill-switch
+- [ ] `TASK-010` — `NewsProvider` protocol + GDACS, USGS, NASA EONET, U.S. Federal Register
+- [ ] `TASK-011` — GDELT 2.0 (≥5s paced), NewsCatcher API, ReliefWeb
+- [ ] `TASK-012` — India official regulatory feeds (PIB, RBI, DGFT)
+- [ ] `TASK-013` — Background ingestion worker, URL dedup & `pgvector` event clustering
+- [ ] `TASK-014` — Structured LLM extraction, inline `[S1]` citations & cost gate
+- [ ] `TASK-015` — Redis-cached `/api/map/activity`, `/api/events`, `/api/regulatory`
+- [ ] `TASK-016` — Frontend multi-layer map, filters & `EventDrawer`
+- [ ] `TASK-017` — Watchlists & idempotent Email / Telegram / Slack / Webhook alerts
+- [ ] `TASK-018` — Auth, Razorpay/Paddle billing, `/v1/*` API keys & MCP server
 
 ---
 
 ## Owner
 
-**Shrinivas Sondur** — MCA Final Year Portfolio Project
+**Shrinivas Sondur**
 
 ---
 
