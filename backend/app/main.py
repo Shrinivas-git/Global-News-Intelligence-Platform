@@ -13,7 +13,7 @@ from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel, Field
 
-from . import ai, facts, mailer, places, store, subscribers
+from . import ai, facts, mailer, places, rankings, store, subscribers
 from .categories import CATEGORIES
 from .dedupe import group
 from .disasters import get_disasters
@@ -88,12 +88,13 @@ async def _ai_loop() -> None:
 
 
 async def _facts_loop() -> None:
-    """Check once a day whether the saved country facts need fetching again."""
+    """Check once a day whether the saved facts or rankings need fetching again."""
     while True:
-        try:
-            await asyncio.to_thread(facts.refresh_if_old)
-        except Exception as error:  # the saved copy stays in use
-            logger.warning("Could not refresh country facts: %s", type(error).__name__)
+        for source in (facts, rankings):
+            try:
+                await asyncio.to_thread(source.refresh_if_old)
+            except Exception as error:  # the saved copy stays in use
+                logger.warning("Could not refresh %s: %s", source.__name__, type(error).__name__)
         await asyncio.sleep(86400)
 
 
@@ -427,8 +428,19 @@ def country_profile(name: str = Query(max_length=60)) -> dict:
         stories = group(filter_articles(_articles(), name, hours=168))
     except HTTPException:  # the facts are still worth showing
         stories = None
+    about = saved["countries"].get(name)
+    # The World Bank's population figure is newer than Wikidata's for many countries.
+    for ranking in rankings.load()["rankings"]:
+        if about and ranking["id"] == "population":
+            row = next((r for r in ranking["rows"] if r["name"] == name), None)
+            if row:
+                about = {
+                    **about,
+                    "population": round(row["value"]),
+                    "population_year": row["year"],
+                }
     return {
-        "facts": saved["countries"].get(name),
+        "facts": about,
         "updated": saved["updated"],
         "counts": stories
         if stories is None
@@ -440,6 +452,23 @@ def country_profile(name: str = Query(max_length=60)) -> dict:
             "conflict": sum(category_of(a) == "War & Conflict" for a in stories),
         },
     }
+
+
+@app.get("/api/rankings")
+def ranking_list() -> dict:
+    fields = ("id", "category", "title", "ours")
+    return {
+        "updated": rankings.load()["updated"],
+        "rankings": [{k: r[k] for k in fields} for r in rankings.everything()],
+    }
+
+
+@app.get("/api/rankings/{ranking_id}")
+def one_ranking(ranking_id: str) -> dict:
+    found = next((r for r in rankings.everything() if r["id"] == ranking_id), None)
+    if found is None:
+        raise HTTPException(404, "No such ranking")
+    return found
 
 
 @app.get("/api/stats")

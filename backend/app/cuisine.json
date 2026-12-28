@@ -1,0 +1,25 @@
+{
+  "about": "Our editors' pick. Edit this list to change the order.",
+  "list": [
+    ["Italy", "Pizza, pasta, gelato"],
+    ["India", "Biryani, dosa, butter chicken"],
+    ["China", "Dumplings, hotpot, Peking duck"],
+    ["Japan", "Sushi, ramen, tempura"],
+    ["Mexico", "Tacos, mole, guacamole"],
+    ["France", "Croissants, cheese, coq au vin"],
+    ["Thailand", "Pad thai, green curry, tom yum"],
+    ["Spain", "Paella, tapas, churros"],
+    ["Turkey", "Kebabs, baklava, meze"],
+    ["Greece", "Souvlaki, moussaka, Greek salad"],
+    ["South Korea", "Kimchi, bibimbap, barbecue"],
+    ["Vietnam", "Pho, banh mi, spring rolls"],
+    ["Lebanon", "Hummus, falafel, tabbouleh"],
+    ["Peru", "Ceviche, lomo saltado"],
+    ["Iran", "Kebabs, saffron rice, stews"],
+    ["Indonesia", "Nasi goreng, satay, rendang"],
+    ["Morocco", "Tagine, couscous, mint tea"],
+    ["United States of America", "Burgers, barbecue, apple pie"],
+    ["Brazil", "Feijoada, pao de queijo"],
+    ["Ethiopia", "Injera, doro wat"]
+  ]
+}

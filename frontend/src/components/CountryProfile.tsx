@@ -112,7 +112,7 @@ function CountryProfile({ name, onEmail }: { name: string; onEmail: () => void }
 
       {facts && (
         <p className="profile-source">
-          Facts: Wikidata. Leaders and description:{' '}
+          Facts: Wikidata; population: World Bank. Leaders and description:{' '}
           <a href={facts.wiki} target="_blank" rel="noreferrer">
             Wikipedia
           </a>{' '}

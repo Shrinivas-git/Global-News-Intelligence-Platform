@@ -363,13 +363,36 @@ button.status-chip:hover, button.status-chip[aria-pressed='true'] { border-color
 [data-theme='light'] :is(.profile-counts div, .profile-facts div) { border-color: #d5dee8; }
 [data-theme='light'] .profile-counts strong { color: #0e8f82; }
 
+/* Rankings */
+.rankings { margin-top: 20px; padding: 24px; border: 1px solid #1d3347; border-radius: 16px; background: rgba(10, 24, 38, 0.88); scroll-margin-top: 12px; }
+.rankings h2 { margin-bottom: 14px; }
+.rankings h3 { margin: 16px 0 8px; }
+.rankings .secondary-button { width: auto; padding-inline: 24px; }
+.rank-choices { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 14px; border-bottom: 1px solid #1d3347; }
+.rank-choices button { padding: 6px 0; border: 0; border-bottom: 2px solid transparent; color: #758b9d; background: none; font: inherit; font-size: 0.85rem; text-align: left; cursor: pointer; }
+.rank-choices button[aria-pressed='true'] { border-color: #55d6c9; color: inherit; }
+.rank-ours { max-width: 80ch; padding: 10px 14px; border: 1px solid #f7be50; border-radius: 10px; font-size: 0.82rem; line-height: 1.5; }
+.rank-list { margin: 0; padding: 0; list-style: none; }
+.rank-list li { display: grid; grid-template-columns: 38px minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 8px 10px; border-bottom: 1px solid #1d3347; }
+.rank-list b { color: #758b9d; }
+.rank-list button { justify-self: start; padding: 0; border: 0; color: inherit; background: none; font: inherit; text-align: left; cursor: pointer; }
+.rank-list button:hover { color: #55d6c9; }
+.rank-list em { max-width: 40ch; font-style: normal; text-align: right; }
+.rank-list small { color: #758b9d; }
+.rank-detail { grid-column: 2 / -1; font-size: 0.72rem; line-height: 1.4; }
+.rank-india { background: rgba(85, 214, 201, 0.12); }
+[data-theme='light'] :is(.rankings, .rank-list li, .rank-choices) { border-color: #d5dee8; }
+[data-theme='light'] .rankings { background: #fff; }
+
 /* Phones */
 @media (max-width: 600px) {
   .app-shell { padding: 12px; }
   .toolbar .chips, .watchlist { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; }
   .chip { white-space: nowrap; }
   .toolbar select { flex: 1; min-width: 0; }
-  .country-panel, .subscribe { padding: 18px; }
+  .country-panel, .subscribe, .rankings { padding: 18px; }
+  .rank-list li { grid-template-columns: 30px minmax(0, 1fr) auto; padding-inline: 4px; }
+  .rank-list em { max-width: 16ch; font-size: 0.82rem; }
   .insights { grid-template-columns: 1fr; }
   .map-card, .world-map { min-height: 380px; height: 380px; }
 }
