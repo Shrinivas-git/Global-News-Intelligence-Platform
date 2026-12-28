@@ -16,6 +16,7 @@ from . import mailer, store, subscribers
 from .categories import CATEGORIES
 from .dedupe import group
 from .disasters import get_disasters
+from .india import STATES, get_india_articles, states_in
 from .news import get_articles
 from .search import (
     COUNTRY_NAMES,
@@ -47,6 +48,7 @@ async def _digest_loop() -> None:
 
 def _warm() -> None:
     get_disasters()
+    get_india_articles()
     _articles()
 
 
@@ -115,22 +117,26 @@ def news(
     sort: str = Query("newest", pattern="^(newest|oldest|source)$"),
     limit: int = Query(30, ge=1, le=100),
 ) -> dict:
-    everything = _articles()
     chosen = [category] if category else None
-    matches = sort_articles(
-        group(filter_articles(everything, country, chosen, q, hours, source, trade)),
-        sort,
-    )
+    matches = filter_articles(_articles(), country, chosen, q, hours, source, trade)
+    others = filter_articles(_articles(), country, None, q, hours, source, trade)
+    return _listing(_articles(), matches, others, sort, limit)
+
+
+def _listing(
+    everything: list[dict],
+    matches: list[dict],
+    any_category: list[dict],
+    sort: str,
+    limit: int,
+) -> dict:
+    """One page of stories, with the numbers the filter buttons show."""
+    stories = sort_articles(group(matches), sort)
     # Category counts ignore the category filter, so every button shows its total.
-    totals = Counter(
-        category_of(a)
-        for a in group(
-            filter_articles(everything, country, None, q, hours, source, trade)
-        )
-    )
+    totals = Counter(category_of(a) for a in group(any_category))
     fields = ("title", "url", "source", "published")
     return {
-        "total": len(matches),
+        "total": len(stories),
         "articles": [
             {
                 **{k: a[k] for k in fields},
@@ -138,11 +144,65 @@ def news(
                 "also": a["also"],
                 "trade": is_trade(a["title"], a["summary"]),
             }
-            for a in matches[:limit]
+            for a in stories[:limit]
         ],
         "categories": {name: totals[name] for name in CATEGORIES},
         "sources": sorted({a["source"] for a in everything}, key=str.lower),
     }
+
+
+def _india() -> list[dict]:
+    """Indian feeds, plus world-feed stories that name an Indian state."""
+    indian = get_india_articles()
+    if indian is None:
+        raise HTTPException(502, "Could not reach the Indian news feeds")
+    known = {a["url"] for a in indian}
+    world = []
+    for article in _articles():
+        text = f"{article['title']} {article['summary']}"
+        if article["url"] not in known and "India" in countries_of(article):
+            world.append({**article, "states": states_in(text)})
+    return indian + world
+
+
+@app.get("/api/india/news")
+def india_news(
+    state: str = Query("", max_length=60),
+    category: str = Query("", max_length=40),
+    q: str = Query("", max_length=100),
+    hours: int = Query(0, ge=0, le=720),
+    source: str = Query("", max_length=80),
+    trade: bool = False,
+    sort: str = Query("newest", pattern="^(newest|oldest|source)$"),
+    limit: int = Query(30, ge=1, le=100),
+) -> dict:
+    if state and state not in STATES:
+        raise HTTPException(422, "Unknown state")
+    everything = _india()
+    in_state = [a for a in everything if not state or state in a["states"]]
+    chosen = [category] if category else None
+    return _listing(
+        everything,
+        filter_articles(in_state, "", chosen, q, hours, source, trade),
+        filter_articles(in_state, "", None, q, hours, source, trade),
+        sort,
+        limit,
+    )
+
+
+@app.get("/api/india/activity")
+def india_activity(
+    category: str = Query("", max_length=40),
+    q: str = Query("", max_length=100),
+    hours: int = Query(0, ge=0, le=720),
+    source: str = Query("", max_length=80),
+    trade: bool = False,
+) -> dict:
+    """How many current stories are about each state."""
+    matches = filter_articles(
+        _india(), "", [category] if category else None, q, hours, source, trade
+    )
+    return {"counts": Counter(n for a in group(matches) for n in a["states"])}
 
 
 @app.get("/api/activity")

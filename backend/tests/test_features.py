@@ -29,6 +29,7 @@ ARTICLES = [
 def test_classify():
     assert classify("India wins cricket world cup") == "Sports"
     assert classify("Something happened") == "General"
+    assert classify("Six killed in road accident") != "War & Conflict"
 
 
 def test_filters():

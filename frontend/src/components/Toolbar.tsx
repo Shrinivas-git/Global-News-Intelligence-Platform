@@ -2,7 +2,7 @@ import { categoryColors } from '../categories'
 import { countries } from '../mapData'
 import type { Filters } from '../types'
 
-const names = countries.features.map((country) => country.properties.name).sort()
+const countryNames = countries.features.map((country) => country.properties.name).sort()
 
 interface ToolbarProps {
   filters: Filters
@@ -10,14 +10,23 @@ interface ToolbarProps {
   sources: string[]
   onChange: (change: Partial<Filters>) => void
   onCountry: (name: string) => void
+  /** Places the search box can jump to; countries if not given. */
+  places?: string[]
 }
 
-function Toolbar({ filters, counts, sources, onChange, onCountry }: ToolbarProps) {
+function Toolbar({
+  filters,
+  counts,
+  sources,
+  onChange,
+  onCountry,
+  places = countryNames,
+}: ToolbarProps) {
   const typed = filters.q.trim().toLowerCase()
   const suggestions =
     typed.length < 2
       ? []
-      : names.filter((name) => name.toLowerCase().includes(typed)).slice(0, 5)
+      : places.filter((name) => name.toLowerCase().includes(typed)).slice(0, 5)
 
   return (
     <section className="toolbar">
@@ -27,8 +36,8 @@ function Toolbar({ filters, counts, sources, onChange, onCountry }: ToolbarProps
             type="search"
             value={filters.q}
             maxLength={100}
-            placeholder="Search headlines or a country…"
-            aria-label="Search headlines or a country"
+            placeholder="Search headlines or a place…"
+            aria-label="Search headlines or a place"
             onChange={(event) => onChange({ q: event.target.value })}
           />
           {suggestions.length > 0 && (

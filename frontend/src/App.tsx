@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import Brief from './components/Brief'
 import Footer from './components/Footer'
+import IndiaMap, { stateNames } from './components/IndiaMap'
 import Insights from './components/Insights'
 import KeywordAlerts from './components/KeywordAlerts'
 import type { Alert } from './components/KeywordAlerts'
@@ -38,6 +39,8 @@ async function getJson<T>(url: string, signal: AbortSignal) {
 function App() {
   const [intro, setIntro] = useState(true) // plays on every open and refresh
   const [filters, setFilters] = useState(savedFilters)
+  const [view, setView] = useStored<'world' | 'india'>('view', 'world')
+  const india = view === 'india'
   const [selectedCountry, setSelectedCountry] = useState<SelectedCountry | null>(null)
   const [counts, setCounts] = useState<Record<string, number>>({})
   const [news, setNews] = useState<{ key: string; data?: NewsResponse }>({ key: '' })
@@ -105,6 +108,21 @@ function App() {
     setLimit(30)
   }
 
+  const switchView = (next: 'world' | 'india') => {
+    if (next === view) return
+    setView(next)
+    setCounts({})
+    setShowSaved(false)
+    select(null)
+    change({ source: '', q: '' })
+  }
+  // Countries are picked from charts and follows, which belong to the world map.
+  const openCountry = (name: string) => {
+    switchView('world')
+    setShowSaved(false)
+    select({ name })
+  }
+
   useEffect(() => {
     localStorage.setItem('filters', JSON.stringify(filters))
   }, [filters])
@@ -122,8 +140,9 @@ function App() {
     source: filters.source,
     trade: String(filters.trade),
   }).toString()
-  const newsKey = `${shared}&${new URLSearchParams({
-    country: selectedCountry?.name ?? '',
+  const api = india ? '/api/india' : '/api'
+  const newsKey = `${api}/news?${shared}&${new URLSearchParams({
+    [india ? 'state' : 'country']: selectedCountry?.name ?? '',
     sort: filters.sort,
     limit: String(limit),
   })}`
@@ -132,10 +151,10 @@ function App() {
     const controller = new AbortController()
     // A short wait, so that typing does not send a request per letter.
     const timer = setTimeout(() => {
-      getJson<NewsResponse>(`/api/news?${newsKey}`, controller.signal)
+      getJson<NewsResponse>(newsKey, controller.signal)
         .then((data) => setNews({ key: newsKey, data }))
         .catch(() => !controller.signal.aborted && setNews({ key: newsKey }))
-      getJson<{ counts: Record<string, number> }>(`/api/activity?${shared}`, controller.signal)
+      getJson<{ counts: Record<string, number> }>(`${api}/activity?${shared}`, controller.signal)
         .then((data) => setCounts(data.counts))
         .catch(() => !controller.signal.aborted && setCounts({}))
     }, 250)
@@ -143,7 +162,7 @@ function App() {
       clearTimeout(timer)
       controller.abort()
     }
-  }, [newsKey, shared, tick])
+  }, [api, newsKey, shared, tick])
 
   // The moving bar always shows the latest, whatever the filters are.
   useEffect(() => {
@@ -211,7 +230,17 @@ function App() {
           </div>
         )}
 
+        <div className="view-switch" role="group" aria-label="Choose a map">
+          <button type="button" aria-pressed={!india} onClick={() => switchView('world')}>
+            🌍 World
+          </button>
+          <button type="button" aria-pressed={india} onClick={() => switchView('india')}>
+            India by state
+          </button>
+        </div>
+
         <Toolbar
+          places={india ? stateNames : undefined}
           filters={filters}
           counts={data?.categories ?? {}}
           sources={data?.sources ?? headlines?.sources ?? []}
@@ -223,12 +252,9 @@ function App() {
           <div className="watchlist">
             <strong>Following</strong>
             {watched.map((name) => (
-              <button key={name} type="button" className="chip" onClick={() => {
-                setShowSaved(false)
-                select({ name })
-              }}>
+              <button key={name} type="button" className="chip" onClick={() => openCountry(name)}>
                 {name}
-                <small>{counts[name] ?? 0}</small>
+                {!india && <small>{counts[name] ?? 0}</small>}
               </button>
             ))}
           </div>
@@ -238,6 +264,7 @@ function App() {
           tick={tick}
           onNews={setWordAlert}
           onShow={(word) => {
+            switchView('world')
             setShowSaved(false)
             select(null)
             change({ q: word, hours: 24 })
@@ -246,38 +273,48 @@ function App() {
 
         <section className="map-layout">
           <div className="map-card">
-            <WorldMap
-              selectedCountry={selectedCountry}
-              counts={counts}
-              disasters={showDisasters ? (disasters?.events ?? []) : []}
-              onCountrySelect={select}
-            />
-            <div className="disaster-control">
-              <button
-                type="button"
-                aria-pressed={showDisasters}
-                onClick={() => setShowDisasters(!showDisasters)}
-              >
-                ⚠ Disasters {showDisasters ? 'on' : 'off'}
-              </button>
-              {showDisasters && (
-                <div>
-                  {!disasters && 'Loading…'}
-                  {disasters?.failed && 'Could not load disaster data.'}
-                  {disasters && !disasters.failed && (
-                    <>
-                      {Object.entries(disasterColors).map(([kind, color]) => (
-                        <span key={kind}>
-                          <i style={{ background: color }} />
-                          {kind} {disasters.events.filter((e) => e.kind === kind).length}
-                        </span>
-                      ))}
-                      <small>USGS · NASA EONET</small>
-                    </>
+            {india ? (
+              <IndiaMap
+                selected={selectedCountry?.name}
+                counts={counts}
+                onSelect={(name) => select({ name })}
+              />
+            ) : (
+              <>
+                <WorldMap
+                  selectedCountry={selectedCountry}
+                  counts={counts}
+                  disasters={showDisasters ? (disasters?.events ?? []) : []}
+                  onCountrySelect={select}
+                />
+                <div className="disaster-control">
+                  <button
+                    type="button"
+                    aria-pressed={showDisasters}
+                    onClick={() => setShowDisasters(!showDisasters)}
+                  >
+                    ⚠ Disasters {showDisasters ? 'on' : 'off'}
+                  </button>
+                  {showDisasters && (
+                    <div>
+                      {!disasters && 'Loading…'}
+                      {disasters?.failed && 'Could not load disaster data.'}
+                      {disasters && !disasters.failed && (
+                        <>
+                          {Object.entries(disasterColors).map(([kind, color]) => (
+                            <span key={kind}>
+                              <i style={{ background: color }} />
+                              {kind} {disasters.events.filter((e) => e.kind === kind).length}
+                            </span>
+                          ))}
+                          <small>USGS · NASA EONET</small>
+                        </>
+                      )}
+                    </div>
                   )}
                 </div>
-              )}
-            </div>
+              </>
+            )}
             <div className="legend map-legend">
               <span>Less news</span>
               <div className="legend-gradient" style={{ background: legendGradient }} />
@@ -303,9 +340,15 @@ function App() {
               </>
             ) : (
               <>
-                <p className="eyebrow">{selectedCountry ? 'Selected country' : 'Around the world'}</p>
+                <p className="eyebrow">{selectedCountry
+                    ? india
+                      ? 'Selected state'
+                      : 'Selected country'
+                    : india
+                      ? 'Across India'
+                      : 'Around the world'}</p>
                 <h2>{selectedCountry?.name ?? 'Top headlines'}</h2>
-                {selectedCountry && (
+                {selectedCountry && !india && (
                   <button
                     type="button"
                     className="follow"
@@ -328,7 +371,7 @@ function App() {
                   </p>
                 ) : (
                   <div className={loading ? 'news-scroll is-loading' : 'news-scroll'}>
-                    {selectedCountry && (
+                    {selectedCountry && !india && (
                       <Brief key={selectedCountry.name} country={selectedCountry.name} />
                     )}
                     {data.total === 0 && (
@@ -344,7 +387,7 @@ function App() {
                 )}
                 {selectedCountry && (
                   <button type="button" className="secondary-button" onClick={() => select(null)}>
-                    Back to the whole world
+                    {india ? 'Back to all of India' : 'Back to the whole world'}
                   </button>
                 )}
               </>
@@ -352,15 +395,16 @@ function App() {
           </aside>
         </section>
 
-        <Insights
-          tick={tick}
-          onCountry={(name) => {
-            setShowSaved(false)
-            select({ name })
-            window.scrollTo({ top: 0 })
-          }}
-        />
-        <Subscribe country={selectedCountry?.name ?? ''} />
+        {!india && (
+          <Insights
+            tick={tick}
+            onCountry={(name) => {
+              openCountry(name)
+              window.scrollTo({ top: 0 })
+            }}
+          />
+        )}
+        <Subscribe country={india ? '' : (selectedCountry?.name ?? '')} />
         <Footer sources={headlines?.sources ?? []} onReplay={() => setIntro(true)} />
         {!intro && (
           <div className="toasts">

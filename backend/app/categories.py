@@ -3,7 +3,7 @@
 import re
 
 KEYWORDS = {
-    "War & Conflict": "war|attacks?|strikes?|military|troops|missiles?|drones?|ceasefire|army|killed|bomb\\w*|militants?|rebels?",
+    "War & Conflict": "war|attacks?|strikes?|military|troops|missiles?|drones?|ceasefire|army|bomb\\w*|militants?|rebels?",
     "Politics": "elections?|president|prime minister|parliament|government|minister|votes?|protests?|opposition|coup",
     "Diplomacy": "talks|summit|diplomat\\w*|treaty|sanctions?|ambassador|united nations|nato|agreement",
     "Economy": "econom\\w*|markets?|trade|tariffs?|inflation|bank\\w*|stocks?|oil prices?|jobs|gdp|exports?|imports?",

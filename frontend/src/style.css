@@ -407,3 +407,12 @@ button.status-chip:hover, button.status-chip[aria-pressed='true'] { border-color
 .brand { display: flex; align-items: center; gap: 14px; }
 .brand img { border-radius: 14px; }
 .intro-logo { display: block; width: 64px; height: 64px; margin: 0 auto 14px; animation: rise 0.8s 0.6s both; }
+
+/* World / India switch */
+.view-switch { display: inline-flex; gap: 4px; margin-bottom: 12px; padding: 4px; border: 1px solid #24415a; border-radius: 999px; }
+.view-switch button { padding: 8px 20px; border: 0; border-radius: 999px; color: #91a5b7; background: transparent; font-weight: 700; cursor: pointer; transition: background 0.25s, color 0.25s; }
+.view-switch button[aria-pressed='true'] { color: #04131a; background: #55d6c9; }
+@media (max-width: 600px) { .view-switch { display: grid; grid-template-columns: 1fr 1fr; } }
+
+/* No box around a clicked region; keyboard users still see a ring. */
+.leaflet-interactive:focus:not(:focus-visible) { outline: none; }
