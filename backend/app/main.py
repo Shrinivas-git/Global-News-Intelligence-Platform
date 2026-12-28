@@ -13,7 +13,7 @@ from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel, Field
 
-from . import ai, facts, mailer, places, rankings, store, subscribers
+from . import ai, facts, mailer, places, rankings, sports, store, subscribers
 from .categories import CATEGORIES
 from .dedupe import group
 from .disasters import get_disasters
@@ -90,7 +90,7 @@ async def _ai_loop() -> None:
 async def _facts_loop() -> None:
     """Check once a day whether the saved facts or rankings need fetching again."""
     while True:
-        for source in (facts, rankings):
+        for source in (facts, rankings, sports):
             try:
                 await asyncio.to_thread(source.refresh_if_old)
             except Exception as error:  # the saved copy stays in use
@@ -456,16 +456,24 @@ def country_profile(name: str = Query(max_length=60)) -> dict:
 
 @app.get("/api/rankings")
 def ranking_list() -> dict:
-    fields = ("id", "category", "title", "ours")
-    return {
-        "updated": rankings.load()["updated"],
-        "rankings": [{k: r[k] for k in fields} for r in rankings.everything()],
-    }
+    listed = []
+    for item in _every_ranking():
+        entry = {k: item[k] for k in ("id", "category", "title", "ours")}
+        if item["category"] == "Sports":
+            # Sports are picked by sport, then by group. Ours compare countries.
+            entry["sport"] = item.get("sport", "Countries")
+            entry["group"] = item.get("group", "Our scores")
+        listed.append(entry)
+    return {"updated": rankings.load()["updated"], "rankings": listed}
+
+
+def _every_ranking() -> list[dict]:
+    return [*rankings.everything(), *sports.everything()]
 
 
 @app.get("/api/rankings/{ranking_id}")
 def one_ranking(ranking_id: str) -> dict:
-    found = next((r for r in rankings.everything() if r["id"] == ranking_id), None)
+    found = next((r for r in _every_ranking() if r["id"] == ranking_id), None)
     if found is None:
         raise HTTPException(404, "No such ranking")
     return found

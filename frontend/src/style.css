@@ -371,6 +371,8 @@ button.status-chip:hover, button.status-chip[aria-pressed='true'] { border-color
 .rank-choices { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 14px; border-bottom: 1px solid #1d3347; }
 .rank-choices button { padding: 6px 0; border: 0; border-bottom: 2px solid transparent; color: #758b9d; background: none; font: inherit; font-size: 0.85rem; text-align: left; cursor: pointer; }
 .rank-choices button[aria-pressed='true'] { border-color: #55d6c9; color: inherit; }
+.rank-sports { margin-top: 12px; }
+.profile-source a { text-decoration: underline; }
 .rank-ours { max-width: 80ch; padding: 10px 14px; border: 1px solid #f7be50; border-radius: 10px; font-size: 0.82rem; line-height: 1.5; }
 .rank-list { margin: 0; padding: 0; list-style: none; }
 .rank-list li { display: grid; grid-template-columns: 38px minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 8px 10px; border-bottom: 1px solid #1d3347; }
