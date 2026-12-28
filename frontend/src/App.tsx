@@ -9,6 +9,7 @@ import KeywordAlerts from './components/KeywordAlerts'
 import type { Alert } from './components/KeywordAlerts'
 import Intro from './components/Intro'
 import NewsList from './components/NewsList'
+import Popup from './components/Popup'
 import Rankings from './components/Rankings'
 import Subscribe from './components/Subscribe'
 import Toolbar from './components/Toolbar'
@@ -54,7 +55,14 @@ function App() {
   const [watched, setWatched] = useStored<string[]>('watched', [])
   const [theme, setTheme] = useStored<'dark' | 'light'>('theme', 'dark')
   const [showSaved, setShowSaved] = useState(false)
+  const [path, setPath] = useState(window.location.pathname)
+  const onRankings = path.replace(/\/$/, '') === '/rankings'
   const [emailCountry, setEmailCountry] = useState('')
+  const [popup, setPopup] = useState<'subscribe' | 'advertise'>()
+  const openEmail = (country = '') => {
+    setEmailCountry(country)
+    setPopup('subscribe')
+  }
   const [alert, setAlert] = useState<Article>()
   const [wordAlert, setWordAlert] = useState<Alert>()
   const [showDisasters, setShowDisasters] = useStored('showDisasters', false)
@@ -100,6 +108,28 @@ function App() {
       .catch(() => {})
     return () => controller.abort()
   }, [tick])
+
+  // Two pages, without reloading, so the opening animation does not replay.
+  useEffect(() => {
+    const back = () => setPath(window.location.pathname)
+    window.addEventListener('popstate', back)
+    return () => window.removeEventListener('popstate', back)
+  }, [])
+  useEffect(() => {
+    document.title = onRankings ? 'Country and sports rankings · Orbivect' : 'Orbivect'
+  }, [onRankings])
+  const goTo = (next: '/' | '/rankings') => {
+    if (next !== path) window.history.pushState(null, '', next)
+    setPath(next)
+    // After the new page is drawn.
+    setTimeout(() => window.scrollTo({ top: 0 }))
+  }
+  const follow = (event: React.MouseEvent, next: '/' | '/rankings') => {
+    // Leave "open in a new tab" clicks to the browser.
+    if (event.ctrlKey || event.metaKey || event.shiftKey) return
+    event.preventDefault()
+    goTo(next)
+  }
 
   const finishIntro = useCallback(() => setIntro(false), [])
 
@@ -194,6 +224,11 @@ function App() {
             </div>
           </div>
           <div className="header-actions">
+            {onRankings && (
+              <a className="status-chip" href="/" onClick={(event) => follow(event, '/')}>
+                ← Back to the news
+              </a>
+            )}
             <button
               type="button"
               className="status-chip"
@@ -201,245 +236,259 @@ function App() {
             >
               {theme === 'dark' ? '☀ Light' : '🌙 Dark'}
             </button>
-            <button
-              type="button"
-              className="status-chip"
-              aria-pressed={showSaved}
-              onClick={() => setShowSaved(!showSaved)}
-            >
-              ★ Saved ({saved.length})
-            </button>
-            <a className="status-chip" href="#rankings">
-              🏆 Rankings
-            </a>
-            <a className="status-chip" href="#subscribe">
+            <button type="button" className="status-chip" onClick={() => openEmail()}>
               Get email updates
-            </a>
-            <div className="status-chip">
-              <span className="status-dot" />
-              {status}
-            </div>
+            </button>
+            {!onRankings && (
+              <>
+                <button
+                  type="button"
+                  className="status-chip"
+                  aria-pressed={showSaved}
+                  onClick={() => setShowSaved(!showSaved)}
+                >
+                  ★ Saved ({saved.length})
+                </button>
+                <a
+                  className="status-chip"
+                  href="/rankings"
+                  onClick={(event) => follow(event, '/rankings')}
+                >
+                  🏆 Rankings
+                </a>
+                <div className="status-chip">
+                  <span className="status-dot" />
+                  {status}
+                </div>
+              </>
+            )}
           </div>
         </header>
 
-        {headlines && headlines.articles.length > 0 && (
-          <div className="ticker">
-            <strong>LATEST</strong>
-            <div>
-              <div className="ticker-track">
-                {[...headlines.articles, ...headlines.articles].map((article, index) => (
-                  <a key={index} href={article.url} target="_blank" rel="noreferrer">
-                    {article.title}
-                  </a>
-                ))}
-              </div>
-            </div>
-          </div>
-        )}
-
-        <div className="view-switch" role="group" aria-label="Choose a map">
-          <button type="button" aria-pressed={!india} onClick={() => switchView('world')}>
-            🌍 World
-          </button>
-          <button type="button" aria-pressed={india} onClick={() => switchView('india')}>
-            India by state
-          </button>
-        </div>
-
-        <Toolbar
-          places={india ? stateNames : undefined}
-          filters={filters}
-          counts={data?.categories ?? {}}
-          sources={data?.sources ?? headlines?.sources ?? []}
-          onChange={change}
-          onCountry={(name) => select({ name })}
-        />
-
-        {watched.length > 0 && (
-          <div className="watchlist">
-            <strong>Following</strong>
-            {watched.map((name) => (
-              <button key={name} type="button" className="chip" onClick={() => openCountry(name)}>
-                {name}
-                {!india && <small>{counts[name] ?? 0}</small>}
-              </button>
-            ))}
-          </div>
-        )}
-
-        <KeywordAlerts
-          tick={tick}
-          onNews={setWordAlert}
-          onShow={(word) => {
-            switchView('world')
-            setShowSaved(false)
-            select(null)
-            change({ q: word, hours: 24 })
-          }}
-        />
-
-        <section className="map-layout">
-          <div className="map-card">
-            {india ? (
-              <IndiaMap
-                selected={selectedCountry?.name}
-                counts={counts}
-                onSelect={(name) => select({ name })}
-              />
-            ) : (
-              <>
-                <WorldMap
-                  selectedCountry={selectedCountry}
-                  counts={counts}
-                  disasters={showDisasters ? (disasters?.events ?? []) : []}
-                  onCountrySelect={select}
-                />
-                <div className="disaster-control">
-                  <button
-                    type="button"
-                    aria-pressed={showDisasters}
-                    onClick={() => setShowDisasters(!showDisasters)}
-                  >
-                    ⚠ Disasters {showDisasters ? 'on' : 'off'}
-                  </button>
-                  {showDisasters && (
-                    <div>
-                      {!disasters && 'Loading…'}
-                      {disasters?.failed && 'Could not load disaster data.'}
-                      {disasters && !disasters.failed && (
-                        <>
-                          {Object.entries(disasterColors).map(([kind, color]) => (
-                            <span key={kind}>
-                              <i style={{ background: color }} />
-                              {kind} {disasters.events.filter((e) => e.kind === kind).length}
-                            </span>
-                          ))}
-                          <small>USGS · NASA EONET</small>
-                        </>
-                      )}
-                    </div>
-                  )}
-                </div>
-              </>
-            )}
-            <div className="legend map-legend">
-              <span>Less news</span>
-              <div className="legend-gradient" style={{ background: legendGradient }} />
-              <span>More news</span>
-            </div>
-          </div>
-
-          <aside className="country-panel">
-            {showSaved ? (
-              <>
-                <p className="eyebrow">Kept in this browser</p>
-                <h2>Saved stories</h2>
-                <div className="news-scroll">
-                  {saved.length === 0 ? (
-                    <p className="panel-copy">Press “☆ Save” on a story to keep it here.</p>
-                  ) : (
-                    <NewsList articles={saved} saved={saved} onToggleSave={toggleSave} />
-                  )}
-                </div>
-                <button type="button" className="secondary-button" onClick={() => setShowSaved(false)}>
-                  Back to the news
-                </button>
-              </>
-            ) : (
-              <>
-                <p className="eyebrow">{selectedCountry
-                    ? india
-                      ? 'Selected state'
-                      : 'Selected country'
-                    : india
-                      ? 'Across India'
-                      : 'Around the world'}</p>
-                <h2>{selectedCountry?.name ?? 'Top headlines'}</h2>
-                {selectedCountry && !india && (
-                  <button
-                    type="button"
-                    className="follow"
-                    aria-pressed={watched.includes(selectedCountry.name)}
-                    onClick={() => toggleWatch(selectedCountry.name)}
-                  >
-                    {watched.includes(selectedCountry.name) ? '✓ Following' : '+ Follow'}
-                  </button>
-                )}
-                {data && (india || !selectedCountry) && (
-                  <p className="result-count">
-                    {data.total} {data.total === 1 ? 'story' : 'stories'}
-                  </p>
-                )}
-                {!data ? (
-                  <p className="panel-copy">
-                    {loading
-                      ? 'Loading news…'
-                      : 'Could not load the news. Check that the backend is running.'}
-                  </p>
-                ) : (
-                  <div
-                    key={selectedCountry?.name}
-                    className={loading ? 'news-scroll is-loading' : 'news-scroll'}
-                  >
-                    {selectedCountry && !india && (
-                      <>
-                        <CountryProfile
-                          name={selectedCountry.name}
-                          onEmail={() => {
-                            setEmailCountry(selectedCountry.name)
-                            // After the form has been filled in.
-                            setTimeout(() =>
-                              document.getElementById('subscribe')?.scrollIntoView(),
-                            )
-                          }}
-                        />
-                        <p className="result-count">
-                          {data.total} {data.total === 1 ? 'story' : 'stories'}
-                        </p>
-                      </>
-                    )}
-                    {selectedCountry && india && (
-                      <Brief key={selectedCountry.name} place={selectedCountry.name} kind="state" />
-                    )}
-                    {data.total === 0 && (
-                      <p className="panel-copy">Nothing matches. Try removing a filter.</p>
-                    )}
-                    <NewsList articles={data.articles} saved={saved} onToggleSave={toggleSave} />
-                    {data.total > data.articles.length && limit < 100 && (
-                      <button type="button" className="secondary-button" onClick={() => setLimit(100)}>
-                        Show more
-                      </button>
-                    )}
-                  </div>
-                )}
-                {selectedCountry && (
-                  <button type="button" className="secondary-button" onClick={() => select(null)}>
-                    {india ? 'Back to all of India' : 'Back to the whole world'}
-                  </button>
-                )}
-              </>
-            )}
-          </aside>
-        </section>
-
-        {!india && (
-          <Insights
-            tick={tick}
+        {onRankings ? (
+          <Rankings
             onCountry={(name) => {
               openCountry(name)
-              window.scrollTo({ top: 0 })
+              goTo('/')
             }}
           />
+        ) : (
+          <>
+            {headlines && headlines.articles.length > 0 && (
+              <div className="ticker">
+                <strong>LATEST</strong>
+                <div>
+                  <div className="ticker-track">
+                    {[...headlines.articles, ...headlines.articles].map((article, index) => (
+                      <a key={index} href={article.url} target="_blank" rel="noreferrer">
+                        {article.title}
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            )}
+
+            <div className="view-switch" role="group" aria-label="Choose a map">
+              <button type="button" aria-pressed={!india} onClick={() => switchView('world')}>
+                🌍 World
+              </button>
+              <button type="button" aria-pressed={india} onClick={() => switchView('india')}>
+                India by state
+              </button>
+            </div>
+
+            <Toolbar
+              places={india ? stateNames : undefined}
+              filters={filters}
+              counts={data?.categories ?? {}}
+              sources={data?.sources ?? headlines?.sources ?? []}
+              onChange={change}
+              onCountry={(name) => select({ name })}
+            />
+
+            {watched.length > 0 && (
+              <div className="watchlist">
+                <strong>Following</strong>
+                {watched.map((name) => (
+                  <button key={name} type="button" className="chip" onClick={() => openCountry(name)}>
+                    {name}
+                    {!india && <small>{counts[name] ?? 0}</small>}
+                  </button>
+                ))}
+              </div>
+            )}
+
+            <KeywordAlerts
+              tick={tick}
+              onNews={setWordAlert}
+              onShow={(word) => {
+                switchView('world')
+                setShowSaved(false)
+                select(null)
+                change({ q: word, hours: 24 })
+              }}
+            />
+
+            <section className="map-layout">
+              <div className="map-card">
+                {india ? (
+                  <IndiaMap
+                    selected={selectedCountry?.name}
+                    counts={counts}
+                    onSelect={(name) => select({ name })}
+                  />
+                ) : (
+                  <>
+                    <WorldMap
+                      selectedCountry={selectedCountry}
+                      counts={counts}
+                      disasters={showDisasters ? (disasters?.events ?? []) : []}
+                      onCountrySelect={select}
+                    />
+                    <div className="disaster-control">
+                      <button
+                        type="button"
+                        aria-pressed={showDisasters}
+                        onClick={() => setShowDisasters(!showDisasters)}
+                      >
+                        ⚠ Disasters {showDisasters ? 'on' : 'off'}
+                      </button>
+                      {showDisasters && (
+                        <div>
+                          {!disasters && 'Loading…'}
+                          {disasters?.failed && 'Could not load disaster data.'}
+                          {disasters && !disasters.failed && (
+                            <>
+                              {Object.entries(disasterColors).map(([kind, color]) => (
+                                <span key={kind}>
+                                  <i style={{ background: color }} />
+                                  {kind} {disasters.events.filter((e) => e.kind === kind).length}
+                                </span>
+                              ))}
+                              <small>USGS · NASA EONET</small>
+                            </>
+                          )}
+                        </div>
+                      )}
+                    </div>
+                  </>
+                )}
+                <div className="legend map-legend">
+                  <span>Less news</span>
+                  <div className="legend-gradient" style={{ background: legendGradient }} />
+                  <span>More news</span>
+                </div>
+              </div>
+
+              <aside className="country-panel">
+                {showSaved ? (
+                  <>
+                    <p className="eyebrow">Kept in this browser</p>
+                    <h2>Saved stories</h2>
+                    <div className="news-scroll">
+                      {saved.length === 0 ? (
+                        <p className="panel-copy">Press “☆ Save” on a story to keep it here.</p>
+                      ) : (
+                        <NewsList articles={saved} saved={saved} onToggleSave={toggleSave} />
+                      )}
+                    </div>
+                    <button type="button" className="secondary-button" onClick={() => setShowSaved(false)}>
+                      Back to the news
+                    </button>
+                  </>
+                ) : (
+                  <>
+                    <p className="eyebrow">{selectedCountry
+                        ? india
+                          ? 'Selected state'
+                          : 'Selected country'
+                        : india
+                          ? 'Across India'
+                          : 'Around the world'}</p>
+                    <h2>{selectedCountry?.name ?? 'Top headlines'}</h2>
+                    {selectedCountry && !india && (
+                      <button
+                        type="button"
+                        className="follow"
+                        aria-pressed={watched.includes(selectedCountry.name)}
+                        onClick={() => toggleWatch(selectedCountry.name)}
+                      >
+                        {watched.includes(selectedCountry.name) ? '✓ Following' : '+ Follow'}
+                      </button>
+                    )}
+                    {data && (india || !selectedCountry) && (
+                      <p className="result-count">
+                        {data.total} {data.total === 1 ? 'story' : 'stories'}
+                      </p>
+                    )}
+                    {!data ? (
+                      <p className="panel-copy">
+                        {loading
+                          ? 'Loading news…'
+                          : 'Could not load the news. Check that the backend is running.'}
+                      </p>
+                    ) : (
+                      <div
+                        key={selectedCountry?.name}
+                        className={loading ? 'news-scroll is-loading' : 'news-scroll'}
+                      >
+                        {selectedCountry && !india && (
+                          <>
+                            <CountryProfile
+                              name={selectedCountry.name}
+                              onEmail={() => openEmail(selectedCountry.name)}
+                            />
+                            <p className="result-count">
+                              {data.total} {data.total === 1 ? 'story' : 'stories'}
+                            </p>
+                          </>
+                        )}
+                        {selectedCountry && india && (
+                          <Brief key={selectedCountry.name} place={selectedCountry.name} kind="state" />
+                        )}
+                        {data.total === 0 && (
+                          <p className="panel-copy">Nothing matches. Try removing a filter.</p>
+                        )}
+                        <NewsList articles={data.articles} saved={saved} onToggleSave={toggleSave} />
+                        {data.total > data.articles.length && limit < 100 && (
+                          <button type="button" className="secondary-button" onClick={() => setLimit(100)}>
+                            Show more
+                          </button>
+                        )}
+                      </div>
+                    )}
+                    {selectedCountry && (
+                      <button type="button" className="secondary-button" onClick={() => select(null)}>
+                        {india ? 'Back to all of India' : 'Back to the whole world'}
+                      </button>
+                    )}
+                  </>
+                )}
+              </aside>
+            </section>
+
+            {!india && (
+              <Insights
+                tick={tick}
+                onCountry={(name) => {
+                  openCountry(name)
+                  window.scrollTo({ top: 0 })
+                }}
+              />
+            )}
+          </>
         )}
-        <Rankings
-          onCountry={(name) => {
-            openCountry(name)
-            window.scrollTo({ top: 0 })
-          }}
+        <Footer
+          sources={headlines?.sources ?? []}
+          onSubscribe={() => openEmail()}
+          onAdvertise={() => setPopup('advertise')}
         />
-        <Subscribe key={`email-${emailCountry}`} country={emailCountry} />
-        <Advertise />
-        <Footer sources={headlines?.sources ?? []} onReplay={() => setIntro(true)} />
+        {popup && (
+          <Popup onClose={() => setPopup(undefined)}>
+            {popup === 'subscribe' ? <Subscribe country={emailCountry} /> : <Advertise />}
+          </Popup>
+        )}
         {!intro && (
           <div className="toasts">
             {[
