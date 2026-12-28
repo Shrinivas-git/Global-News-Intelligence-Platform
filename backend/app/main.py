@@ -12,14 +12,13 @@ from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel, Field
 
-from . import mailer, store, subscribers
+from . import mailer, places, store, subscribers
 from .categories import CATEGORIES
 from .dedupe import group
 from .disasters import get_disasters
 from .india import STATES, get_india_articles, states_in
 from .news import get_articles
 from .search import (
-    COUNTRY_NAMES,
     category_of,
     countries_of,
     filter_articles,
@@ -31,9 +30,13 @@ logger = logging.getLogger(__name__)
 
 
 def _send_digests() -> None:
-    articles = get_articles()
-    if articles:
-        subscribers.send_due_digests(group(articles))
+    try:
+        articles = _india()  # Indian feeds, with the state of each story
+    except HTTPException:
+        articles = []
+    known = {a["url"] for a in articles}
+    articles += [a for a in _articles() if a["url"] not in known]
+    subscribers.send_due_digests(articles)
 
 
 async def _digest_loop() -> None:
@@ -223,7 +226,8 @@ def activity(
 class Subscription(BaseModel):
     email: str = Field(max_length=254)
     topics: list[str] = Field(min_length=1, max_length=len(CATEGORIES))
-    country: str = Field("", max_length=60)
+    place_type: str = Field("world", max_length=10)
+    place: str = Field("", max_length=60)
 
 
 _requests: dict[str, list[float]] = defaultdict(list)
@@ -234,10 +238,11 @@ def subscribe(body: Subscription, request: Request) -> dict:
     email = body.email.strip().lower()
     if not re.fullmatch(r"[^@\s,;<>]+@[^@\s,;<>]+\.[a-z]{2,}", email):
         raise HTTPException(422, "Enter a valid email address")
-    if set(body.topics) - set(CATEGORIES) or (
-        body.country and body.country not in COUNTRY_NAMES
-    ):
-        raise HTTPException(422, "Unknown topic or country")
+    place = body.place.strip()
+    if set(body.topics) - set(CATEGORIES):
+        raise HTTPException(422, "Unknown topic")
+    if not places.is_valid(body.place_type, place):
+        raise HTTPException(422, "Choose a place from the list, or type a city name")
     if not mailer.is_configured():
         raise HTTPException(503, "Email is not set up on this server yet")
 
@@ -248,7 +253,7 @@ def subscribe(body: Subscription, request: Request) -> dict:
     _requests[ip] = [*recent, time.time()]
 
     try:
-        subscribers.request_subscription(email, body.topics, body.country)
+        subscribers.request_subscription(email, body.topics, body.place_type, place)
     except Exception as error:
         logger.exception("Could not send the confirmation email")
         raise HTTPException(502, "Could not send the email") from error

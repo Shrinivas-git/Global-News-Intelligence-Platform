@@ -404,7 +404,7 @@ function App() {
             }}
           />
         )}
-        <Subscribe country={india ? '' : (selectedCountry?.name ?? '')} />
+        <Subscribe />
         <Footer sources={headlines?.sources ?? []} onReplay={() => setIntro(true)} />
         {!intro && (
           <div className="toasts">

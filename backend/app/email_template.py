@@ -60,7 +60,9 @@ def _heading(title: str, intro: str) -> str:
     )
 
 
-def digest(articles: list[dict], app_url: str, unsubscribe_url: str) -> str:
+def digest(
+    articles: list[dict], app_url: str, unsubscribe_url: str, note: str = ""
+) -> str:
     stories = []
     for article in articles:
         category = article.get("category") or "General"
@@ -74,6 +76,11 @@ def digest(articles: list[dict], app_url: str, unsubscribe_url: str) -> str:
     today = f"{datetime.now():%d %B %Y}"
     content = (
         _heading("Your news today", f"{today} · {len(articles)} stories picked for your topics.")
+        + (
+            f'<p style="margin:12px 0 0;padding:12px 14px;border-radius:10px;background:#07111a;font-size:13px;color:#f7be50">{escape(note)}</p>'
+            if note
+            else ""
+        )
         + "".join(stories)
         + '<div style="padding-top:16px">'
         + _button("Open the world map", app_url)
@@ -87,10 +94,12 @@ def digest(articles: list[dict], app_url: str, unsubscribe_url: str) -> str:
     return _page(articles[0]["title"], content, footer)
 
 
-def confirmation(confirm_url: str) -> str:
+def confirmation(confirm_url: str, summary: str = "") -> str:
     content = _heading(
         "One click to start",
         "Someone asked for daily Orbivect news for this address. Confirm to start getting it.",
+    ) + (
+        f'<p style="margin:0 0 8px;font-size:14px;color:#f1f5f9">{escape(summary)}</p>'
     ) + _button("Confirm my email", confirm_url)
     return _page(
         "Confirm your Orbivect news updates",
