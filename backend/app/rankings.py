@@ -16,6 +16,7 @@ import urllib.parse
 from datetime import datetime, timezone
 from pathlib import Path
 
+from . import arsenal
 from .facts import _find_countries, _get, _query, save
 
 logger = logging.getLogger(__name__)
@@ -210,6 +211,7 @@ def build() -> dict:
                  "The average of our Olympic, football and cricket scores, each out of 100. "
                  "England's results count for the United Kingdom.", ours=True)
     )
+    rankings += arsenal.build()
     return {"updated": datetime.now(timezone.utc).date().isoformat(), "rankings": rankings}
 
 

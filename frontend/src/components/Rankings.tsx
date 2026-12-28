@@ -32,6 +32,8 @@ function format(value: number | string, unit: string) {
   if (unit === 'km2') return `${short.format(value)} km²`
   if (unit === 'tonnes') return `${short.format(value)} tonnes`
   if (unit === 'co2') return `${plain.format(value)} t`
+  if (unit === 'km') return `${plain.format(value)} km`
+  if (unit === 'mach') return `Mach ${plain.format(value)}`
   return plain.format(value)
 }
 
@@ -79,6 +81,7 @@ function Table({ id, onCountry }: { id: string; onCountry: (name: string) => voi
           <strong>Orbivect’s view.</strong> Our own ranking, not an official one. {ranking.method}
         </p>
       )}
+      {!ranking.ours && ranking.method && <p className="profile-source">{ranking.method}</p>}
       <ol className="rank-list">
         {rows.map((row) => (
           <li

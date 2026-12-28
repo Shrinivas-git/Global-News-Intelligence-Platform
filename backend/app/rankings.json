@@ -18834,6 +18834,2672 @@
      "value": 0.01
     }
    ]
+  },
+  {
+   "id": "warheads",
+   "category": "Defence",
+   "title": "Nuclear warheads",
+   "unit": "count",
+   "source": "Wikipedia",
+   "method": "Figures are estimates gathered on Wikipedia from different sources and years, so treat small gaps with caution. Countries with none, or no figure, are left out.",
+   "ours": false,
+   "rows": [
+    {
+     "name": "Russia",
+     "value": 4400
+    },
+    {
+     "name": "United States of America",
+     "value": 3700
+    },
+    {
+     "name": "China",
+     "value": 620
+    },
+    {
+     "name": "France",
+     "value": 290
+    },
+    {
+     "name": "United Kingdom",
+     "value": 225
+    },
+    {
+     "name": "India",
+     "value": 190
+    },
+    {
+     "name": "Pakistan",
+     "value": 170
+    },
+    {
+     "name": "Israel",
+     "value": 90
+    },
+    {
+     "name": "North Korea",
+     "value": 60
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_countries_by_level_of_military_equipment"
+  },
+  {
+   "id": "carriers",
+   "category": "Defence",
+   "title": "Aircraft carriers",
+   "unit": "count",
+   "source": "Wikipedia",
+   "method": "Figures are estimates gathered on Wikipedia from different sources and years, so treat small gaps with caution. Countries with none, or no figure, are left out.",
+   "ours": false,
+   "rows": [
+    {
+     "name": "United States of America",
+     "value": 11
+    },
+    {
+     "name": "China",
+     "value": 3
+    },
+    {
+     "name": "Egypt",
+     "value": 2,
+     "detail": "2 (Helicopter)"
+    },
+    {
+     "name": "India",
+     "value": 2
+    },
+    {
+     "name": "Italy",
+     "value": 2
+    },
+    {
+     "name": "Japan",
+     "value": 2
+    },
+    {
+     "name": "United Kingdom",
+     "value": 2
+    },
+    {
+     "name": "France",
+     "value": 1
+    },
+    {
+     "name": "Indonesia",
+     "value": 1
+    },
+    {
+     "name": "Russia",
+     "value": 1,
+     "detail": "1 (inactive)"
+    },
+    {
+     "name": "Spain",
+     "value": 1
+    },
+    {
+     "name": "Thailand",
+     "value": 1,
+     "detail": "1 (Non Operational)"
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_countries_by_level_of_military_equipment"
+  },
+  {
+   "id": "combat-aircraft",
+   "category": "Defence",
+   "title": "Combat aircraft",
+   "unit": "count",
+   "source": "Wikipedia",
+   "method": "Figures are estimates gathered on Wikipedia from different sources and years, so treat small gaps with caution. Countries with none, or no figure, are left out.",
+   "ours": false,
+   "rows": [
+    {
+     "name": "United States of America",
+     "value": 2718
+    },
+    {
+     "name": "China",
+     "value": 1814
+    },
+    {
+     "name": "Russia",
+     "value": 1559
+    },
+    {
+     "name": "India",
+     "value": 600
+    },
+    {
+     "name": "North Korea",
+     "value": 455
+    },
+    {
+     "name": "Pakistan",
+     "value": 421
+    },
+    {
+     "name": "Saudi Arabia",
+     "value": 364
+    },
+    {
+     "name": "South Korea",
+     "value": 340
+    },
+    {
+     "name": "Egypt",
+     "value": 332
+    },
+    {
+     "name": "Turkey",
+     "value": 291
+    },
+    {
+     "name": "Israel",
+     "value": 284
+    },
+    {
+     "name": "Japan",
+     "value": 271
+    },
+    {
+     "name": "Taiwan",
+     "value": 270
+    },
+    {
+     "name": "France",
+     "value": 245
+    },
+    {
+     "name": "Greece",
+     "value": 232
+    },
+    {
+     "name": "Italy",
+     "value": 221
+    },
+    {
+     "name": "Germany",
+     "value": 209
+    },
+    {
+     "name": "United Arab Emirates",
+     "value": 155
+    },
+    {
+     "name": "Spain",
+     "value": 152
+    },
+    {
+     "name": "United Kingdom",
+     "value": 145
+    },
+    {
+     "name": "Brazil",
+     "value": 128
+    },
+    {
+     "name": "Kazakhstan",
+     "value": 126
+    },
+    {
+     "name": "Morocco",
+     "value": 117
+    },
+    {
+     "name": "Thailand",
+     "value": 113
+    },
+    {
+     "name": "Ukraine",
+     "value": 111
+    },
+    {
+     "name": "Poland",
+     "value": 109
+    },
+    {
+     "name": "Belarus",
+     "value": 105
+    },
+    {
+     "name": "Algeria",
+     "value": 102
+    },
+    {
+     "name": "Singapore",
+     "value": 100
+    },
+    {
+     "name": "Indonesia",
+     "value": 97
+    },
+    {
+     "name": "Sweden",
+     "value": 94
+    },
+    {
+     "name": "Myanmar",
+     "value": 92
+    },
+    {
+     "name": "Angola",
+     "value": 89
+    },
+    {
+     "name": "Canada",
+     "value": 86
+    },
+    {
+     "name": "Australia",
+     "value": 84
+    },
+    {
+     "name": "Sudan",
+     "value": 83
+    },
+    {
+     "name": "Uzbekistan",
+     "value": 83
+    },
+    {
+     "name": "Vietnam",
+     "value": 80
+    },
+    {
+     "name": "Yemen",
+     "value": 78
+    },
+    {
+     "name": "Qatar",
+     "value": 74
+    },
+    {
+     "name": "Venezuela",
+     "value": 71
+    },
+    {
+     "name": "Iraq",
+     "value": 68
+    },
+    {
+     "name": "Mexico",
+     "value": 68
+    },
+    {
+     "name": "Jordan",
+     "value": 63
+    },
+    {
+     "name": "Bangladesh",
+     "value": 58
+    },
+    {
+     "name": "Netherlands",
+     "value": 58
+    },
+    {
+     "name": "Chile",
+     "value": 57
+    },
+    {
+     "name": "Oman",
+     "value": 56
+    },
+    {
+     "name": "Colombia",
+     "value": 55
+    },
+    {
+     "name": "Finland",
+     "value": 55
+    },
+    {
+     "name": "Turkmenistan",
+     "value": 55
+    },
+    {
+     "name": "Switzerland",
+     "value": 53
+    },
+    {
+     "name": "Norway",
+     "value": 52
+    },
+    {
+     "name": "Iran",
+     "value": 50
+    },
+    {
+     "name": "Romania",
+     "value": 49
+    },
+    {
+     "name": "Peru",
+     "value": 48
+    },
+    {
+     "name": "Belgium",
+     "value": 44
+    },
+    {
+     "name": "Kuwait",
+     "value": 40
+    },
+    {
+     "name": "Philippines",
+     "value": 39
+    },
+    {
+     "name": "Cuba",
+     "value": 38
+    },
+    {
+     "name": "Malaysia",
+     "value": 38
+    },
+    {
+     "name": "Nigeria",
+     "value": 38
+    },
+    {
+     "name": "Denmark",
+     "value": 34
+    },
+    {
+     "name": "Argentina",
+     "value": 32
+    },
+    {
+     "name": "Zambia",
+     "value": 32
+    },
+    {
+     "name": "Azerbaijan",
+     "value": 31
+    },
+    {
+     "name": "Republic of Serbia",
+     "value": 30
+    },
+    {
+     "name": "Ethiopia",
+     "value": 29
+    },
+    {
+     "name": "Czechia",
+     "value": 28
+    },
+    {
+     "name": "South Africa",
+     "value": 26
+    },
+    {
+     "name": "Portugal",
+     "value": 25
+    },
+    {
+     "name": "Slovakia",
+     "value": 24
+    },
+    {
+     "name": "Kenya",
+     "value": 23
+    },
+    {
+     "name": "Libya",
+     "value": 20
+    },
+    {
+     "name": "Zimbabwe",
+     "value": 20
+    },
+    {
+     "name": "Bulgaria",
+     "value": 19
+    },
+    {
+     "name": "Bahrain",
+     "value": 17
+    },
+    {
+     "name": "Armenia",
+     "value": 16
+    },
+    {
+     "name": "Austria",
+     "value": 15
+    },
+    {
+     "name": "Honduras",
+     "value": 15
+    },
+    {
+     "name": "Hungary",
+     "value": 14
+    },
+    {
+     "name": "Tunisia",
+     "value": 14
+    },
+    {
+     "name": "United Republic of Tanzania",
+     "value": 14
+    },
+    {
+     "name": "El Salvador",
+     "value": 13
+    },
+    {
+     "name": "Mali",
+     "value": 13
+    },
+    {
+     "name": "Botswana",
+     "value": 11
+    },
+    {
+     "name": "Croatia",
+     "value": 11
+    },
+    {
+     "name": "Togo",
+     "value": 11
+    },
+    {
+     "name": "Georgia",
+     "value": 10
+    },
+    {
+     "name": "Uganda",
+     "value": 10
+    },
+    {
+     "name": "Chad",
+     "value": 9
+    },
+    {
+     "name": "Ecuador",
+     "value": 9
+    },
+    {
+     "name": "Eritrea",
+     "value": 9
+    },
+    {
+     "name": "Lebanon",
+     "value": 9
+    },
+    {
+     "name": "Namibia",
+     "value": 9
+    },
+    {
+     "name": "Democratic Republic of the Congo",
+     "value": 8
+    },
+    {
+     "name": "Dominican Republic",
+     "value": 8
+    },
+    {
+     "name": "Ghana",
+     "value": 8
+    },
+    {
+     "name": "Mozambique",
+     "value": 8
+    },
+    {
+     "name": "Uruguay",
+     "value": 7
+    },
+    {
+     "name": "Cameroon",
+     "value": 6
+    },
+    {
+     "name": "Gabon",
+     "value": 6
+    },
+    {
+     "name": "Paraguay",
+     "value": 6
+    },
+    {
+     "name": "Sri Lanka",
+     "value": 5
+    },
+    {
+     "name": "Equatorial Guinea",
+     "value": 4
+    },
+    {
+     "name": "Guatemala",
+     "value": 4
+    },
+    {
+     "name": "Kyrgyzstan",
+     "value": 4
+    },
+    {
+     "name": "Laos",
+     "value": 4
+    },
+    {
+     "name": "Maldives",
+     "value": 4
+    },
+    {
+     "name": "Mauritania",
+     "value": 4
+    },
+    {
+     "name": "Burkina Faso",
+     "value": 3
+    },
+    {
+     "name": "Guinea",
+     "value": 3
+    },
+    {
+     "name": "Mongolia",
+     "value": 2
+    },
+    {
+     "name": "Niger",
+     "value": 2
+    },
+    {
+     "name": "Republic of the Congo",
+     "value": 2
+    },
+    {
+     "name": "Gambia",
+     "value": 1
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_countries_by_level_of_military_equipment"
+  },
+  {
+   "id": "helicopters",
+   "category": "Defence",
+   "title": "Attack helicopters",
+   "unit": "count",
+   "source": "Wikipedia",
+   "method": "Figures are estimates gathered on Wikipedia from different sources and years, so treat small gaps with caution. Countries with none, or no figure, are left out.",
+   "ours": false,
+   "rows": [
+    {
+     "name": "United States of America",
+     "value": 867
+    },
+    {
+     "name": "China",
+     "value": 500
+    },
+    {
+     "name": "Russia",
+     "value": 404
+    },
+    {
+     "name": "Egypt",
+     "value": 152
+    },
+    {
+     "name": "India",
+     "value": 127
+    },
+    {
+     "name": "Japan",
+     "value": 101
+    },
+    {
+     "name": "South Korea",
+     "value": 96
+    },
+    {
+     "name": "Taiwan",
+     "value": 96
+    },
+    {
+     "name": "Turkey",
+     "value": 95
+    },
+    {
+     "name": "Algeria",
+     "value": 75
+    },
+    {
+     "name": "France",
+     "value": 67
+    },
+    {
+     "name": "Pakistan",
+     "value": 65
+    },
+    {
+     "name": "Angola",
+     "value": 56
+    },
+    {
+     "name": "Germany",
+     "value": 51
+    },
+    {
+     "name": "Iran",
+     "value": 50
+    },
+    {
+     "name": "Saudi Arabia",
+     "value": 47
+    },
+    {
+     "name": "Australia",
+     "value": 45
+    },
+    {
+     "name": "Israel",
+     "value": 43
+    },
+    {
+     "name": "Sudan",
+     "value": 40
+    },
+    {
+     "name": "United Kingdom",
+     "value": 40
+    },
+    {
+     "name": "Philippines",
+     "value": 38
+    },
+    {
+     "name": "Italy",
+     "value": 36
+    },
+    {
+     "name": "Iraq",
+     "value": 35
+    },
+    {
+     "name": "Ukraine",
+     "value": 35
+    },
+    {
+     "name": "Uzbekistan",
+     "value": 33
+    },
+    {
+     "name": "Kazakhstan",
+     "value": 32
+    },
+    {
+     "name": "Jordan",
+     "value": 29
+    },
+    {
+     "name": "Bahrain",
+     "value": 28
+    },
+    {
+     "name": "Colombia",
+     "value": 28
+    },
+    {
+     "name": "Greece",
+     "value": 28
+    },
+    {
+     "name": "Netherlands",
+     "value": 28
+    },
+    {
+     "name": "Poland",
+     "value": 28
+    },
+    {
+     "name": "United Arab Emirates",
+     "value": 28
+    },
+    {
+     "name": "Azerbaijan",
+     "value": 26
+    },
+    {
+     "name": "Republic of Serbia",
+     "value": 26
+    },
+    {
+     "name": "Qatar",
+     "value": 24
+    },
+    {
+     "name": "Spain",
+     "value": 24
+    },
+    {
+     "name": "Belarus",
+     "value": 21
+    },
+    {
+     "name": "Syria",
+     "value": 20
+    },
+    {
+     "name": "Singapore",
+     "value": 19
+    },
+    {
+     "name": "Ethiopia",
+     "value": 18
+    },
+    {
+     "name": "Peru",
+     "value": 18
+    },
+    {
+     "name": "Czechia",
+     "value": 17
+    },
+    {
+     "name": "Kuwait",
+     "value": 16
+    },
+    {
+     "name": "Nigeria",
+     "value": 16
+    },
+    {
+     "name": "Cyprus",
+     "value": 15
+    },
+    {
+     "name": "Indonesia",
+     "value": 15
+    },
+    {
+     "name": "Belgium",
+     "value": 14
+    },
+    {
+     "name": "Cameroon",
+     "value": 14
+    },
+    {
+     "name": "South Sudan",
+     "value": 14
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "value": 13
+    },
+    {
+     "name": "Bulgaria",
+     "value": 13
+    },
+    {
+     "name": "Cambodia",
+     "value": 13
+    },
+    {
+     "name": "Chad",
+     "value": 13
+    },
+    {
+     "name": "Montenegro",
+     "value": 13
+    },
+    {
+     "name": "Brazil",
+     "value": 12
+    },
+    {
+     "name": "Cuba",
+     "value": 12
+    },
+    {
+     "name": "Myanmar",
+     "value": 12
+    },
+    {
+     "name": "Nepal",
+     "value": 12
+    },
+    {
+     "name": "South Africa",
+     "value": 11
+    },
+    {
+     "name": "Sri Lanka",
+     "value": 11
+    },
+    {
+     "name": "Ghana",
+     "value": 10
+    },
+    {
+     "name": "North Macedonia",
+     "value": 10
+    },
+    {
+     "name": "Panama",
+     "value": 10
+    },
+    {
+     "name": "Turkmenistan",
+     "value": 10
+    },
+    {
+     "name": "Guinea",
+     "value": 9
+    },
+    {
+     "name": "Mauritius",
+     "value": 9
+    },
+    {
+     "name": "Uganda",
+     "value": 9
+    },
+    {
+     "name": "Venezuela",
+     "value": 9
+    },
+    {
+     "name": "Eritrea",
+     "value": 8
+    },
+    {
+     "name": "Hungary",
+     "value": 8
+    },
+    {
+     "name": "New Zealand",
+     "value": 8
+    },
+    {
+     "name": "Slovenia",
+     "value": 8
+    },
+    {
+     "name": "Armenia",
+     "value": 7
+    },
+    {
+     "name": "Bolivia",
+     "value": 7
+    },
+    {
+     "name": "Democratic Republic of the Congo",
+     "value": 7
+    },
+    {
+     "name": "Djibouti",
+     "value": 7
+    },
+    {
+     "name": "Honduras",
+     "value": 7
+    },
+    {
+     "name": "Namibia",
+     "value": 7
+    },
+    {
+     "name": "Nicaragua",
+     "value": 7
+    },
+    {
+     "name": "Niger",
+     "value": 7
+    },
+    {
+     "name": "Thailand",
+     "value": 7
+    },
+    {
+     "name": "Botswana",
+     "value": 6
+    },
+    {
+     "name": "Georgia",
+     "value": 6
+    },
+    {
+     "name": "Malta",
+     "value": 6
+    },
+    {
+     "name": "Zimbabwe",
+     "value": 6
+    },
+    {
+     "name": "Burkina Faso",
+     "value": 5
+    },
+    {
+     "name": "Equatorial Guinea",
+     "value": 5
+    },
+    {
+     "name": "Rwanda",
+     "value": 5
+    },
+    {
+     "name": "Senegal",
+     "value": 5
+    },
+    {
+     "name": "Zambia",
+     "value": 5
+    },
+    {
+     "name": "Burundi",
+     "value": 4
+    },
+    {
+     "name": "Gabon",
+     "value": 4
+    },
+    {
+     "name": "Guatemala",
+     "value": 4
+    },
+    {
+     "name": "Ivory Coast",
+     "value": 4
+    },
+    {
+     "name": "Latvia",
+     "value": 4
+    },
+    {
+     "name": "Mali",
+     "value": 4
+    },
+    {
+     "name": "Tajikistan",
+     "value": 4
+    },
+    {
+     "name": "Togo",
+     "value": 4
+    },
+    {
+     "name": "Uruguay",
+     "value": 4
+    },
+    {
+     "name": "Costa Rica",
+     "value": 3
+    },
+    {
+     "name": "Estonia",
+     "value": 3
+    },
+    {
+     "name": "Kenya",
+     "value": 3
+    },
+    {
+     "name": "Lesotho",
+     "value": 3
+    },
+    {
+     "name": "Madagascar",
+     "value": 3
+    },
+    {
+     "name": "Mauritania",
+     "value": 3
+    },
+    {
+     "name": "Suriname",
+     "value": 3
+    },
+    {
+     "name": "Jamaica",
+     "value": 2
+    },
+    {
+     "name": "Kyrgyzstan",
+     "value": 2
+    },
+    {
+     "name": "Malawi",
+     "value": 2
+    },
+    {
+     "name": "Mozambique",
+     "value": 2
+    },
+    {
+     "name": "Republic of the Congo",
+     "value": 2
+    },
+    {
+     "name": "Sierra Leone",
+     "value": 2
+    },
+    {
+     "name": "Trinidad and Tobago",
+     "value": 2
+    },
+    {
+     "name": "Central African Republic",
+     "value": 1
+    },
+    {
+     "name": "Guyana",
+     "value": 1
+    },
+    {
+     "name": "Libya",
+     "value": 1
+    },
+    {
+     "name": "United Republic of Tanzania",
+     "value": 1
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_countries_by_level_of_military_equipment"
+  },
+  {
+   "id": "tanks",
+   "category": "Defence",
+   "title": "Main battle tanks",
+   "unit": "count",
+   "source": "Wikipedia",
+   "method": "Figures are estimates gathered on Wikipedia from different sources and years, so treat small gaps with caution. Countries with none, or no figure, are left out.",
+   "ours": false,
+   "rows": [
+    {
+     "name": "China",
+     "value": 5870
+    },
+    {
+     "name": "North Korea",
+     "value": 4895
+    },
+    {
+     "name": "United States of America",
+     "value": 4650
+    },
+    {
+     "name": "Russia",
+     "value": 4200
+    },
+    {
+     "name": "India",
+     "value": 3913
+    },
+    {
+     "name": "Egypt",
+     "value": 3620
+    },
+    {
+     "name": "Pakistan",
+     "value": 2450
+    },
+    {
+     "name": "Turkey",
+     "value": 2284
+    },
+    {
+     "name": "Vietnam",
+     "value": 1999
+    },
+    {
+     "name": "Iran",
+     "value": 1996
+    },
+    {
+     "name": "South Korea",
+     "value": 1831
+    },
+    {
+     "name": "Eritrea",
+     "value": 1756
+    },
+    {
+     "name": "Algeria",
+     "value": 1632
+    },
+    {
+     "name": "Israel",
+     "value": 1370
+    },
+    {
+     "name": "Greece",
+     "value": 1365
+    },
+    {
+     "name": "Jordan",
+     "value": 1365
+    },
+    {
+     "name": "Ukraine",
+     "value": 1121
+    },
+    {
+     "name": "Taiwan",
+     "value": 1110
+    },
+    {
+     "name": "Saudi Arabia",
+     "value": 960
+    },
+    {
+     "name": "Azerbaijan",
+     "value": 920
+    },
+    {
+     "name": "Morocco",
+     "value": 916
+    },
+    {
+     "name": "Iraq",
+     "value": 848
+    },
+    {
+     "name": "Poland",
+     "value": 808
+    },
+    {
+     "name": "Ethiopia",
+     "value": 680
+    },
+    {
+     "name": "Turkmenistan",
+     "value": 654
+    },
+    {
+     "name": "Japan",
+     "value": 518
+    },
+    {
+     "name": "Belarus",
+     "value": 517
+    },
+    {
+     "name": "Brazil",
+     "value": 469
+    },
+    {
+     "name": "Sudan",
+     "value": 465
+    },
+    {
+     "name": "Mongolia",
+     "value": 420
+    },
+    {
+     "name": "Thailand",
+     "value": 420
+    },
+    {
+     "name": "Romania",
+     "value": 377
+    },
+    {
+     "name": "Kuwait",
+     "value": 368
+    },
+    {
+     "name": "United Arab Emirates",
+     "value": 353
+    },
+    {
+     "name": "Argentina",
+     "value": 348
+    },
+    {
+     "name": "Uzbekistan",
+     "value": 340
+    },
+    {
+     "name": "Spain",
+     "value": 327
+    },
+    {
+     "name": "Bangladesh",
+     "value": 320
+    },
+    {
+     "name": "Nigeria",
+     "value": 317
+    },
+    {
+     "name": "Indonesia",
+     "value": 313
+    },
+    {
+     "name": "Angola",
+     "value": 310
+    },
+    {
+     "name": "Kazakhstan",
+     "value": 300
+    },
+    {
+     "name": "Libya",
+     "value": 300
+    },
+    {
+     "name": "Germany",
+     "value": 295
+    },
+    {
+     "name": "Chile",
+     "value": 270
+    },
+    {
+     "name": "Republic of Serbia",
+     "value": 265
+    },
+    {
+     "name": "Peru",
+     "value": 240
+    },
+    {
+     "name": "Uganda",
+     "value": 240
+    },
+    {
+     "name": "Georgia",
+     "value": 235
+    },
+    {
+     "name": "United Kingdom",
+     "value": 227
+    },
+    {
+     "name": "Cuba",
+     "value": 225
+    },
+    {
+     "name": "France",
+     "value": 222
+    },
+    {
+     "name": "Armenia",
+     "value": 221
+    },
+    {
+     "name": "Bulgaria",
+     "value": 215
+    },
+    {
+     "name": "Kyrgyzstan",
+     "value": 215
+    },
+    {
+     "name": "Hungary",
+     "value": 208
+    },
+    {
+     "name": "Lebanon",
+     "value": 204
+    },
+    {
+     "name": "Finland",
+     "value": 200
+    },
+    {
+     "name": "Italy",
+     "value": 200
+    },
+    {
+     "name": "Kenya",
+     "value": 188
+    },
+    {
+     "name": "Myanmar",
+     "value": 186
+    },
+    {
+     "name": "Bahrain",
+     "value": 180
+    },
+    {
+     "name": "Democratic Republic of the Congo",
+     "value": 174
+    },
+    {
+     "name": "Venezuela",
+     "value": 173
+    },
+    {
+     "name": "Syria",
+     "value": 168
+    },
+    {
+     "name": "South Africa",
+     "value": 157
+    },
+    {
+     "name": "Nicaragua",
+     "value": 147
+    },
+    {
+     "name": "Switzerland",
+     "value": 134
+    },
+    {
+     "name": "Laos",
+     "value": 130
+    },
+    {
+     "name": "Sweden",
+     "value": 120
+    },
+    {
+     "name": "Oman",
+     "value": 117
+    },
+    {
+     "name": "Singapore",
+     "value": 97
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "value": 91
+    },
+    {
+     "name": "Chad",
+     "value": 90
+    },
+    {
+     "name": "Tunisia",
+     "value": 84
+    },
+    {
+     "name": "South Sudan",
+     "value": 81
+    },
+    {
+     "name": "Croatia",
+     "value": 78
+    },
+    {
+     "name": "Canada",
+     "value": 74
+    },
+    {
+     "name": "Czechia",
+     "value": 65
+    },
+    {
+     "name": "Qatar",
+     "value": 62
+    },
+    {
+     "name": "Sri Lanka",
+     "value": 62
+    },
+    {
+     "name": "Mozambique",
+     "value": 60
+    },
+    {
+     "name": "Australia",
+     "value": 59
+    },
+    {
+     "name": "Austria",
+     "value": 58
+    },
+    {
+     "name": "Ecuador",
+     "value": 55
+    },
+    {
+     "name": "Bolivia",
+     "value": 54
+    },
+    {
+     "name": "Norway",
+     "value": 52
+    },
+    {
+     "name": "Malaysia",
+     "value": 48
+    },
+    {
+     "name": "Slovenia",
+     "value": 46
+    },
+    {
+     "name": "Slovakia",
+     "value": 45
+    },
+    {
+     "name": "United Republic of Tanzania",
+     "value": 45
+    },
+    {
+     "name": "Denmark",
+     "value": 44
+    },
+    {
+     "name": "Cyprus",
+     "value": 41
+    },
+    {
+     "name": "Republic of the Congo",
+     "value": 41
+    },
+    {
+     "name": "Albania",
+     "value": 40
+    },
+    {
+     "name": "Zimbabwe",
+     "value": 40
+    },
+    {
+     "name": "Portugal",
+     "value": 37
+    },
+    {
+     "name": "Tajikistan",
+     "value": 37
+    },
+    {
+     "name": "Mauritania",
+     "value": 35
+    },
+    {
+     "name": "Rwanda",
+     "value": 34
+    },
+    {
+     "name": "North Macedonia",
+     "value": 31
+    },
+    {
+     "name": "Zambia",
+     "value": 30
+    },
+    {
+     "name": "Burundi",
+     "value": 20
+    },
+    {
+     "name": "Uruguay",
+     "value": 15
+    },
+    {
+     "name": "Dominican Republic",
+     "value": 10
+    },
+    {
+     "name": "Guatemala",
+     "value": 10
+    },
+    {
+     "name": "Guinea-Bissau",
+     "value": 10
+    },
+    {
+     "name": "Ivory Coast",
+     "value": 10
+    },
+    {
+     "name": "Yemen",
+     "value": 5
+    },
+    {
+     "name": "Namibia",
+     "value": 2
+    },
+    {
+     "name": "Togo",
+     "value": 2
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_countries_by_level_of_military_equipment"
+  },
+  {
+   "id": "destroyers",
+   "category": "Defence",
+   "title": "Destroyers",
+   "unit": "count",
+   "source": "Wikipedia",
+   "method": "Figures are estimates gathered on Wikipedia from different sources and years, so treat small gaps with caution. Countries with none, or no figure, are left out.",
+   "ours": false,
+   "rows": [
+    {
+     "name": "United States of America",
+     "value": 78
+    },
+    {
+     "name": "China",
+     "value": 52
+    },
+    {
+     "name": "Japan",
+     "value": 34
+    },
+    {
+     "name": "South Korea",
+     "value": 14
+    },
+    {
+     "name": "India",
+     "value": 13
+    },
+    {
+     "name": "Russia",
+     "value": 7
+    },
+    {
+     "name": "United Kingdom",
+     "value": 6
+    },
+    {
+     "name": "Spain",
+     "value": 5
+    },
+    {
+     "name": "Italy",
+     "value": 4
+    },
+    {
+     "name": "Netherlands",
+     "value": 4
+    },
+    {
+     "name": "Taiwan",
+     "value": 4
+    },
+    {
+     "name": "Australia",
+     "value": 3
+    },
+    {
+     "name": "Denmark",
+     "value": 3
+    },
+    {
+     "name": "Germany",
+     "value": 3
+    },
+    {
+     "name": "France",
+     "value": 2
+    },
+    {
+     "name": "Argentina",
+     "value": 1
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_countries_by_level_of_military_equipment"
+  },
+  {
+   "id": "frigates",
+   "category": "Defence",
+   "title": "Frigates",
+   "unit": "count",
+   "source": "Wikipedia",
+   "method": "Figures are estimates gathered on Wikipedia from different sources and years, so treat small gaps with caution. Countries with none, or no figure, are left out.",
+   "ours": false,
+   "rows": [
+    {
+     "name": "China",
+     "value": 54
+    },
+    {
+     "name": "United States of America",
+     "value": 27
+    },
+    {
+     "name": "Taiwan",
+     "value": 21
+    },
+    {
+     "name": "India",
+     "value": 19
+    },
+    {
+     "name": "South Korea",
+     "value": 18
+    },
+    {
+     "name": "Turkey",
+     "value": 16
+    },
+    {
+     "name": "Egypt",
+     "value": 13
+    },
+    {
+     "name": "France",
+     "value": 13
+    },
+    {
+     "name": "Greece",
+     "value": 13
+    },
+    {
+     "name": "Italy",
+     "value": 13
+    },
+    {
+     "name": "Canada",
+     "value": 12
+    },
+    {
+     "name": "Russia",
+     "value": 12
+    },
+    {
+     "name": "Colombia",
+     "value": 10
+    },
+    {
+     "name": "Pakistan",
+     "value": 10
+    },
+    {
+     "name": "Algeria",
+     "value": 8
+    },
+    {
+     "name": "Brazil",
+     "value": 8
+    },
+    {
+     "name": "Chile",
+     "value": 8
+    },
+    {
+     "name": "Japan",
+     "value": 8
+    },
+    {
+     "name": "Australia",
+     "value": 7
+    },
+    {
+     "name": "Bangladesh",
+     "value": 7
+    },
+    {
+     "name": "Germany",
+     "value": 7
+    },
+    {
+     "name": "Indonesia",
+     "value": 7
+    },
+    {
+     "name": "Peru",
+     "value": 7
+    },
+    {
+     "name": "Thailand",
+     "value": 7
+    },
+    {
+     "name": "Saudi Arabia",
+     "value": 6
+    },
+    {
+     "name": "Singapore",
+     "value": 6
+    },
+    {
+     "name": "Spain",
+     "value": 6
+    },
+    {
+     "name": "Myanmar",
+     "value": 5
+    },
+    {
+     "name": "Portugal",
+     "value": 5
+    },
+    {
+     "name": "United Kingdom",
+     "value": 5
+    },
+    {
+     "name": "Argentina",
+     "value": 4
+    },
+    {
+     "name": "Norway",
+     "value": 4
+    },
+    {
+     "name": "Philippines",
+     "value": 4
+    },
+    {
+     "name": "South Africa",
+     "value": 4
+    },
+    {
+     "name": "Bulgaria",
+     "value": 3
+    },
+    {
+     "name": "Morocco",
+     "value": 3
+    },
+    {
+     "name": "Oman",
+     "value": 3
+    },
+    {
+     "name": "Romania",
+     "value": 3
+    },
+    {
+     "name": "Belgium",
+     "value": 2
+    },
+    {
+     "name": "Denmark",
+     "value": 2
+    },
+    {
+     "name": "Ecuador",
+     "value": 2
+    },
+    {
+     "name": "Malaysia",
+     "value": 2
+    },
+    {
+     "name": "Netherlands",
+     "value": 2
+    },
+    {
+     "name": "New Zealand",
+     "value": 2
+    },
+    {
+     "name": "North Korea",
+     "value": 2
+    },
+    {
+     "name": "Poland",
+     "value": 2
+    },
+    {
+     "name": "Uruguay",
+     "value": 2
+    },
+    {
+     "name": "Venezuela",
+     "value": 2
+    },
+    {
+     "name": "Bahrain",
+     "value": 1
+    },
+    {
+     "name": "Equatorial Guinea",
+     "value": 1
+    },
+    {
+     "name": "Libya",
+     "value": 1
+    },
+    {
+     "name": "Mexico",
+     "value": 1
+    },
+    {
+     "name": "Nigeria",
+     "value": 1
+    },
+    {
+     "name": "Sri Lanka",
+     "value": 1
+    },
+    {
+     "name": "Ukraine",
+     "value": 1
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_countries_by_level_of_military_equipment"
+  },
+  {
+   "id": "nuclear-subs",
+   "category": "Defence",
+   "title": "Nuclear submarines",
+   "unit": "count",
+   "source": "Wikipedia",
+   "method": "Figures are estimates gathered on Wikipedia from different sources and years, so treat small gaps with caution. Countries with none, or no figure, are left out.",
+   "ours": false,
+   "rows": [
+    {
+     "name": "United States of America",
+     "value": 68
+    },
+    {
+     "name": "Russia",
+     "value": 48
+    },
+    {
+     "name": "China",
+     "value": 19
+    },
+    {
+     "name": "United Kingdom",
+     "value": 10
+    },
+    {
+     "name": "France",
+     "value": 8
+    },
+    {
+     "name": "India",
+     "value": 3
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_countries_by_level_of_military_equipment"
+  },
+  {
+   "id": "other-subs",
+   "category": "Defence",
+   "title": "Other submarines",
+   "unit": "count",
+   "source": "Wikipedia",
+   "method": "Figures are estimates gathered on Wikipedia from different sources and years, so treat small gaps with caution. Countries with none, or no figure, are left out.",
+   "ours": false,
+   "rows": [
+    {
+     "name": "North Korea",
+     "value": 71
+    },
+    {
+     "name": "China",
+     "value": 53
+    },
+    {
+     "name": "Japan",
+     "value": 24
+    },
+    {
+     "name": "Russia",
+     "value": 21
+    },
+    {
+     "name": "South Korea",
+     "value": 20
+    },
+    {
+     "name": "Iran",
+     "value": 19
+    },
+    {
+     "name": "India",
+     "value": 17
+    },
+    {
+     "name": "Turkey",
+     "value": 12
+    },
+    {
+     "name": "Greece",
+     "value": 11
+    },
+    {
+     "name": "Egypt",
+     "value": 8
+    },
+    {
+     "name": "Italy",
+     "value": 8
+    },
+    {
+     "name": "Pakistan",
+     "value": 8
+    },
+    {
+     "name": "Vietnam",
+     "value": 8
+    },
+    {
+     "name": "Algeria",
+     "value": 6
+    },
+    {
+     "name": "Australia",
+     "value": 6
+    },
+    {
+     "name": "Germany",
+     "value": 6
+    },
+    {
+     "name": "Norway",
+     "value": 6
+    },
+    {
+     "name": "Peru",
+     "value": 6
+    },
+    {
+     "name": "Brazil",
+     "value": 5
+    },
+    {
+     "name": "Israel",
+     "value": 5
+    },
+    {
+     "name": "Sweden",
+     "value": 5
+    },
+    {
+     "name": "Canada",
+     "value": 4
+    },
+    {
+     "name": "Chile",
+     "value": 4
+    },
+    {
+     "name": "Colombia",
+     "value": 4
+    },
+    {
+     "name": "Indonesia",
+     "value": 4
+    },
+    {
+     "name": "Netherlands",
+     "value": 4
+    },
+    {
+     "name": "Singapore",
+     "value": 4
+    },
+    {
+     "name": "Taiwan",
+     "value": 4
+    },
+    {
+     "name": "Poland",
+     "value": 3
+    },
+    {
+     "name": "Bangladesh",
+     "value": 2
+    },
+    {
+     "name": "Ecuador",
+     "value": 2
+    },
+    {
+     "name": "Malaysia",
+     "value": 2
+    },
+    {
+     "name": "Portugal",
+     "value": 2
+    },
+    {
+     "name": "South Africa",
+     "value": 2
+    },
+    {
+     "name": "Spain",
+     "value": 2
+    },
+    {
+     "name": "Argentina",
+     "value": 1
+    },
+    {
+     "name": "Cuba",
+     "value": 1
+    },
+    {
+     "name": "Myanmar",
+     "value": 1
+    },
+    {
+     "name": "Venezuela",
+     "value": 1
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_countries_by_level_of_military_equipment"
+  },
+  {
+   "id": "satellites",
+   "category": "Defence",
+   "title": "Military satellites",
+   "unit": "count",
+   "source": "Wikipedia",
+   "method": "Figures are estimates gathered on Wikipedia from different sources and years, so treat small gaps with caution. Countries with none, or no figure, are left out.",
+   "ours": false,
+   "rows": [
+    {
+     "name": "United States of America",
+     "value": 141
+    },
+    {
+     "name": "China",
+     "value": 132
+    },
+    {
+     "name": "Russia",
+     "value": 109
+    },
+    {
+     "name": "India",
+     "value": 61
+    },
+    {
+     "name": "Japan",
+     "value": 11
+    },
+    {
+     "name": "Israel",
+     "value": 10
+    },
+    {
+     "name": "Italy",
+     "value": 9
+    },
+    {
+     "name": "United Kingdom",
+     "value": 8
+    },
+    {
+     "name": "France",
+     "value": 7
+    },
+    {
+     "name": "Germany",
+     "value": 7
+    },
+    {
+     "name": "Canada",
+     "value": 4
+    },
+    {
+     "name": "Iran",
+     "value": 3
+    },
+    {
+     "name": "Spain",
+     "value": 3
+    },
+    {
+     "name": "United Arab Emirates",
+     "value": 3
+    },
+    {
+     "name": "Mexico",
+     "value": 2
+    },
+    {
+     "name": "Morocco",
+     "value": 2
+    },
+    {
+     "name": "Turkey",
+     "value": 2
+    },
+    {
+     "name": "Australia",
+     "value": 1
+    },
+    {
+     "name": "Brazil",
+     "value": 1
+    },
+    {
+     "name": "Chile",
+     "value": 1
+    },
+    {
+     "name": "Egypt",
+     "value": 1
+    },
+    {
+     "name": "Laos",
+     "value": 1
+    },
+    {
+     "name": "Netherlands",
+     "value": 1
+    },
+    {
+     "name": "Peru",
+     "value": 1
+    },
+    {
+     "name": "Qatar",
+     "value": 1
+    },
+    {
+     "name": "South Africa",
+     "value": 1
+    },
+    {
+     "name": "Sudan",
+     "value": 1
+    },
+    {
+     "name": "Taiwan",
+     "value": 1
+    },
+    {
+     "name": "Venezuela",
+     "value": 1
+    },
+    {
+     "name": "Vietnam",
+     "value": 1
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_countries_by_level_of_military_equipment"
+  },
+  {
+   "id": "fighter-jets",
+   "category": "Defence",
+   "title": "Fighter jets",
+   "unit": "count",
+   "source": "Wikipedia",
+   "method": "Only the top 12 countries are listed. Figures are estimates gathered on Wikipedia from different sources and years, so treat small gaps with caution. Countries with none, or no figure, are left out.",
+   "ours": false,
+   "rows": [
+    {
+     "name": "United States of America",
+     "value": 2385
+    },
+    {
+     "name": "China",
+     "value": 1460
+    },
+    {
+     "name": "Russia",
+     "value": 895
+    },
+    {
+     "name": "India",
+     "value": 445
+    },
+    {
+     "name": "Pakistan",
+     "value": 355
+    },
+    {
+     "name": "North Korea",
+     "value": 335
+    },
+    {
+     "name": "South Korea",
+     "value": 320
+    },
+    {
+     "name": "Egypt",
+     "value": 300
+    },
+    {
+     "name": "Turkey",
+     "value": 291
+    },
+    {
+     "name": "Saudi Arabia",
+     "value": 285
+    },
+    {
+     "name": "Israel",
+     "value": 284
+    },
+    {
+     "name": "Japan",
+     "value": 181
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_countries_by_level_of_military_equipment"
+  },
+  {
+   "id": "launch-cells",
+   "category": "Defence",
+   "title": "Missile launch tubes on warships",
+   "unit": "count",
+   "source": "Wikipedia",
+   "method": "Only the top 13 countries are listed. Figures are estimates gathered on Wikipedia from different sources and years, so treat small gaps with caution. Countries with none, or no figure, are left out.",
+   "ours": false,
+   "rows": [
+    {
+     "name": "United States of America",
+     "value": 9352
+    },
+    {
+     "name": "China",
+     "value": 5200
+    },
+    {
+     "name": "Russia",
+     "value": 1744
+    },
+    {
+     "name": "Japan",
+     "value": 1480
+    },
+    {
+     "name": "South Korea",
+     "value": 960
+    },
+    {
+     "name": "India",
+     "value": 904
+    },
+    {
+     "name": "United Kingdom",
+     "value": 448
+    },
+    {
+     "name": "Singapore",
+     "value": 384
+    },
+    {
+     "name": "Italy",
+     "value": 336
+    },
+    {
+     "name": "France",
+     "value": 304
+    },
+    {
+     "name": "Spain",
+     "value": 240
+    },
+    {
+     "name": "Australia",
+     "value": 200
+    },
+    {
+     "name": "Canada",
+     "value": 192
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_countries_by_level_of_military_equipment"
+  },
+  {
+   "id": "ballistic-range",
+   "category": "Defence",
+   "title": "Longest-range ballistic missiles",
+   "unit": "km",
+   "source": "Wikipedia",
+   "method": "Intercontinental missiles only. Ranges are estimates or official claims.",
+   "ours": false,
+   "rows": [
+    {
+     "name": "Hwasong-19",
+     "value": 18000,
+     "detail": "North Korea · from land"
+    },
+    {
+     "name": "RS-28 Sarmat",
+     "value": 18000,
+     "detail": "Russia · from land"
+    },
+    {
+     "name": "R-36 (SS-18)",
+     "value": 16000,
+     "detail": "Russia · from land"
+    },
+    {
+     "name": "DF-41",
+     "value": 15000,
+     "detail": "China · from land"
+    },
+    {
+     "name": "DF-61",
+     "value": 15000,
+     "detail": "China · from land"
+    },
+    {
+     "name": "Hwasong-17",
+     "value": 15000,
+     "detail": "North Korea · from land"
+    },
+    {
+     "name": "Hwasong-18",
+     "value": 15000,
+     "detail": "North Korea · from land"
+    },
+    {
+     "name": "LGM-30 Minuteman III",
+     "value": 14000,
+     "detail": "United States · from land"
+    },
+    {
+     "name": "Hwasong-15",
+     "value": 13000,
+     "detail": "North Korea · from land"
+    },
+    {
+     "name": "JL-3",
+     "value": 12000,
+     "detail": "China · from submarines"
+    },
+    {
+     "name": "RSM-54 R-29RMU2 \"Layner\"",
+     "value": 12000,
+     "detail": "Russia · from submarines"
+    },
+    {
+     "name": "UGM-133 Trident II (D5)",
+     "value": 12000,
+     "detail": "United States / United Kingdom · from submarines"
+    },
+    {
+     "name": "Jericho III",
+     "value": 11500,
+     "detail": "Israel · from land"
+    },
+    {
+     "name": "RSM-54 R-29RMU \"Sineva\"",
+     "value": 11500,
+     "detail": "Russia · from submarines"
+    },
+    {
+     "name": "DF-31",
+     "value": 11200,
+     "detail": "China · from land"
+    },
+    {
+     "name": "RS-24 \"Yars\" (SS-29)",
+     "value": 11000,
+     "detail": "Russia · from land"
+    },
+    {
+     "name": "RT-2UTTH \"Topol M\" (SS-27)",
+     "value": 11000,
+     "detail": "Russia · from land"
+    },
+    {
+     "name": "Hwasong-14",
+     "value": 10000,
+     "detail": "North Korea · from land"
+    },
+    {
+     "name": "M51",
+     "value": 10000,
+     "detail": "France · from submarines"
+    },
+    {
+     "name": "UR-100N",
+     "value": 10000,
+     "detail": "Russia · from land"
+    },
+    {
+     "name": "RSM-56 R-30 \"Bulava\"",
+     "value": 9300,
+     "detail": "Russia · from submarines"
+    },
+    {
+     "name": "DF-5",
+     "value": 9000,
+     "detail": "China · from land"
+    },
+    {
+     "name": "Agni-V",
+     "value": 8000,
+     "detail": "India · from land"
+    },
+    {
+     "name": "JL-2",
+     "value": 8000,
+     "detail": "China · from submarines"
+    },
+    {
+     "name": "DF-4",
+     "value": 7000,
+     "detail": "China · from land"
+    },
+    {
+     "name": "RS-26 Rubezh",
+     "value": 5800,
+     "detail": "Russia · from land"
+    },
+    {
+     "name": "K-5",
+     "value": 5000,
+     "detail": "India · from submarines"
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/Intercontinental_ballistic_missile"
+  },
+  {
+   "id": "cruise-range",
+   "category": "Defence",
+   "title": "Longest-range cruise missiles",
+   "unit": "km",
+   "source": "Wikipedia",
+   "method": "Cruise missiles listed as in service. Ranges are often claims.",
+   "ours": false,
+   "rows": [
+    {
+     "name": "Kh-101",
+     "detail": "Russia",
+     "value": 4500
+    },
+    {
+     "name": "FP-5 Flamingo",
+     "detail": "Ukraine",
+     "value": 3000
+    },
+    {
+     "name": "3M-54 Kalibr",
+     "detail": "Russia",
+     "value": 2500
+    },
+    {
+     "name": "AGM-86 ALCM",
+     "detail": "United States",
+     "value": 2400
+    },
+    {
+     "name": "Hwasal-2",
+     "detail": "North Korea",
+     "value": 2000
+    },
+    {
+     "name": "Paveh",
+     "detail": "Iran",
+     "value": 1650
+    },
+    {
+     "name": "Hwasal-1",
+     "detail": "North Korea",
+     "value": 1500
+    },
+    {
+     "name": "Nirbhay",
+     "detail": "India",
+     "value": 1500
+    },
+    {
+     "name": "Hoveyzeh",
+     "detail": "Iran",
+     "value": 1350
+    },
+    {
+     "name": "Tomahawk (missile family)",
+     "detail": "United States",
+     "value": 1300
+    },
+    {
+     "name": "AGM-158 JASSM",
+     "detail": "United States",
+     "value": 1000
+    },
+    {
+     "name": "Abu Mahdi",
+     "detail": "Iran",
+     "value": 1000
+    },
+    {
+     "name": "Geran-5",
+     "detail": "Russia",
+     "value": 1000
+    },
+    {
+     "name": "MdCN",
+     "detail": "France",
+     "value": 1000
+    },
+    {
+     "name": "Babur-1B",
+     "detail": "Pakistan",
+     "value": 900
+    },
+    {
+     "name": "Harbah",
+     "detail": "Pakistan",
+     "value": 750
+    },
+    {
+     "name": "Soumar",
+     "detail": "Iran",
+     "value": 750
+    },
+    {
+     "name": "Babur-1",
+     "detail": "Pakistan",
+     "value": 700
+    },
+    {
+     "name": "Ya-Ali",
+     "detail": "Iran",
+     "value": 700
+    },
+    {
+     "name": "P-700 Granit",
+     "detail": "Russia",
+     "value": 625
+    },
+    {
+     "name": "BrahMos",
+     "detail": "India / Russia",
+     "value": 600
+    },
+    {
+     "name": "Ghadir",
+     "detail": "Iran",
+     "value": 600
+    },
+    {
+     "name": "Hsiung Feng IIE (HF-2E)",
+     "detail": "Taiwan",
+     "value": 600
+    },
+    {
+     "name": "P-800 Oniks",
+     "detail": "Russia",
+     "value": 600
+    },
+    {
+     "name": "SCALP-EG / Storm shadow",
+     "detail": "France / UK",
+     "value": 560
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_cruise_missiles"
+  },
+  {
+   "id": "cruise-speed",
+   "category": "Defence",
+   "title": "Fastest cruise missiles",
+   "unit": "mach",
+   "source": "Wikipedia",
+   "method": "Cruise missiles listed as in service, with a stated speed. Mach 1 is the speed of sound. Some well-known fast missiles are missing from the source.",
+   "ours": false,
+   "rows": [
+    {
+     "name": "ASMP-A",
+     "detail": "France",
+     "value": 3.0
+    },
+    {
+     "name": "BrahMos",
+     "detail": "India / Russia",
+     "value": 3.0
+    },
+    {
+     "name": "BrahMos-A",
+     "detail": "India / Russia",
+     "value": 3.0
+    },
+    {
+     "name": "P-700 Granit",
+     "detail": "Russia",
+     "value": 2.5
+    },
+    {
+     "name": "P-800 Oniks",
+     "detail": "Russia",
+     "value": 2.5
+    },
+    {
+     "name": "9M730 Burevestnik",
+     "detail": "Russia",
+     "value": 1.21
+    },
+    {
+     "name": "Hyunmoo-3",
+     "detail": "South Korea",
+     "value": 1.2
+    },
+    {
+     "name": "Kh-101",
+     "detail": "Russia",
+     "value": 1.03
+    },
+    {
+     "name": "Black Shaheen",
+     "detail": "France / UAE",
+     "value": 0.95
+    },
+    {
+     "name": "Taurus KEPD-350",
+     "detail": "Germany / Sweden",
+     "value": 0.95
+    },
+    {
+     "name": "SOM (missile)",
+     "detail": "Turkey",
+     "value": 0.94
+    },
+    {
+     "name": "Abu Mahdi",
+     "detail": "Iran",
+     "value": 0.9
+    },
+    {
+     "name": "Ghadir",
+     "detail": "Iran",
+     "value": 0.9
+    },
+    {
+     "name": "Hoveyzeh",
+     "detail": "Iran",
+     "value": 0.9
+    },
+    {
+     "name": "Joint Strike Missile",
+     "detail": "Norway / United States",
+     "value": 0.9
+    }
+   ],
+   "url": "https://en.wikipedia.org/wiki/List_of_cruise_missiles"
   }
  ]
 }
