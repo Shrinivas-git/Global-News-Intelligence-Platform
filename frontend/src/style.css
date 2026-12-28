@@ -306,8 +306,8 @@ button.status-chip { cursor: pointer; font-family: inherit; }
 button.status-chip:hover, button.status-chip[aria-pressed='true'] { border-color: #55d6c9; color: #55d6c9; }
 .news-list .also a { margin-right: 8px; color: #55d6c9; }
 .story-actions { display: flex; gap: 14px; margin-top: 7px; }
-.story-actions button, .story-actions a { padding: 0; border: 0; color: #758b9d; background: none; font-size: 0.75rem; text-decoration: none; cursor: pointer; }
-.story-actions button:hover, .story-actions a:hover, .story-actions button[aria-pressed='true'] { color: #f7be50; }
+.story-actions > button { padding: 0; border: 0; color: #758b9d; background: none; font-size: 0.75rem; text-decoration: none; cursor: pointer; }
+.story-actions > button:hover, .story-actions > button[aria-pressed='true'] { color: #f7be50; }
 .follow { align-self: flex-start; margin-top: 10px; padding: 5px 14px; border: 1px solid #33516a; border-radius: 999px; color: #55d6c9; background: transparent; cursor: pointer; }
 .watchlist { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 14px; }
 .watchlist strong { color: #758b9d; font-size: 0.75rem; text-transform: uppercase; }
@@ -443,7 +443,7 @@ body:has(.popup[open]) { overflow: hidden; }
   .intro-title { font-size: 5vw; letter-spacing: 0.12em; white-space: nowrap; }
   .map-legend { width: auto; right: 10px; bottom: 28px; left: 10px; }
   .story-actions { gap: 22px; }
-  .story-actions button, .story-actions a { padding: 6px 0; }
+  .story-actions > button { padding: 6px 0; }
 }
 
 /* Trade tag, keyword alerts and the disaster layer */
@@ -559,3 +559,33 @@ body:has(.popup[open]) { overflow: hidden; }
 [data-theme='light'] .share-menu :is(a, button) { border-color: #c5d2e0; color: #1f2d3d; }
 [data-theme='light'] .share-menu .share-copied { border-color: #1f9d66; color: #fff; }
 [data-theme='light'] .share-menu :is(a, button)::after { color: #35495e; }
+.story-actions { align-items: center; }
+.share-story .share-main { padding: 0; color: #758b9d; background: none; font-weight: 400; }
+.share-story .share-main:hover { color: #f7be50; }
+.share-story .share-menu { right: auto; left: -48px; }
+.news-list li:has(.share-menu) { position: relative; z-index: 20; }
+
+/* Scrollbars, dropdowns and map buttons that match the page */
+:root { color-scheme: dark; }
+:root[data-theme='light'] { color-scheme: light; }
+.news-scroll, .chips, .watchlist, .popup { scrollbar-width: thin; scrollbar-color: #2b4761 transparent; }
+.leaflet-container .leaflet-bar { border: 1px solid #33516a; }
+.leaflet-container .leaflet-bar a { border-color: #24415a; color: #dce7f4; background: #0b1b2b; }
+.leaflet-container .leaflet-bar a:hover { color: #55d6c9; background: #12283d; }
+.leaflet-container .leaflet-bar a.leaflet-disabled { color: #53687b; background: #0b1b2b; }
+[data-theme='light'] .news-scroll, [data-theme='light'] .chips, [data-theme='light'] .watchlist { scrollbar-color: #c5d2e0 transparent; }
+[data-theme='light'] .leaflet-container .leaflet-bar, [data-theme='light'] .view-switch { border-color: #c5d2e0; }
+[data-theme='light'] .leaflet-container .leaflet-bar a { border-color: #d5dee8; color: #1f2d3d; background: #fff; }
+[data-theme='light'] .leaflet-container .leaflet-bar a.leaflet-disabled { color: #a3b1bf; }
+[data-theme='light'] :is(.keyword-alerts form button, .view-switch button[aria-pressed='false']) { color: #0b7468; }
+[data-theme='light'] .disaster-control button, [data-theme='light'] .map-card .disaster-control div { border-color: #c5d2e0; color: #1f2d3d; background: rgba(255, 255, 255, 0.94); }
+
+/* A shorter top on phones, so the map comes sooner */
+@media (max-width: 600px) {
+  .app-header { gap: 12px; margin-bottom: 12px; }
+  .brand img { width: 44px; height: 44px; }
+  .header-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+  .header-actions .status-chip { flex: 1 1 auto; padding: 6px 10px; font-size: 0.75rem; }
+  .keyword-alerts em { display: none; }
+}
+[data-theme='light'] .news-list li, [data-theme='light'] :is(.profile-facts div, .profile-ranks li button, .profile-counts div) { border-color: #d5dee8; }

@@ -26,7 +26,11 @@ function Toolbar({
   const suggestions =
     typed.length < 2
       ? []
-      : places.filter((name) => name.toLowerCase().includes(typed)).slice(0, 5)
+      : places
+          .filter((name) => name.toLowerCase().includes(typed))
+          // Names that start with the typed letters come first: India, then the rest.
+          .sort((a, b) => Number(b.toLowerCase().startsWith(typed)) - Number(a.toLowerCase().startsWith(typed)))
+          .slice(0, 5)
 
   return (
     <section className="toolbar">
@@ -99,7 +103,7 @@ function Toolbar({
           aria-pressed={filters.trade}
           onClick={() => onChange({ trade: !filters.trade })}
         >
-          🚢 Trade only
+          ⚓ Trade only
         </button>
         {['', ...Object.keys(categoryColors)].map((name) => (
           <button
