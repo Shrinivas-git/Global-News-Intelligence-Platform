@@ -54,3 +54,11 @@ def test_defence_rewards_nuclear_weapons_and_experience():
 
 def test_restricted_military_spending_is_not_used():
     assert not any("MS.MIL.XPND" in figure[3] for figure in rankings.FIGURES)
+
+
+def test_totals_multiply_the_rate_by_population():
+    data = {"population": {"A": 2_000_000}, "doctors": {"A": 1.5, "B": 9.0},
+            "nurses": {}, "beds": {}}
+    years = {"doctors": {"A": "2020", "B": "2020"}, "nurses": {}, "beds": {}}
+    doctors = rankings.totals(data, years)[0]
+    assert doctors["rows"] == [{"name": "A", "value": 3000, "year": "2020"}]
