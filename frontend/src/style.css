@@ -416,3 +416,11 @@ button.status-chip:hover, button.status-chip[aria-pressed='true'] { border-color
 
 /* No box around a clicked region; keyboard users still see a ring. */
 .leaflet-interactive:focus:not(:focus-visible) { outline: none; }
+
+/* Sign-up questions */
+.subscribe-question { margin: 16px 0 0; font-weight: 700; font-size: 0.85rem; }
+.subscribe .chips, .subscribe-question + .subscribe-row { margin-top: 8px; }
+.subscribe select, .subscribe input[type='text'] { padding: 11px 14px; border: 1px solid #24415a; border-radius: 10px; color: #e6eef6; background: #0b1b2b; font: inherit; font-size: 0.9rem; }
+.subscribe input[type='text'] { flex: 1 1 220px; }
+[data-theme='light'] .subscribe input[type='text'] { color: #1f2d3d; background: #fff; }
+@media (max-width: 600px) { .subscribe select, .subscribe input[type='text'] { width: 100%; flex: none; font-size: 16px; } }

@@ -10,7 +10,8 @@ import sqlite3
 import time
 from contextlib import contextmanager
 
-from . import email_template, mailer
+from . import email_template, mailer, places
+from .dedupe import group
 from .search import filter_articles, sort_articles
 
 DIGEST_SECONDS = 24 * 3600
@@ -33,9 +34,12 @@ def _db():
         connection.close()
 
 
-def request_subscription(email: str, topics: list[str], country: str) -> None:
+def request_subscription(
+    email: str, topics: list[str], kind: str = "world", place: str = ""
+) -> None:
     """Store the choice as pending and email a confirmation link."""
-    choice = json.dumps({"topics": topics, "country": country})
+    choice = json.dumps({"topics": topics, "kind": kind, "place": place})
+    summary = f"Topics: {', '.join(topics)}. News from: {places.describe(kind, place)}."
     now = time.time()
     with _db() as db:
         row = db.execute("SELECT * FROM subscribers WHERE email=?", (email,)).fetchone()
@@ -51,10 +55,13 @@ def request_subscription(email: str, topics: list[str], country: str) -> None:
     mailer.send(
         email,
         "Confirm your Orbivect news updates",
-        f"Someone asked for daily Orbivect news updates for this address.\n\n"
+        f"Someone asked for daily Orbivect news updates for this address.\n"
+        f"{summary}\n\n"
         f"Confirm: {mailer.app_url()}/api/confirm?token={token}\n\n"
         f"If it was not you, ignore this email.",
-        email_template.confirmation(f"{mailer.app_url()}/api/confirm?token={token}"),
+        email_template.confirmation(
+            f"{mailer.app_url()}/api/confirm?token={token}", summary
+        ),
     )
 
 
@@ -77,6 +84,15 @@ def unsubscribe(token: str) -> bool:
         )
 
 
+def _choice(stored: str) -> tuple[list[str], str, str]:
+    choice = json.loads(stored)
+    if "kind" in choice:
+        return choice["topics"], choice["kind"], choice["place"]
+    # Saved before places could be chosen.
+    country = choice.get("country", "")
+    return choice["topics"], "country" if country else "world", country
+
+
 def send_due_digests(articles: list[dict]) -> int:
     """Email each confirmed subscriber at most once a day."""
     now = time.time()
@@ -87,31 +103,22 @@ def send_due_digests(articles: list[dict]) -> int:
             (now - DIGEST_SECONDS,),
         ).fetchall()
 
+    recent = filter_articles(articles, hours=24)
     sent = 0
     for row in due:
-        choice = json.loads(row["topics"])
-        matches = sort_articles(
-            filter_articles(
-                articles,
-                country=choice["country"],
-                categories=choice["topics"],
-                hours=24,
-            ),
-            "newest",
-        )[:5]
+        matches, note = places.pick(recent, *_choice(row["topics"]))
+        matches = sort_articles(group(matches), "newest")[:5]
         if not matches:
             continue
+        stop = f"{mailer.app_url()}/api/unsubscribe?token={row['token']}"
         lines = [f"- {a['title']} ({a['source']})\n  {a['url']}" for a in matches]
         mailer.send(
             row["email"],
             "Your daily Orbivect news update",
-            "\n\n".join(lines)
-            + f"\n\nUnsubscribe: {mailer.app_url()}/api/unsubscribe?token={row['token']}",
-            email_template.digest(
-                matches,
-                mailer.app_url(),
-                f"{mailer.app_url()}/api/unsubscribe?token={row['token']}",
-            ),
+            (f"{note}\n\n" if note else "")
+            + "\n\n".join(lines)
+            + f"\n\nUnsubscribe: {stop}",
+            email_template.digest(matches, mailer.app_url(), stop, note),
         )
         with _db() as db:
             db.execute(

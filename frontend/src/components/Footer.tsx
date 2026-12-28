@@ -30,7 +30,7 @@ function Footer({ sources, onReplay }: { sources: string[]; onReplay: () => void
       <div>
         <h3>Privacy</h3>
         <p>
-          If you subscribe, we store your email and topics only to send your
+          If you subscribe, we store your email, topics and place only to send your
           updates. Unsubscribing deletes them. Your filters are saved in this
           browser.
         </p>

@@ -1,22 +1,47 @@
 import { useState } from 'react'
 import { categoryColors } from '../categories'
+import { countries } from '../mapData'
+import { stateNames } from './IndiaMap'
 
-function Subscribe({ country }: { country: string }) {
+const countryNames = countries.features.map((country) => country.properties.name).sort()
+// Keep in step with backend/app/regions.json.
+const regions = ['Asia', 'Europe', 'Africa', 'Middle East', 'Americas', 'Oceania']
+const lists: Record<string, string[]> = {
+  region: regions,
+  country: countryNames,
+  state: stateNames,
+}
+const placeKinds = [
+  ['world', 'Whole world'],
+  ['region', 'A region'],
+  ['country', 'A country'],
+  ['state', 'A state in India'],
+  ['city', 'A city'],
+]
+
+function Subscribe() {
   const [email, setEmail] = useState('')
   const [topics, setTopics] = useState<string[]>([])
-  const [onlyCountry, setOnlyCountry] = useState(false)
+  const [placeType, setPlaceType] = useState('world')
+  const [place, setPlace] = useState('')
   const [message, setMessage] = useState('')
   const [busy, setBusy] = useState(false)
 
   const submit = async (event: React.FormEvent) => {
     event.preventDefault()
     if (!topics.length) return setMessage('Pick at least one topic.')
+    if (placeType !== 'world' && !place.trim()) return setMessage('Choose your place.')
     setBusy(true)
     try {
       const response = await fetch('/api/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, topics, country: onlyCountry ? country : '' }),
+        body: JSON.stringify({
+          email,
+          topics,
+          place_type: placeType,
+          place: placeType === 'world' ? '' : place.trim(),
+        }),
       })
       const body = await response.json()
       setMessage(
@@ -37,6 +62,7 @@ function Subscribe({ country }: { country: string }) {
       <p className="eyebrow">Free daily email</p>
       <h2>Get the news you care about</h2>
       <form onSubmit={submit}>
+        <p className="subscribe-question">What topics?</p>
         <div className="chips">
           {Object.entries(categoryColors).map(([name, color]) => (
             <button
@@ -57,16 +83,42 @@ function Subscribe({ country }: { country: string }) {
             </button>
           ))}
         </div>
-        {country && (
-          <label className="only-country">
+        <p className="subscribe-question">News from where?</p>
+        <div className="subscribe-row">
+          <select
+            aria-label="Kind of place"
+            value={placeType}
+            onChange={(event) => {
+              setPlaceType(event.target.value)
+              setPlace('')
+            }}
+          >
+            {placeKinds.map(([value, label]) => (
+              <option key={value} value={value}>
+                {label}
+              </option>
+            ))}
+          </select>
+          {lists[placeType] && (
+            <select aria-label="Place" value={place} onChange={(event) => setPlace(event.target.value)}>
+              <option value="">Choose…</option>
+              {lists[placeType].map((name) => (
+                <option key={name}>{name}</option>
+              ))}
+            </select>
+          )}
+          {placeType === 'city' && (
             <input
-              type="checkbox"
-              checked={onlyCountry}
-              onChange={(event) => setOnlyCountry(event.target.checked)}
+              type="text"
+              maxLength={40}
+              placeholder="City name, e.g. Mysuru"
+              aria-label="City name"
+              value={place}
+              onChange={(event) => setPlace(event.target.value)}
             />
-            Only news about {country}
-          </label>
-        )}
+          )}
+        </div>
+        <p className="subscribe-question">Where should we send it?</p>
         <div className="subscribe-row">
           <input
             type="email"
