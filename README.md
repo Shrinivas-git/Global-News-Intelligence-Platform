@@ -13,6 +13,11 @@ facts, compare countries, and browse rankings.
 - **Compare:** two countries side by side
 - **Extras:** share buttons, saved stories, followed countries, keyword alerts,
   big-story alerts, disaster layer, dark and light mode
+- **Map tools:** colour the map by a ranking; replay the last week
+- **Explore:** big stories as timelines, daily quiz, coming elections, today in
+  history, live TV from official YouTube channels
+- **Phone:** install as an app, notifications while the page is open, listen to
+  headlines, ten-year charts for each country
 - **Email:** free daily news by topic and place
 
 ## Built with
@@ -55,7 +60,7 @@ cd frontend && npm run build
 
 - Replace news APIs whose free plans do not allow business use
 - Confirm permission to show the NIRF and ICC rankings
-- Serve `index.html` for `/rankings` and `/compare`
+- Serve `index.html` for `/rankings`, `/compare` and `/explore`
 
 ## Owner
 

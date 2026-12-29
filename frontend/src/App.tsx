@@ -4,22 +4,28 @@ import Advertise from './components/Advertise'
 import Brief from './components/Brief'
 import Compare from './components/Compare'
 import CountryProfile from './components/CountryProfile'
+import Explore from './components/Explore'
 import Footer from './components/Footer'
 import IndiaMap, { stateNames } from './components/IndiaMap'
 import Insights from './components/Insights'
+import InstallButton from './components/InstallButton'
 import KeywordAlerts from './components/KeywordAlerts'
 import type { Alert } from './components/KeywordAlerts'
 import Intro from './components/Intro'
+import Listen from './components/Listen'
+import MapTools from './components/MapTools'
 import NewsList from './components/NewsList'
 import Popup from './components/Popup'
 import Rankings from './components/Rankings'
 import Subscribe from './components/Subscribe'
 import Toolbar from './components/Toolbar'
 import WorldMap from './components/WorldMap'
+import type { MapRanking } from './components/WorldMap'
 import { disasterColors } from './disasters'
 import type { Disaster } from './disasters'
-import { countries, legendGradient } from './mapData'
+import { countries, legendGradient, rankGradient, unlistedColor } from './mapData'
 import { reducedMotion } from './motion'
+import { notify } from './notify'
 import { useStored } from './storage'
 import type { Article, Filters, NewsResponse } from './types'
 
@@ -66,11 +72,14 @@ function App() {
   const [watched, setWatched] = useStored<string[]>('watched', [])
   const [theme, setTheme] = useStored<'dark' | 'light'>('theme', 'dark')
   const [showSaved, setShowSaved] = useState(false)
+  const [mapRanking, setMapRanking] = useState<MapRanking>()
+  const [replayDay, setReplayDay] = useState('')
   const [path, setPath] = useState(window.location.pathname)
   const page = path.replace(/\/$/, '')
   const onRankings = page === '/rankings'
   const onCompare = page === '/compare'
-  const onHome = !onRankings && !onCompare
+  const onExplore = page === '/explore'
+  const onHome = !onRankings && !onCompare && !onExplore
   const [emailCountry, setEmailCountry] = useState('')
   const [popup, setPopup] = useState<'subscribe' | 'advertise'>()
   const openEmail = (country = '') => {
@@ -122,6 +131,16 @@ function App() {
       .catch(() => {})
     return () => controller.abort()
   }, [tick])
+
+  // The same alerts as on the page, also as phone notifications if asked for.
+  useEffect(() => {
+    if (alert && localStorage.getItem('notify') === 'true')
+      void notify('Big story', alert.title, alert.url)
+  }, [alert])
+  useEffect(() => {
+    if (wordAlert && localStorage.getItem('notify') === 'true')
+      void notify(wordAlert.label, wordAlert.article.title, wordAlert.article.url)
+  }, [wordAlert])
 
   // A linked country is on the world map, whichever map was last used.
   useEffect(() => {
@@ -219,7 +238,22 @@ function App() {
       getJson<NewsResponse>(newsKey, controller.signal)
         .then((data) => setNews({ key: newsKey, data }))
         .catch(() => !controller.signal.aborted && setNews({ key: newsKey }))
-      getJson<{ counts: Record<string, number> }>(`${api}/activity?${shared}`, controller.signal)
+    }, 250)
+    return () => {
+      clearTimeout(timer)
+      controller.abort()
+    }
+  }, [newsKey, tick])
+
+  // The map's counts, for all the news or for the one day being replayed.
+  useEffect(() => {
+    const controller = new AbortController()
+    const day = !india && replayDay ? `&day=${replayDay}` : ''
+    const timer = setTimeout(() => {
+      getJson<{ counts: Record<string, number> }>(
+        `${api}/activity?${shared}${day}`,
+        controller.signal,
+      )
         .then((data) => setCounts(data.counts))
         .catch(() => !controller.signal.aborted && setCounts({}))
     }, 250)
@@ -227,7 +261,7 @@ function App() {
       clearTimeout(timer)
       controller.abort()
     }
-  }, [api, newsKey, shared, tick])
+  }, [api, india, replayDay, shared, tick])
 
   // The moving bar always shows the latest, whatever the filters are.
   useEffect(() => {
@@ -275,6 +309,12 @@ function App() {
                 ⇄ Compare
               </a>
             )}
+            <InstallButton />
+            {!onExplore && (
+              <a className="status-chip" href="/explore" onClick={(event) => follow(event, '/explore')}>
+                ✦ Explore
+              </a>
+            )}
             {onHome && (
               <>
                 <button
@@ -301,7 +341,14 @@ function App() {
           </div>
         </header>
 
-        {onCompare ? (
+        {onExplore ? (
+          <Explore
+            onCountry={(name) => {
+              openCountry(name)
+              goTo('/')
+            }}
+          />
+        ) : onCompare ? (
           <Compare onOpen={goTo} />
         ) : onRankings ? (
           <Rankings
@@ -383,40 +430,63 @@ function App() {
                       counts={counts}
                       disasters={showDisasters ? (disasters?.events ?? []) : []}
                       onCountrySelect={select}
+                      ranking={mapRanking}
+                      light={theme === 'light'}
                     />
-                    <div className="disaster-control">
-                      <button
-                        type="button"
-                        aria-pressed={showDisasters}
-                        onClick={() => setShowDisasters(!showDisasters)}
-                      >
-                        ⚠ Disasters {showDisasters ? 'on' : 'off'}
-                      </button>
-                      {showDisasters && (
-                        <div>
-                          {!disasters && 'Loading…'}
-                          {disasters?.failed && 'Could not load disaster data.'}
-                          {disasters && !disasters.failed && (
-                            <>
-                              {Object.entries(disasterColors).map(([kind, color]) => (
-                                <span key={kind}>
-                                  <i style={{ background: color }} />
-                                  {kind} {disasters.events.filter((e) => e.kind === kind).length}
-                                </span>
-                              ))}
-                              <small>USGS · NASA EONET</small>
-                            </>
-                          )}
-                        </div>
-                      )}
+                    <div className="map-tools">
+                      <div className="disaster-control">
+                        <button
+                          type="button"
+                          aria-pressed={showDisasters}
+                          onClick={() => setShowDisasters(!showDisasters)}
+                        >
+                          ⚠ Disasters {showDisasters ? 'on' : 'off'}
+                        </button>
+                        {showDisasters && (
+                          <div>
+                            {!disasters && 'Loading…'}
+                            {disasters?.failed && 'Could not load disaster data.'}
+                            {disasters && !disasters.failed && (
+                              <>
+                                {Object.entries(disasterColors).map(([kind, color]) => (
+                                  <span key={kind}>
+                                    <i style={{ background: color }} />
+                                    {kind} {disasters.events.filter((e) => e.kind === kind).length}
+                                  </span>
+                                ))}
+                                <small>USGS · NASA EONET</small>
+                              </>
+                            )}
+                          </div>
+                        )}
+                      </div>
+                      <MapTools onRanking={setMapRanking} day={replayDay} onDay={setReplayDay} />
                     </div>
                   </>
                 )}
                 <div className="legend map-legend">
-                  <span>Less news</span>
-                  <div className="legend-gradient" style={{ background: legendGradient }} />
-                  <span>More news</span>
-              {!india && <span className="sonar-key">◎ News in the last hour</span>}
+                  {mapRanking && !india ? (
+                    <>
+                      <span className="legend-title">{mapRanking.title}</span>
+                      <span>Lower</span>
+                      <div
+                        className="legend-gradient"
+                        style={{ background: rankGradient(theme === 'light') }}
+                      />
+                      <span>Top of list</span>
+                      <span className="legend-none">
+                        <i style={{ background: unlistedColor(theme === 'light') }} />
+                        No figure
+                      </span>
+                    </>
+                  ) : (
+                    <>
+                      <span>Less news</span>
+                      <div className="legend-gradient" style={{ background: legendGradient }} />
+                      <span>More news</span>
+                      {!india && <span className="sonar-key">◎ News in the last hour</span>}
+                    </>
+                  )}
                 </div>
               </div>
 
@@ -446,6 +516,12 @@ function App() {
                           ? 'Across India'
                           : 'Around the world'}</p>
                     <h2>{selectedCountry?.name ?? 'Top headlines'}</h2>
+                    {data && (
+                      <Listen
+                        key={`${selectedCountry?.name}|${shared}`}
+                        articles={data.articles}
+                      />
+                    )}
                     {selectedCountry && !india && (
                       <button
                         type="button"

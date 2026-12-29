@@ -13,7 +13,7 @@ from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel, Field
 
-from . import ai, facts, mailer, places, rankings, sports, store, subscribers
+from . import ai, almanac, events, facts, mailer, places, rankings, sports, store, subscribers
 from .categories import CATEGORIES
 from .dedupe import group
 from .disasters import get_disasters
@@ -28,6 +28,7 @@ from .search import (
     sort_articles,
 )
 from .trade import is_trade
+from .trends import SERIES
 
 logger = logging.getLogger(__name__)
 
@@ -257,10 +258,14 @@ def activity(
     hours: int = Query(0, ge=0, le=720),
     source: str = Query("", max_length=80),
     trade: bool = False,
+    day: str = Query("", pattern=r"^(\d{4}-\d{2}-\d{2})?$"),
 ) -> dict:
     """How many current headlines mention each country."""
+    articles = _articles()
+    if day:
+        articles = [a for a in articles if (a["published"] or "").startswith(day)]
     matches = filter_articles(
-        _articles(), "", [category] if category else None, q, hours, source, trade
+        articles, "", [category] if category else None, q, hours, source, trade
     )
     return {"counts": Counter(n for a in group(matches) for n in countries_of(a))}
 
@@ -521,6 +526,45 @@ def stats() -> dict:
         "countries": [{"name": n, "count": c} for n, c in countries.most_common(8)],
         "categories": [{"name": n, "count": c} for n, c in topics.most_common()],
     }
+
+
+@app.get("/api/events")
+def big_events() -> dict:
+    """The most reported stories of the last days, each as a timeline."""
+    return {"events": events.timelines(group(_articles()))}
+
+
+@app.get("/api/elections")
+def coming_elections() -> dict:
+    try:
+        return {"elections": almanac.elections(datetime.now(timezone.utc).date())}
+    except Exception:
+        logger.exception("Could not read the election calendar")
+        raise HTTPException(502, "Could not reach Wikipedia")
+
+
+@app.get("/api/today")
+def today_in_history(date: str = Query("", pattern=r"^(\d{4}-\d{2}-\d{2})?$")) -> dict:
+    """date is the visitor's own day, which may differ from ours."""
+    try:
+        day = datetime.fromisoformat(date).date() if date else datetime.now(timezone.utc).date()
+        return {"events": almanac.today_in_history(day)}
+    except ValueError:
+        raise HTTPException(422, "Not a date")
+    except Exception:
+        logger.exception("Could not read today in history")
+        raise HTTPException(502, "Could not reach Wikipedia")
+
+
+@app.get("/api/trends")
+def country_trends(name: str = Query(max_length=60)) -> dict:
+    """Ten years of a few figures for one country."""
+    saved = rankings.load().get("history", {})
+    return {"series": [
+        {"id": id_, "title": title, "unit": unit, "points": saved[id_][name]}
+        for id_, title, _, unit in SERIES
+        if len(saved.get(id_, {}).get(name, [])) > 1
+    ]}
 
 
 @app.get("/api/disasters")

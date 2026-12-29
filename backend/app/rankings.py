@@ -16,7 +16,7 @@ import urllib.parse
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import arsenal, cities, colleges, hdi
+from . import arsenal, cities, colleges, hdi, trends
 from .facts import _find_countries, _get, _query, save
 
 logger = logging.getLogger(__name__)
@@ -272,7 +272,11 @@ def build() -> dict:
     rankings += colleges.build()
     rankings += cities.build()
     rankings.append(hdi.build(names))
-    return {"updated": datetime.now(timezone.utc).date().isoformat(), "rankings": rankings}
+    return {
+        "updated": datetime.now(timezone.utc).date().isoformat(),
+        "rankings": rankings,
+        "history": trends.build(names),
+    }
 
 
 def defence() -> dict:

@@ -41,15 +41,16 @@ function Footer({ sources, onSubscribe, onAdvertise }: FooterProps) {
         <p>
           Headlines and articles belong to their publishers. We link to the
           original. Countries and categories are picked automatically and can be
-          wrong. Public headlines are sent to Groq for AI sorting and summaries. Map data: Natural Earth. Disaster data: USGS and NASA EONET.
+          wrong. Public headlines are sent to Groq for AI sorting and summaries. Map data: Natural Earth. Disaster data: USGS and NASA EONET. Elections and history: Wikipedia.
         </p>
       </div>
       <div>
         <h3>Privacy</h3>
         <p>
           If you subscribe, we store your email, topics and place only to send your
-          updates. Unsubscribing deletes them. Your filters are saved in this
-          browser.
+          updates. Unsubscribing deletes them. Your filters and quiz score are
+          saved in this browser. Live TV connects to YouTube only when you pick a
+          channel. On iPhone, use Share → Add to Home Screen to install.
         </p>
       </div>
       <p className="footer-line">© {new Date().getFullYear()} Orbivect</p>

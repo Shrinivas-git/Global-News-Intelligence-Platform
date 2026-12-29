@@ -5,6 +5,7 @@ import Brief from './Brief'
 import CountryRanks from './CountryRanks'
 import CountUp from './CountUp'
 import Share from './Share'
+import Trends from './TrendChart'
 
 interface Facts {
   description: string
@@ -130,6 +131,8 @@ function CountryProfile({
           ))}
         </dl>
       )}
+
+      <Trends name={name} />
 
       <CountryRanks name={name} onOpen={onOpen} />
 
