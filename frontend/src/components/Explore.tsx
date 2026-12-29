@@ -2,12 +2,19 @@ import { useEffect, useState } from 'react'
 import { countries } from '../mapData'
 import Quiz, { localDay } from './Quiz'
 import Share from './Share'
+import Thumbnail from './Thumbnail'
 
 interface BigStory {
   title: string
   stories: number
   publishers: number
-  timeline: { title: string; url: string; source: string; published: string | null }[]
+  timeline: {
+    title: string
+    url: string
+    source: string
+    published: string | null
+    image?: string
+  }[]
 }
 
 interface Election {
@@ -94,6 +101,7 @@ function Stories() {
           <ol>
             {story.timeline.map((step) => (
               <li key={step.url}>
+                {step.image && <Thumbnail image={step.image} url={step.url} />}
                 <time>{step.published && whenName.format(new Date(step.published))}</time>
                 <a href={step.url} target="_blank" rel="noreferrer">
                   {step.title}

@@ -50,7 +50,11 @@ def timelines(stories: list[dict], now: datetime | None = None) -> list[dict]:
             "stories": len(steps),
             "publishers": len(everyone),
             "timeline": [
-                {k: s[k] for k in ("title", "url", "source", "published")} for s in steps[:STEPS]
+                {
+                    **{k: s[k] for k in ("title", "url", "source", "published")},
+                    "image": s.get("image", ""),
+                }
+                for s in steps[:STEPS]
             ],
         })
         if len(events) == 2 * EVENTS:

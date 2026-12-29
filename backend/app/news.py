@@ -12,6 +12,7 @@ from datetime import datetime, timezone
 import feedparser
 
 from .apis import SERVICES, fetch_service
+from .pictures import from_entry
 
 FEEDS = {
     "BBC": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -44,6 +45,7 @@ def parse_feed(source: str, content: bytes) -> list[dict]:
                 "summary": re.sub(r"<[^>]+>", " ", entry.get("summary", "")),
                 "url": url,
                 "source": source,
+                "image": from_entry(entry),
                 "published": datetime.fromtimestamp(
                     calendar.timegm(published), timezone.utc
                 ).isoformat()

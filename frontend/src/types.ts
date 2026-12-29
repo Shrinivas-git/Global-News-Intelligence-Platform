@@ -5,6 +5,7 @@ export interface Article {
   category: string
   trade?: boolean
   published: string | null
+  image?: string
   also: { source: string; url: string }[]
 }
 

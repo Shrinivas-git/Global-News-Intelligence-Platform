@@ -666,3 +666,10 @@ body:has(.popup[open]) { overflow: hidden; }
 @media (max-width: 600px) { .plain-list li { grid-template-columns: 1fr; gap: 2px; } }
 .legend-none { grid-column: 1 / -1; }
 .legend-none i { display: inline-block; width: 10px; height: 10px; margin-right: 6px; border: 1px solid #758b9d; border-radius: 2px; }
+
+/* Story pictures */
+.thumb { float: right; display: grid; place-items: center; width: 88px; height: 66px; margin: 2px 0 6px 12px; border-radius: 8px; overflow: hidden; background: color-mix(in srgb, var(--topic) 16%, transparent); text-decoration: none; }
+.thumb img { width: 100%; height: 100%; object-fit: cover; }
+.thumb b { padding: 4px; color: var(--topic); font-size: 0.6rem; line-height: 1.3; text-align: center; text-transform: uppercase; }
+.news-list li, .story-line li { display: flow-root; }
+.story-line li { max-width: 760px; }

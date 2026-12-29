@@ -186,6 +186,7 @@ def _listing(
         "articles": [
             {
                 **{k: a[k] for k in fields},
+                "image": a.get("image", ""),
                 "category": category_of(a),
                 "also": a["also"],
                 "trade": is_trade(a["title"], a["summary"]),
