@@ -1,5 +1,6 @@
 import { categoryColors } from '../categories'
 import Share from './Share'
+import Thumbnail from './Thumbnail'
 import type { Article } from '../types'
 
 function ago(published: string) {
@@ -22,6 +23,7 @@ function NewsList({ articles, saved, onToggleSave }: NewsListProps) {
         const isSaved = saved.some((item) => item.url === article.url)
         return (
           <li key={article.url} style={{ animationDelay: `${Math.min(index, 12) * 45}ms` }}>
+            <Thumbnail image={article.image} url={article.url} category={article.category} />
             <em style={{ color: categoryColors[article.category] }}>{article.category}</em>
             {article.trade && <mark className="trade-tag">Trade</mark>}
             <a className="headline" href={article.url} target="_blank" rel="noreferrer">

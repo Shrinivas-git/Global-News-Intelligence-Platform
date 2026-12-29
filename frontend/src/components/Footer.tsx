@@ -50,7 +50,7 @@ function Footer({ sources, onSubscribe, onAdvertise }: FooterProps) {
           If you subscribe, we store your email, topics and place only to send your
           updates. Unsubscribing deletes them. Your filters and quiz score are
           saved in this browser. Live TV connects to YouTube only when you pick a
-          channel. On iPhone, use Share → Add to Home Screen to install.
+          channel. Story pictures load from the publishers’ own sites. On iPhone, use Share → Add to Home Screen to install.
         </p>
       </div>
       <p className="footer-line">© {new Date().getFullYear()} Orbivect</p>

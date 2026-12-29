@@ -7,6 +7,8 @@ import time
 import urllib.request
 from datetime import datetime, timezone
 
+from .pictures import web_address
+
 # Free plans allow about 100-200 requests a day, so ask only every 30 minutes.
 CACHE_SECONDS = 1800
 
@@ -70,6 +72,9 @@ def parse_items(service: str, items: list[dict]) -> list[dict]:
                 "summary": item.get("description") or "",
                 "url": url,
                 "source": source or service,
+                "image": web_address(
+                    item.get("image_url") or item.get("urlToImage") or item.get("image")
+                ),
                 "published": _date(
                     item.get("publishedAt")
                     or item.get("pubDate")

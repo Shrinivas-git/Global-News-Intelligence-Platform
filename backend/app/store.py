@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 KEEP_DAYS = 7
-FIELDS = ("url", "title", "summary", "source", "published")
+FIELDS = ("url", "title", "summary", "source", "published", "image")
 
 
 def _path() -> str:
@@ -24,14 +24,22 @@ def with_history(live: list[dict]) -> list[dict]:
         with connection:
             connection.execute(
                 "CREATE TABLE IF NOT EXISTS articles (url TEXT PRIMARY KEY,"
-                " title TEXT, summary TEXT, source TEXT, published TEXT, seen TEXT)"
+                " title TEXT, summary TEXT, source TEXT, published TEXT, seen TEXT,"
+                " image TEXT)"
             )
+            # A database made before pictures were kept has no column for them.
+            columns = [row["name"] for row in connection.execute("PRAGMA table_info(articles)")]
+            if "image" not in columns:
+                connection.execute("ALTER TABLE articles ADD COLUMN image TEXT")
             connection.executemany(
-                "INSERT OR IGNORE INTO articles VALUES (?, ?, ?, ?, ?, ?)",
+                "INSERT INTO articles (url, title, summary, source, published, seen, image)"
+                " VALUES (?, ?, ?, ?, ?, ?, ?)"
+                " ON CONFLICT (url) DO UPDATE SET image = excluded.image"
+                " WHERE excluded.image != ''",
                 [
                     # Only a short snippet of the publisher's text is stored.
                     (a["url"], a["title"], a["summary"][:400], a["source"],
-                     a["published"], now.isoformat())
+                     a["published"], now.isoformat(), a.get("image", ""))
                     for a in live
                 ],
             )
@@ -43,4 +51,8 @@ def with_history(live: list[dict]) -> list[dict]:
         connection.close()
 
     current = {a["url"] for a in live}
-    return live + [{k: r[k] for k in FIELDS} for r in rows if r["url"] not in current]
+    return live + [
+        {k: r[k] or ("" if k == "image" else r[k]) for k in FIELDS}
+        for r in rows
+        if r["url"] not in current
+    ]
