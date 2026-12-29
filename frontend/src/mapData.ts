@@ -31,6 +31,24 @@ export function activityColor(activity: number) {
   return `rgb(${rgb.join(',')})`
 }
 
+// One colour, for a place in a ranking: 0 is the bottom of the list, 1 the top.
+// The top stands out from the map: brightest on dark, darkest on light.
+const rankStops = {
+  dark: [[29, 62, 76], [125, 240, 224]],
+  light: [[198, 234, 228], [8, 92, 82]],
+}
+
+export function rankColor(share: number, light: boolean) {
+  const [low, high] = rankStops[light ? 'light' : 'dark']
+  return `rgb(${low.map((from, i) => Math.round(from + (high[i] - from) * share)).join(',')})`
+}
+
+// Grey, so a country with no figure does not look like any place in the list.
+export const unlistedColor = (light: boolean) => (light ? '#dfe2e7' : '#2e333c')
+
+export const rankGradient = (light: boolean) =>
+  `linear-gradient(90deg, ${rankColor(0, light)}, ${rankColor(1, light)})`
+
 // Keeps a ring continuous across the date line. Without this, Russia and Fiji
 // are drawn with horizontal streaks across the whole map.
 function unwrapRing(ring: Position[]): Position[] {

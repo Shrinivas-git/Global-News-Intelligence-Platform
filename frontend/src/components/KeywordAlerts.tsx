@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { canNotify } from '../notify'
 import { useStored } from '../storage'
 import type { Article, NewsResponse } from '../types'
 
@@ -19,6 +20,16 @@ function KeywordAlerts({ tick, onShow, onNews }: KeywordAlertsProps) {
   const [words, setWords] = useStored<string[]>('alertWords', [])
   const [counts, setCounts] = useState<Record<string, number>>({})
   const [draft, setDraft] = useState('')
+  const [wanted, setWanted] = useStored('notify', false)
+  const [permission, setPermission] = useState(canNotify ? Notification.permission : 'denied')
+  const notifying = wanted && permission === 'granted'
+
+  const toggleNotify = async () => {
+    if (notifying) return setWanted(false)
+    const answer = await Notification.requestPermission()
+    setPermission(answer)
+    setWanted(answer === 'granted')
+  }
 
   useEffect(() => {
     const controller = new AbortController()
@@ -78,7 +89,16 @@ function KeywordAlerts({ tick, onShow, onNews }: KeywordAlertsProps) {
           <button type="submit">Add</button>
         </form>
       )}
-      <em>Works while this page is open.</em>
+      {canNotify && (
+        <button type="button" className="notify" aria-pressed={notifying} onClick={toggleNotify}>
+          🔔 {notifying ? 'Notifications on' : 'Notify me'}
+        </button>
+      )}
+      <em>
+        {permission === 'denied' && canNotify
+          ? 'Notifications are blocked in your browser settings.'
+          : 'Works while this page is open.'}
+      </em>
     </div>
   )
 }

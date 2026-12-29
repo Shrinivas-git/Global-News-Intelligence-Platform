@@ -10,11 +10,20 @@ import {
 import type { SelectedCountry } from '../App'
 import { disasterColors } from '../disasters'
 import type { Disaster } from '../disasters'
-import { activityColor, countries, mainlandBounds } from '../mapData'
+import { activityColor, countries, mainlandBounds, rankColor, unlistedColor } from '../mapData'
 import Sonar from './Sonar'
 import type { CountryFeature } from '../mapData'
 
+export interface MapRanking {
+  title: string
+  total: number
+  places: Record<string, { place: number; text: string }>
+}
+
 interface WorldMapProps {
+  /** Colours the map by a ranking in place of the news. */
+  ranking?: MapRanking
+  light: boolean
   selectedCountry: SelectedCountry | null
   /** Headlines per country name. */
   counts: Record<string, number>
@@ -22,11 +31,11 @@ interface WorldMapProps {
   onCountrySelect: (country: SelectedCountry) => void
 }
 
-function getCountryStyle(activity: number, selected: boolean): PathOptions {
+function getCountryStyle(fill: string, selected: boolean): PathOptions {
   return {
     color: selected ? '#ffffff' : '#8fb3d1',
     weight: selected ? 2.2 : 0.9,
-    fillColor: activityColor(activity),
+    fillColor: fill,
     fillOpacity: 1,
   }
 }
@@ -34,12 +43,33 @@ function getCountryStyle(activity: number, selected: boolean): PathOptions {
 // Zoomed out further on phones, so that the whole world fits.
 const worldZoom = window.innerWidth < 600 ? 0.5 : 2
 
-function WorldMap({ selectedCountry, counts, disasters, onCountrySelect }: WorldMapProps) {
+function WorldMap({
+  selectedCountry,
+  counts,
+  disasters,
+  onCountrySelect,
+  ranking,
+  light,
+}: WorldMapProps) {
   // Colours are relative to the busiest country, from 0 to 100.
   const busiest = Math.max(1, ...Object.values(counts))
   const activityOf = (name: string) => ((counts[name] ?? 0) / busiest) * 100
-  const activityRef = useRef(activityOf)
-  activityRef.current = activityOf
+  const fillOf = (name: string) => {
+    if (!ranking) return activityColor(activityOf(name))
+    const found = ranking.places[name]
+    if (!found) return unlistedColor(light)
+    return rankColor(1 - (found.place - 1) / Math.max(1, ranking.total - 1), light)
+  }
+  // Tooltips are HTML, so text from a list is escaped.
+  const labelOf = (name: string) => {
+    const found = ranking?.places[name]
+    const text = !ranking ? name : found ? `${name} · #${found.place} · ${found.text}` : `${name} · not listed`
+    return text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
+  }
+  const fillRef = useRef(fillOf)
+  fillRef.current = fillOf
+  const labelRef = useRef(labelOf)
+  labelRef.current = labelOf
 
   // A dot on each of the five countries with the most headlines.
   const topCountries = useMemo(
@@ -70,12 +100,9 @@ function WorldMap({ selectedCountry, counts, disasters, onCountrySelect }: World
   const style = useCallback(
     (country?: { properties: { name?: string } | null }) => {
       const name = country?.properties?.name ?? ''
-      return getCountryStyle(
-        activityRef.current(name),
-        selectedCountry?.name === name,
-      )
+      return getCountryStyle(fillRef.current(name), selectedCountry?.name === name)
     },
-    [selectedCountry, counts],
+    [selectedCountry, counts, ranking, light],
   )
 
   // Zoom here, so that choosing a country from search moves the map too.
@@ -120,7 +147,7 @@ function WorldMap({ selectedCountry, counts, disasters, onCountrySelect }: World
           const { name } = country.properties
           const path = layer as Path
 
-          path.bindTooltip(name, { sticky: true, direction: 'top' })
+          path.bindTooltip(() => labelRef.current(name), { sticky: true, direction: 'top' })
           path.on({
             click: () => onCountrySelect({ name }),
             mouseover: () => {
@@ -128,18 +155,15 @@ function WorldMap({ selectedCountry, counts, disasters, onCountrySelect }: World
             },
             mouseout: () => {
               path.setStyle(
-                getCountryStyle(
-                  activityRef.current(name),
-                  selectedName.current === name,
-                ),
+                getCountryStyle(fillRef.current(name), selectedName.current === name),
               )
             },
           })
         }}
       />
 
-      <Sonar />
-      {topCountries.map((marker) => (
+      {!ranking && <Sonar />}
+      {(ranking ? [] : topCountries).map((marker) => (
         <CircleMarker
           key={marker.name}
           center={marker.position}
